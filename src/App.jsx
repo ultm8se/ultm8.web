@@ -3,7 +3,7 @@ import { translations } from './translations'
 
 const BRAND = 'ULTM8'
 const CONTACT_EMAIL = 'ULTM8SE@GMAIL.COM'
-const INSTAGRAM_URL = 'https://www.instagram.com/ultm8se/'
+const INSTAGRAM_URL = 'https://www.instagram.com/ultm8.se/'
 
 const SOCIALS = [
   { name: 'Instagram', url: INSTAGRAM_URL, ig: true },
