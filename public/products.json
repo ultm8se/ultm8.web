@@ -1,0 +1,878 @@
+[
+ {
+  "id": 1,
+  "category": "Backpacks",
+  "name": "LED Smart Backpack",
+  "tagline": "Your back, your billboard.",
+  "description": "Stand out from the crowd with a full-color LED screen on your back. Download the app and show your own text, animations and images. Perfect for festivals, concerts, school or as a unique gift.",
+  "features": [
+   "📱 Bluetooth app control – upload images, videos & text",
+   "🎨 Full-color screen, bright even in daylight",
+   "🔋 Runs on a standard USB 5V power bank",
+   "🎒 Roomy and comfortable for everyday use",
+   "💧 Water-resistant material"
+  ],
+  "images": [
+   "/images/bag-fire.jpg",
+   "/images/bag-eyes.jpg",
+   "/images/bag-emoji.jpg"
+  ],
+  "fit": "cover",
+  "specs": {
+   "Control": "Bluetooth app (Android & iOS)",
+   "Power": "USB 5V – works with any power bank",
+   "Display": "Full-color LED"
+  },
+  "featured": true,
+  "powerbank": true
+ },
+ {
+  "id": 2,
+  "category": "Bags",
+  "name": "LED Waist Bag",
+  "tagline": "Show your team. Show your mood.",
+  "description": "A sleek crossbody / waist bag with an LED display. Show your club logo, a greeting or any text. Works with Android and iPhone over Bluetooth.",
+  "features": [
+   "⚽ Show club logos & pictures",
+   "💬 Scrolling text messages",
+   "📱 Android & iOS app",
+   "🔋 Runs on a standard USB 5V power bank"
+  ],
+  "images": [
+   "/images/waist-clubs.jpg",
+   "/images/waist-text.jpg"
+  ],
+  "fit": "cover",
+  "specs": {
+   "Control": "Bluetooth app (Android & iOS)",
+   "Power": "USB 5V – works with any power bank",
+   "Display": "Full-color LED"
+  },
+  "featured": true,
+  "powerbank": true
+ },
+ {
+  "id": 3,
+  "category": "Wearables",
+  "name": "LED Message Cap",
+  "tagline": "Say it without a word.",
+  "description": "A classic snapback with a programmable full-color LED screen. Change colors, scroll text and show animations for parties, events and New Year's Eve.",
+  "features": [
+   "📱 Programmable from your phone",
+   "🌈 Change colors & animations",
+   "🔋 Rechargeable battery",
+   "🧢 Comfortable adjustable fit"
+  ],
+  "images": [
+   "/images/cap-newyear.jpg",
+   "/images/cap-skull.jpg"
+  ],
+  "fit": "cover",
+  "specs": {
+   "Control": "Bluetooth app (Android & iOS)",
+   "Power": "Rechargeable (USB)",
+   "Display": "Full-color LED"
+  },
+  "featured": true
+ },
+ {
+  "id": 4,
+  "category": "Pets",
+  "name": "LED Dog Collar",
+  "tagline": "Let your dog do the talking.",
+  "description": "A durable adjustable collar with a bright scrolling LED display. Show your dog's name or your phone number – great for safety and style on night walks.",
+  "features": [
+   "📱 Bluetooth connection with the app",
+   "✏️ Custom name or message",
+   "🔋 Rechargeable via USB",
+   "🌙 Highly visible at night"
+  ],
+  "images": [
+   "/images/collar-1.jpg",
+   "/images/collar-2.jpg"
+  ],
+  "fit": "cover",
+  "specs": {
+   "Control": "Bluetooth app (Android & iOS)",
+   "Power": "Rechargeable (USB)",
+   "Display": "Full-color LED"
+  },
+  "featured": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "Demon Eye Armor",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "36*48*17.5cm",
+   "Material": "High Quality PC Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "48 × 96"
+  },
+  "images": [
+   "/images/hd/hd-5-16.jpg"
+  ],
+  "fit": "contain",
+  "id": 5,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "LED Astronaut Backpack",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "43.7*34*12.5cm",
+   "Material": "High Quality PC Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  },
+  "images": [
+   "/images/hd/hd-6-18.jpg"
+  ],
+  "fit": "contain",
+  "id": 6,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "Iron Knight",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "38*49.5*20cm",
+   "Material": "High Quality PC Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "32 × 60"
+  },
+  "images": [
+   "/images/cat/p6-iron-knight-32-60-0.jpg",
+   "/images/cat/p6-iron-knight-32-60-1.jpg"
+  ],
+  "fit": "contain",
+  "id": 7,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "LED Backpack B302",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "32*43*16cm",
+   "Material": "High Quality PU Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  },
+  "images": [
+   "/images/cat/p6-led-backpack-b302-64-64-0.jpg",
+   "/images/cat/p6-led-backpack-b302-64-64-1.jpg"
+  ],
+  "fit": "contain",
+  "id": 8,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "LED Skull Backpack",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "41*30*14.8cm",
+   "Material": "High Quality PC Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "20 × 64"
+  },
+  "images": [
+   "/images/hd/hd-9-17.jpg"
+  ],
+  "fit": "contain",
+  "id": 9,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "LED Cycling Backpack",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "40*50*20cm",
+   "Material": "High Quality PC Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "32 × 60"
+  },
+  "images": [
+   "/images/cat/p6-led-cycling-backpack-32-60-0.jpg",
+   "/images/cat/p6-led-cycling-backpack-32-60-1.jpg"
+  ],
+  "fit": "contain",
+  "id": 10,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "LED Panda Backpack",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "35*31.7*9cm",
+   "Material": "High Quality PC Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "16 × 64"
+  },
+  "images": [
+   "/images/hd/hd-11-3.jpg",
+   "/images/hd/hd-11-2.jpg"
+  ],
+  "fit": "contain",
+  "id": 11,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "LED Backpack B308",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "29*41*14cm",
+   "Material": "High Quality PU Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "96 × 128"
+  },
+  "images": [
+   "/images/cat/p7-led-backpack-b308-96-128-0.jpg",
+   "/images/cat/p7-led-backpack-b308-96-128-1.jpg"
+  ],
+  "fit": "contain",
+  "id": 12,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "LED Bat Backpack",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "26.8*23*9.5cm",
+   "Material": "High Quality PC Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "14 × 62"
+  },
+  "images": [
+   "/images/hd/hd-14-7.jpg",
+   "/images/hd/hd-14-6.jpg"
+  ],
+  "fit": "contain",
+  "id": 13,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "LED Backpack 601",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "27.5*31*13cm",
+   "Material": "High Quality PU Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  },
+  "images": [
+   "/images/hd/hd-15-15.jpg"
+  ],
+  "fit": "contain",
+  "id": 14,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "Little Monster Backpack 3232K",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "28*36*10cm",
+   "Material": "High Quality Polyester Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "32 × 32"
+  },
+  "images": [
+   "/images/hd/hd-16-4.jpg",
+   "/images/hd/hd-16-5.jpg",
+   "/images/web/w2.jpg"
+  ],
+  "fit": "contain",
+  "id": 15,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "Astronaut Backpack MINI",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "20*15.4*6.4cm",
+   "Material": "High Quality PC Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "32 × 32"
+  },
+  "images": [
+   "/images/hd/hd-17-1.jpg",
+   "/images/web/w5.jpg"
+  ],
+  "fit": "contain",
+  "id": 16,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "LED Backpack B201",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "35*41*10cm",
+   "Material": "High Quality Polyester Fabr",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  },
+  "images": [
+   "/images/cat/p8-led-backpack-b201-64-64-0.jpg",
+   "/images/cat/p8-led-backpack-b201-64-64-1.jpg",
+   "/images/web/w3.jpg",
+   "/images/web/w4.jpg"
+  ],
+  "fit": "contain",
+  "id": 17,
+  "powerbank": true
+ },
+ {
+  "category": "Backpacks",
+  "name": "LED Backpack B202",
+  "tagline": "Programmable LED display",
+  "description": "A backpack with a programmable LED screen. Show images, animations and text from your phone – made to turn heads.",
+  "specs": {
+   "Size": "35*41*10cm",
+   "Material": "High Quality Polyester Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "48 × 48"
+  },
+  "images": [
+   "/images/cat/p8-led-backpack-b202-48-48-0.jpg",
+   "/images/cat/p8-led-backpack-b202-48-48-1.jpg"
+  ],
+  "fit": "contain",
+  "id": 18,
+  "powerbank": true
+ },
+ {
+  "category": "Bags",
+  "name": "Angel Eyes Waist Bag B132",
+  "tagline": "Programmable LED display",
+  "description": "A stylish bag with a built-in LED display. Change the picture or message any time from the app.",
+  "specs": {
+   "Size": "37*16*7.5cm",
+   "Material": "High Quality PU Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "32 × 32"
+  },
+  "images": [
+   "/images/hd/hd-20-13.jpg",
+   "/images/hd/hd-20-14.jpg"
+  ],
+  "fit": "contain",
+  "id": 19,
+  "powerbank": true
+ },
+ {
+  "category": "Bags",
+  "name": "LED Messenger Bag B104",
+  "tagline": "Programmable LED display",
+  "description": "A stylish bag with a built-in LED display. Change the picture or message any time from the app.",
+  "specs": {
+   "Size": "20.5*31*7cm",
+   "Material": "High Quality PU Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  },
+  "images": [
+   "/images/hd/hd-23-11.jpg",
+   "/images/hd/hd-23-10.jpg",
+   "/images/hd/hd-23-12.jpg"
+  ],
+  "fit": "contain",
+  "id": 20,
+  "powerbank": true
+ },
+ {
+  "category": "Wearables",
+  "name": "LED Baseball Cap MB1632",
+  "tagline": "Programmable LED display",
+  "description": "Wearable LED display you control from your phone – show names, logos or messages.",
+  "specs": {
+   "Size": "24*9cm",
+   "Material": "Cotton Fabric",
+   "Power": "Lithium Battery",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "16 × 32"
+  },
+  "images": [
+   "/images/hd/cap-multi.jpg",
+   "/images/cat/p8-led-baseball-cap-mb1632-16-32-0.jpg",
+   "/images/cat/p8-led-baseball-cap-mb1632-16-32-1.jpg"
+  ],
+  "fit": "contain",
+  "id": 21
+ },
+ {
+  "category": "Wearables",
+  "name": "LED Vest Y102",
+  "tagline": "Programmable LED display",
+  "description": "Wearable LED display you control from your phone – show names, logos or messages.",
+  "specs": {
+   "Size": "27*27cm",
+   "Material": "High Quality PU Fabric",
+   "Power": "USB 5V – works with any power bank",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  },
+  "images": [
+   "/images/hd/hd-26-3.jpg",
+   "/images/hd/hd-26-5.jpg",
+   "/images/hd/hd-26-4.jpg"
+  ],
+  "fit": "contain",
+  "id": 22,
+  "powerbank": true
+ },
+ {
+  "category": "Wearables",
+  "name": "LED T-shirts T1632",
+  "tagline": "Programmable LED display",
+  "description": "Wearable LED display you control from your phone – show names, logos or messages.",
+  "specs": {
+   "Size": "M/L/XL/XXL",
+   "Material": "Cotton Fabric",
+   "Power": "Lithium Battery",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "16 × 32"
+  },
+  "images": [
+   "/images/cat/p9-led-t-shirts-t1632-16-32-0.jpg",
+   "/images/cat/p9-led-t-shirts-t1632-16-32-1.jpg",
+   "/images/web/w25.jpg",
+   "/images/web/w26.jpg"
+  ],
+  "fit": "contain",
+  "id": 23
+ },
+ {
+  "category": "Wearables",
+  "name": "LED Glasses EYE1462",
+  "tagline": "Programmable LED display",
+  "description": "Wearable LED display you control from your phone – show names, logos or messages.",
+  "specs": {
+   "Size": "19*5.8cm",
+   "Material": "ABS material",
+   "Power": "Lithium Battery",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "14 × 62"
+  },
+  "images": [
+   "/images/hd/hd-32-8.jpg",
+   "/images/hd/hd-32-9.jpg"
+  ],
+  "fit": "contain",
+  "id": 24
+ },
+ {
+  "category": "Accessories",
+  "name": "LED Sports Bottle M1248",
+  "tagline": "Programmable LED display",
+  "description": "Everyday accessory with a built-in LED screen for custom messages.",
+  "specs": {
+   "Size": "8*23cm",
+   "Material": "PPSU Materiall",
+   "Power": "Lithium Battery",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "12 × 48"
+  },
+  "images": [
+   "/images/cat/p9-led-sports-bottle-m1248-12-48-0.jpg",
+   "/images/cat/p9-led-sports-bottle-m1248-12-48-1.jpg",
+   "/images/web/w27.jpg"
+  ],
+  "fit": "contain",
+  "id": 25
+ },
+ {
+  "category": "Accessories",
+  "name": "LED Backpack Eye Panels",
+  "tagline": "Give your gear a pair of living eyes",
+  "description": "Pairs of programmable LED eyes that bring a backpack to life. Choose winking, blinking and animated expressions from the app.",
+  "specs": {
+   "Control": "App (Bluetooth)",
+   "Display": "Full-color LED"
+  },
+  "id": 26,
+  "images": [
+   "/images/web/w30.jpg",
+   "/images/web/w31.jpg",
+   "/images/web/w32.jpg",
+   "/images/web/w33.jpg"
+  ],
+  "fit": "contain"
+ },
+ {
+  "category": "Accessories",
+  "name": "LED Party Glow Sticks",
+  "tagline": "Light up the party",
+  "description": "Colorful glowing LED sticks for parties, concerts and events.",
+  "specs": {
+   "Display": "Multi-color LED"
+  },
+  "id": 27,
+  "images": [
+   "/images/web/w37.jpg"
+  ],
+  "fit": "contain"
+ },
+ {
+  "category": "Bike & Helmet",
+  "name": "LED Helmet Light",
+  "tagline": "Programmable LED display",
+  "description": "Programmable LED screen for bikes and helmets – signals, arrows and messages that stand out and keep you visible.",
+  "specs": {
+   "Size": "12*7.2*3.8cm",
+   "Material": "ABS Material",
+   "Power": "USB 5V",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "16 × 32"
+  },
+  "images": [
+   "/images/hd/hd-37-2.jpg",
+   "/images/hd/hd-37-1.jpg"
+  ],
+  "fit": "contain",
+  "id": 28
+ },
+ {
+  "category": "Bike & Helmet",
+  "name": "Bicycle Light BK1616",
+  "tagline": "Programmable LED display",
+  "description": "Programmable LED screen for bikes and helmets – signals, arrows and messages that stand out and keep you visible.",
+  "specs": {
+   "Size": "5*5*2.6cm",
+   "Material": "ABS Material",
+   "Power": "Lithium Battery",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "16 × 16"
+  },
+  "images": [
+   "/images/cat/p10-bicycle-light-bk16166-16-16-0.jpg",
+   "/images/cat/p10-bicycle-light-bk16166-16-16-1.jpg",
+   "/images/web/w9.jpg"
+  ],
+  "fit": "contain",
+  "id": 29
+ },
+ {
+  "category": "Bike & Helmet",
+  "name": "LED Bicycle Screen BK536",
+  "tagline": "Programmable LED display",
+  "description": "Programmable LED screen for bikes and helmets – signals, arrows and messages that stand out and keep you visible.",
+  "specs": {
+   "Size": "19.5*3*1.5cm",
+   "Material": "ABS material",
+   "Power": "5V",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "5 × 36"
+  },
+  "images": [
+   "/images/cat/p10-led-bicycle-screen-bk536-5-36-0.jpg",
+   "/images/cat/p10-led-bicycle-screen-bk536-5-36-1.jpg",
+   "/images/web/w12.jpg"
+  ],
+  "fit": "contain",
+  "id": 30
+ },
+ {
+  "category": "Bike & Helmet",
+  "name": "Bicycle Light BK3232",
+  "tagline": "Programmable LED display",
+  "description": "Programmable LED screen for bikes and helmets – signals, arrows and messages that stand out and keep you visible.",
+  "specs": {
+   "Size": "10.5*10.5*1.5cm",
+   "Material": "ABS Material",
+   "Power": "Lithium Battery",
+   "Control": "App (Bluetooth)",
+   "LED matrix": "32 × 32"
+  },
+  "images": [
+   "/images/cat/p10-bicycle-light-bk3232-32-32-0.jpg",
+   "/images/cat/p10-bicycle-light-bk3232-32-32-1.jpg",
+   "/images/web/w7.jpg",
+   "/images/web/w8.jpg"
+  ],
+  "fit": "contain",
+  "id": 31
+ },
+ {
+  "category": "Flexible Displays",
+  "name": "Flexible LED Display – S Series",
+  "description": "Soft, flexible LED screens that stick to windows and car glass. Control with the app – perfect for cars, shops and cafés.",
+  "specs": {
+   "Material": "PU Glue (flexible)",
+   "Power": "USB 5V or 12V & 110-220V",
+   "Control": "App (Bluetooth)"
+  },
+  "images": [
+   "/images/hd/hd-59-10.jpg",
+   "/images/hd/hd-59-7.jpg",
+   "/images/hd/hd-59-8.jpg",
+   "/images/hd/hd-59-6.jpg",
+   "/images/hd/hd-59-9.jpg",
+   "/images/hd/hd-59-11.jpg"
+  ],
+  "variants": [
+   {
+    "model": "S1632",
+    "size": "17*7cm"
+   },
+   {
+    "model": "S1664",
+    "size": "38*10.2cm"
+   },
+   {
+    "model": "S1696",
+    "size": "59*12cm"
+   },
+   {
+    "model": "S16128",
+    "size": "73*12cm"
+   },
+   {
+    "model": "S16192",
+    "size": "108.5*12cm"
+   },
+   {
+    "model": "S16256",
+    "size": "143.5*12cm"
+   },
+   {
+    "model": "S16320",
+    "size": "178.5*12cm"
+   },
+   {
+    "model": "S16384",
+    "size": "195.5*12cm"
+   },
+   {
+    "model": "S1696 PLUS",
+    "size": "90*20cm"
+   },
+   {
+    "model": "S16144 PLUS",
+    "size": "133.2*20cm"
+   },
+   {
+    "model": "S16192 PLUS",
+    "size": "176.3*20cm"
+   }
+  ],
+  "tagline": "Available in many sizes",
+  "fit": "contain",
+  "id": 32
+ },
+ {
+  "category": "Flexible Displays",
+  "name": "Flexible LED Display – S/P Series",
+  "description": "Larger flexible LED screens for trucks, buses, shop fronts and cars. Great for animated eyes, signs and messages.",
+  "specs": {
+   "Material": "PU Glue (flexible)",
+   "Power": "USB 5V or 12V & 110-220V",
+   "Control": "App (Bluetooth)"
+  },
+  "images": [
+   "/images/cat/sp-series-0.jpg",
+   "/images/cat/sp-series-1.jpg",
+   "/images/web/w21.jpg",
+   "/images/web/w22.jpg"
+  ],
+  "variants": [
+   {
+    "model": "S3232",
+    "size": "21*20cm"
+   },
+   {
+    "model": "S3264",
+    "size": "37*20cm"
+   },
+   {
+    "model": "S3296",
+    "size": "65.2*20cm"
+   },
+   {
+    "model": "P32128",
+    "size": "67*20cm"
+   },
+   {
+    "model": "P32160",
+    "size": "83*20cm"
+   },
+   {
+    "model": "P32192",
+    "size": "99*20cm"
+   },
+   {
+    "model": "P32224",
+    "size": "115.5*20cm"
+   },
+   {
+    "model": "P32352",
+    "size": "178.5*20cm"
+   },
+   {
+    "model": "P32384",
+    "size": "195.5*20cm"
+   },
+   {
+    "model": "P32128 PLUS",
+    "size": "100*28cm"
+   },
+   {
+    "model": "P32192 PLUS",
+    "size": "148*28cm"
+   },
+   {
+    "model": "P32256 PLUS",
+    "size": "196*28cm"
+   },
+   {
+    "model": "P32320 PLUS",
+    "size": "244*28cm"
+   },
+   {
+    "model": "P32384 PLUS",
+    "size": "292*28cm"
+   },
+   {
+    "model": "P48128",
+    "size": "66.7*27cm"
+   },
+   {
+    "model": "P48192",
+    "size": "98.3*27cm"
+   },
+   {
+    "model": "P48256",
+    "size": "129.9*27cm"
+   }
+  ],
+  "tagline": "Available in many sizes",
+  "fit": "cover",
+  "id": 33
+ },
+ {
+  "category": "Flexible Displays",
+  "name": "Ultra-thin LED Display – K Series",
+  "description": "Slim aluminum-frame LED signs you can hang in a window or place in a car. Ideal for cafés, shops and promotions.",
+  "specs": {
+   "Material": "Aluminum frame",
+   "Power": "USB 5V",
+   "Control": "App (Bluetooth)"
+  },
+  "images": [
+   "/images/cat/k-series-0.jpg",
+   "/images/cat/k-series-1.jpg",
+   "/images/web/w18.jpg",
+   "/images/web/w19.jpg",
+   "/images/web/w20.jpg"
+  ],
+  "variants": [
+   {
+    "model": "K1664",
+    "size": "34*9.5*1.5cm"
+   },
+   {
+    "model": "K1696",
+    "size": "50*9.5*1.5cm"
+   },
+   {
+    "model": "K16128",
+    "size": "66*9.5*1.5cm"
+   },
+   {
+    "model": "K16160",
+    "size": "82*9.5*1.5cm"
+   },
+   {
+    "model": "K16192",
+    "size": "98*9.5*1.5cm"
+   },
+   {
+    "model": "K16256",
+    "size": "130*9.5*1.5cm"
+   },
+   {
+    "model": "K16288",
+    "size": "146*9.5*1.5cm"
+   },
+   {
+    "model": "K16320",
+    "size": "162*9.5*1.5cm"
+   },
+   {
+    "model": "K2448",
+    "size": "26*16*2.2cm"
+   },
+   {
+    "model": "K2496",
+    "size": "51*15.6*2.2cm"
+   },
+   {
+    "model": "K24144",
+    "size": "75*15.6*2.2cm"
+   },
+   {
+    "model": "K24192",
+    "size": "99*15.6*2.2cm"
+   }
+  ],
+  "tagline": "Available in many sizes",
+  "fit": "cover",
+  "id": 34
+ },
+ {
+  "category": "Flexible Displays",
+  "name": "Mini LED Flexible Screen",
+  "tagline": "Small, bendable, app controlled",
+  "description": "A compact flexible LED screen you control from your phone. Show scrolling text, emojis and animations on bags, jackets and more.",
+  "specs": {
+   "Control": "App (Bluetooth)",
+   "Display": "Full-color flexible LED"
+  },
+  "id": 35,
+  "images": [
+   "/images/web/w34.jpg",
+   "/images/web/w35.jpg",
+   "/images/web/w36.jpg"
+  ],
+  "fit": "contain"
+ }
+]

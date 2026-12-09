@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:#07070d; color:#fff; }
+
+.led-grid {
+  background-image: radial-gradient(rgba(255,255,255,.14) 1.2px, transparent 1.6px);
+  background-size: 14px 14px;
+}
+.text-neon {
+  background: linear-gradient(90deg,#22d3ee,#a855f7,#ec4899,#facc15,#22d3ee);
+  background-size: 300% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: shift 8s linear infinite;
+}
+@keyframes shift { to { background-position: 300% 0; } }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee { animation: marquee 25s linear infinite; }
+@keyframes floaty { 50% { transform: translateY(-12px); } }
+.floaty { animation: floaty 5s ease-in-out infinite; }
+.card-glow { position:relative; }
+.card-glow::before {
+  content:""; position:absolute; inset:-1px; border-radius:1.25rem; z-index:0; opacity:0; transition:opacity .3s;
+  background: linear-gradient(135deg,#22d3ee,#a855f7,#ec4899,#facc15);
+}
+.card-glow:hover::before { opacity:1; }
