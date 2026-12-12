@@ -194,8 +194,6 @@ function HomePage() {
     </div>
   )
 }
-<<<<<<< HEAD
-=======
 
 // --- الراوتر الرئيسي ---
 export default function App() {
@@ -206,4 +204,3 @@ export default function App() {
     </Routes>
   )
 }
->>>>>>> d609e3a (Added product pages, dynamic SEO, sitemap, and vercel routing)
