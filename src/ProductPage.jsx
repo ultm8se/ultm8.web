@@ -1,0 +1,113 @@
+import { useEffect, useState } from 'react'
+import { useParams, Link } from 'react-router-dom'
+import { translations } from './translations'
+
+export default function ProductPage() {
+  const { id } = useParams() // جلب الـ ID من الرابط
+  const [product, setProduct] = useState(null)
+  const [loading, setLoading] = useState(true)
+  const [lang, setLang] = useState('sv') // اللغة الافتراضية
+  const t = translations[lang]
+
+  useEffect(() => {
+    // جلب بيانات المنتجات واختيار المنتج المطلوب
+    fetch('/products.json')
+      .then(res => res.json())
+      .then(data => {
+        const found = data.find(p => p.id.toString() === id)
+        setProduct(found)
+      })
+      .finally(() => setLoading(false))
+  }, [id])
+
+  // تحديث بيانات السيو (SEO) ديناميكياً
+  useEffect(() => {
+    if (product) {
+      // 1. تغيير عنوان الصفحة
+      document.title = `${product.name} | ULTM8`
+      
+      // 2. تحديث وصف الصفحة
+      let metaDescription = document.querySelector('meta[name="description"]')
+      if (!metaDescription) {
+        metaDescription = document.createElement('meta')
+        metaDescription.setAttribute('name', 'description')
+        document.head.appendChild(metaDescription)
+      }
+      metaDescription.setAttribute('content', product.description)
+
+      // 3. تحديث صورة المشاركة (Open Graph Image)
+      let ogImage = document.querySelector('meta[property="og:image"]')
+      if (!ogImage) {
+        ogImage = document.createElement('meta')
+        ogImage.setAttribute('property', 'og:image')
+        document.head.appendChild(ogImage)
+      }
+      // نأخذ أول صورة من صور المنتج
+      ogImage.setAttribute('content', `https://ultm8.se${product.images[0]}`)
+    }
+  }, [product])
+
+  if (loading) return <div className="min-h-screen bg-[#07070d] text-white flex justify-center items-center">Laddar... / Loading...</div>
+  if (!product) return (
+    <div className="min-h-screen bg-[#07070d] text-white flex flex-col gap-4 justify-center items-center">
+      <p>Produkten hittades inte. / Product not found.</p>
+      <Link to="/" className="text-fuchsia-500 underline hover:text-white transition">Gå tillbaka / Go Back</Link>
+    </div>
+  )
+
+  return (
+    <div className="min-h-screen bg-[#07070d] text-white p-4 md:p-10">
+      <div className="max-w-4xl mx-auto">
+        <Link to="/" className="inline-block mb-6 text-cyan-400 hover:text-white transition font-semibold">
+          ← {lang === 'sv' ? 'Tillbaka till alla produkter' : 'Back to all products'}
+        </Link>
+        
+        <div className="grid md:grid-cols-2 gap-8 bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10">
+          <div className="bg-white rounded-xl overflow-hidden">
+            <img src={product.images[0]} alt={product.name} className={`w-full aspect-square ${product.fit === 'contain' ? 'object-contain p-4' : 'object-cover'}`} />
+          </div>
+          
+          <div>
+            <span className="text-xs tracking-widest text-cyan-300 uppercase">{product.category}</span>
+            <h1 className="text-3xl md:text-4xl font-black mt-2">{product.name}</h1>
+            {product.tagline && <p className="text-neon font-semibold mt-2">{product.tagline}</p>}
+            <p className="text-white/70 mt-4">{product.description}</p>
+            
+            {product.powerbank && (
+              <div className="mt-5 rounded-xl border border-cyan-400/30 bg-cyan-400/10 px-4 py-3 text-sm text-cyan-100">
+                {t.modalPowerbank}
+              </div>
+            )}
+            
+            {product.features && (
+              <ul className="mt-5 space-y-2 text-sm text-white/80">
+                {product.features.map(f => <li key={f}>{f}</li>)}
+              </ul>
+            )}
+            
+            {product.specs && (
+              <dl className="mt-5 text-sm divide-y divide-white/10 border border-white/10 rounded-xl">
+                {Object.entries(product.specs).map(([k, v]) => (
+                  <div key={k} className="flex justify-between gap-4 px-4 py-2">
+                    <dt className="text-white/50">{k}</dt><dd className="text-right">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
+
+            <div className="mt-8 flex flex-col gap-3">
+              <a href="https://www.instagram.com/ultm8se/" target="_blank" rel="noopener noreferrer"
+                className="inline-block px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 text-center hover:scale-105 transition">
+                {t.modalPriceBtn}
+              </a>
+              <a href={`mailto:ULTM8SE@GMAIL.COM?subject=${encodeURIComponent('Question about ' + product.name)}`}
+                className="inline-block px-6 py-3 rounded-full font-semibold bg-white/10 text-white text-center hover:bg-white/20 transition border border-white/20">
+                {t.modalAskBtn}
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}

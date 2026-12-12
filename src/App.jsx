@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react'
+import { Routes, Route, Link } from 'react-router-dom'
 import { translations } from './translations'
+import ProductPage from './ProductPage'
 
 const BRAND = 'ULTM8'
 const CONTACT_EMAIL = 'ULTM8SE@GMAIL.COM'
@@ -32,14 +34,13 @@ function Socials({ size = 'w-10 h-10' }) {
 
 const TICKER = ['WEAR YOUR MESSAGE', 'FULL COLOR LED', 'BLUETOOTH APP', 'ANDROID & iOS', 'RECHARGEABLE', 'WATER-RESISTANT']
 
-export default function App() {
+// --- الصفحة الرئيسية ---
+function HomePage() {
   const [products, setProducts] = useState([])
   const [loading, setLoading] = useState(true)
   const [cat, setCat] = useState('All')
   const [q, setQ] = useState('')
-  const [open, setOpen] = useState(null)
-  const [img, setImg] = useState(0)
-
+  
   const [lang, setLang] = useState('sv')
   const t = translations[lang]
 
@@ -47,48 +48,30 @@ export default function App() {
     fetch('/products.json').then(r => r.json()).then(setProducts).catch(() => {}).finally(() => setLoading(false))
   }, [])
 
-  useEffect(() => {
-    const onKey = e => e.key === 'Escape' && setOpen(null)
-    window.addEventListener('keydown', onKey)
-    document.body.style.overflow = open ? 'hidden' : ''
-    return () => window.removeEventListener('keydown', onKey)
-  }, [open])
-
   const cats = ['All', ...new Set(products.map(p => p.category))]
   const shown = products.filter(p => (cat === 'All' || p.category === cat) && p.name.toLowerCase().includes(q.trim().toLowerCase()))
-  const show = p => { setOpen(p); setImg(0) }
 
   return (
     <div className="min-h-screen bg-[#07070d] text-white overflow-x-hidden">
       
-      {/* --- HEADER (تم تعديله للموبايل) --- */}
+      {/* --- HEADER --- */}
       <header className="sticky top-0 z-30 backdrop-blur bg-[#07070d]/80 border-b border-white/10">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
           
-          {/* اللوجو + اسم الشركة */}
-          <a href="#top" className="flex items-center gap-2 group shrink-0">
-            <img 
-              src="/images/logo.png" 
-              alt="ULTM8 Logo" 
-              className="h-8 md:h-10 w-auto object-contain transition-transform group-hover:scale-110" 
-            />
-            {/* الاسم يختفي في الموبايل عشان ميزنقش */}
+          <Link to="/" className="flex items-center gap-2 group shrink-0">
+            <img src="/images/logo.png" alt="ULTM8 Logo" className="h-8 md:h-10 w-auto object-contain transition-transform group-hover:scale-110" />
             <span className="font-black tracking-widest text-base md:text-lg text-neon hidden sm:block">{BRAND}</span>
-          </a>
+          </Link>
           
-          {/* روابط التنقل ومبدل اللغة */}
           <nav className="flex items-center gap-2 md:gap-5 text-xs md:text-sm text-white/70">
-            {/* اللينكات تظهر بس في الشاشات الكبيرة */}
             <a href="#products" className="hover:text-white transition hidden md:block">{t.navProducts}</a>
             <a href="#contact" className="hover:text-white transition hidden md:block">{t.navContact}</a>
             
-            {/* مبدل اللغة */}
             <div className="flex items-center gap-1 text-[10px] md:text-xs border border-white/20 rounded-full p-1">
               <button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full transition ${lang === 'sv' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>SV</button>
               <button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full transition ${lang === 'en' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>EN</button>
             </div>
 
-            {/* أيقونات السوشيال تظهر بس في الشاشات الكبيرة */}
             <span className="hidden sm:block ml-2"><Socials size="w-7 h-7 md:w-8 md:h-8" /></span>
           </nav>
         </div>
@@ -121,7 +104,6 @@ export default function App() {
           </div>
           <div className="relative flex justify-center mt-12 md:mt-0">
             <div className="absolute inset-8 bg-gradient-to-tr from-fuchsia-500/40 to-cyan-400/40 blur-3xl rounded-full" />
-            {/* تصغير الصور في الموبايل عشان متطلعش برة الشاشة */}
             <img src="/images/bag-emoji.jpg" alt="LED backpack" className="floaty relative w-64 md:w-96 rounded-3xl shadow-2xl shadow-fuchsia-500/30" />
             <img src="/images/cap-newyear.jpg" alt="LED cap" className="floaty absolute -bottom-6 -left-2 md:left-0 w-24 md:w-40 rounded-2xl border border-white/20 shadow-xl" style={{ animationDelay: '1s' }} />
             <img src="/images/collar-2.jpg" alt="LED collar" className="floaty absolute -top-4 -right-2 md:right-0 w-20 md:w-36 rounded-2xl border border-white/20 shadow-xl" style={{ animationDelay: '2s' }} />
@@ -161,8 +143,9 @@ export default function App() {
           : (
           <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
             {shown.map(p => (
-              <button key={p.id} onClick={() => show(p)} className="card-glow text-left rounded-[1.25rem] group">
-                <div className="relative z-10 m-[1px] rounded-[1.2rem] bg-[#0f0f1a] overflow-hidden">
+              /* تم تحويل الزر إلى Link هنا */
+              <Link to={`/product/${p.id}`} key={p.id} className="card-glow text-left rounded-[1.25rem] group block">
+                <div className="relative z-10 m-[1px] rounded-[1.2rem] bg-[#0f0f1a] overflow-hidden h-full">
                   <div className="aspect-square bg-white overflow-hidden">
                     <img src={p.images[0]} alt={p.name} loading="lazy" className={`w-full h-full ${p.fit === 'contain' ? 'object-contain p-3' : 'object-cover'} group-hover:scale-105 transition duration-500`} />
                   </div>
@@ -173,7 +156,7 @@ export default function App() {
                     <span className="inline-block mt-3 text-sm text-white/60 group-hover:text-white">{t.viewDetails}</span>
                   </div>
                 </div>
-              </button>
+              </Link>
             ))}
           </div>
         )}
@@ -208,75 +191,19 @@ export default function App() {
         <p>© {new Date().getFullYear()} {BRAND}. {t.rights}</p>
       </footer>
 
-      {/* Modal */}
-      {open && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm" onClick={() => setOpen(null)}>
-          <div className="relative w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-3xl bg-[#0f0f1a] border border-white/10 grid md:grid-cols-2" onClick={e => e.stopPropagation()}>
-            <button onClick={() => setOpen(null)} className="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-black/60 text-white hover:bg-white hover:text-black" aria-label="Close">✕</button>
-            <div className="bg-white">
-              <img src={open.images[img]} alt={open.name} className={`w-full aspect-square ${open.fit === 'contain' ? 'object-contain p-4' : 'object-cover'}`} />
-              {open.images.length > 1 && (
-                <div className="flex gap-2 p-3 bg-[#0f0f1a]">
-                  {open.images.map((s, i) => (
-                    <button key={s} onClick={() => setImg(i)} className={`w-16 h-16 rounded-lg overflow-hidden border-2 ${i === img ? 'border-fuchsia-500' : 'border-transparent opacity-60'}`}>
-                      <img src={s} alt="" className="w-full h-full object-cover bg-white" />
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
-            <div className="p-6 md:p-8">
-              <span className="text-xs tracking-widest text-cyan-300 uppercase">{open.category}</span>
-              <h3 className="text-3xl font-black mt-1">{open.name}</h3>
-              <p className="text-neon font-semibold mt-1">{open.tagline}</p>
-              <p className="text-white/70 mt-4">{open.description}</p>
-              {open.powerbank && (
-                <div className="mt-5 rounded-xl border border-cyan-400/30 bg-cyan-400/10 px-4 py-3 text-sm text-cyan-100">
-                  {t.modalPowerbank}
-                </div>
-              )}
-              {open.features && (
-                <ul className="mt-5 space-y-2 text-sm text-white/80">
-                  {open.features.map(f => <li key={f}>{f}</li>)}
-                </ul>
-              )}
-              {open.specs && (
-                <dl className="mt-5 text-sm divide-y divide-white/10 border border-white/10 rounded-xl">
-                  {Object.entries(open.specs).map(([k, v]) => (
-                    <div key={k} className="flex justify-between gap-4 px-4 py-2">
-                      <dt className="text-white/50">{k}</dt><dd className="text-right">{v}</dd>
-                    </div>
-                  ))}
-                </dl>
-              )}
-              {open.variants && (
-                <div className="mt-5">
-                  <p className="text-sm font-semibold mb-2">{t.modalAvailable}</p>
-                  <div className="grid grid-cols-2 gap-2 text-xs">
-                    {open.variants.map(v => (
-                      <div key={v.model} className="rounded-lg bg-white/5 border border-white/10 px-3 py-2">
-                        <span className="font-semibold">{v.model}</span><br /><span className="text-white/50">{v.size}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              )}
-              
-              <div className="mt-6 flex flex-col gap-3">
-                <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer"
-                  className="inline-block px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 text-center hover:scale-105 transition">
-                  {t.modalPriceBtn}
-                </a>
-                <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Question about ' + open.name)}`}
-                  className="inline-block px-6 py-3 rounded-full font-semibold bg-white/10 text-white text-center hover:bg-white/20 transition border border-white/20">
-                  {t.modalAskBtn}
-                </a>
-              </div>
-
-            </div>
-          </div>
-        </div>
-      )}
     </div>
   )
 }
+<<<<<<< HEAD
+=======
+
+// --- الراوتر الرئيسي ---
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/product/:id" element={<ProductPage />} />
+    </Routes>
+  )
+}
+>>>>>>> d609e3a (Added product pages, dynamic SEO, sitemap, and vercel routing)
