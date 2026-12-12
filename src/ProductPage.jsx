@@ -96,7 +96,7 @@ export default function ProductPage() {
             )}
 
             <div className="mt-8 flex flex-col gap-3">
-              <a href="https://www.instagram.com/ultm8se/" target="_blank" rel="noopener noreferrer"
+              <a href="https://www.instagram.com/ultm8.se/" target="_blank" rel="noopener noreferrer"
                 className="inline-block px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 text-center hover:scale-105 transition">
                 {t.modalPriceBtn}
               </a>
