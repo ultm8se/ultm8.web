@@ -135,7 +135,7 @@ function HomePage() {
           {cats.map(c => (
             <button key={c} onClick={() => setCat(c)}
               className={`px-5 py-2 rounded-full text-sm border transition ${cat === c ? 'bg-white text-black border-white' : 'border-white/20 text-white/70 hover:border-white/60'}`}>
-              {c}
+              {lang === 'sv' ? ({All:'Alla',Backpacks:'Ryggsäckar',Bags:'Väskor',Wearables:'Bärbart',Pets:'Husdjur',Accessories:'Tillbehör','Bike & Helmet':'Cykel & hjälm','Flexible Displays':'Flexibla skärmar'}[c] || c) : c}
             </button>
           ))}
         </div>

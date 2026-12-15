@@ -88,7 +88,7 @@ export default function ProductPage() {
             
             {product.specs && (
               <dl className="mt-5 text-sm divide-y divide-white/10 border border-white/10 rounded-xl">
-                {Object.entries(product.specs).map(([k, v]) => (
+                {Object.entries(lang === 'sv' ? (product.specs_sv || product.specs) : product.specs).map(([k, v]) => (
                   <div key={k} className="flex justify-between gap-4 px-4 py-2">
                     <dt className="text-white/50">{k}</dt><dd className="text-right">{v}</dd>
                   </div>

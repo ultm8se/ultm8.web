@@ -36,7 +36,12 @@
    "🔋 Drivs med vanlig USB 5V-powerbank",
    "🎒 Rymlig och bekväm för vardagen",
    "💧 Vattenavvisande material"
-  ]
+  ],
+  "specs_sv": {
+   "Styrning": "Bluetooth-app (Android & iOS)",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Skärm": "LED i full färg"
+  }
  },
  {
   "id": 2,
@@ -72,7 +77,12 @@
    "💬 Rullande textmeddelanden",
    "📱 App för Android & iOS",
    "🔋 Drivs med vanlig USB 5V-powerbank"
-  ]
+  ],
+  "specs_sv": {
+   "Styrning": "Bluetooth-app (Android & iOS)",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Skärm": "LED i full färg"
+  }
  },
  {
   "id": 3,
@@ -107,7 +117,12 @@
    "🌈 Byt färger & animationer",
    "🔋 Uppladdningsbart batteri",
    "🧢 Bekväm justerbar passform"
-  ]
+  ],
+  "specs_sv": {
+   "Styrning": "Bluetooth-app (Android & iOS)",
+   "Ström": "Uppladdningsbar (USB)",
+   "Skärm": "LED i full färg"
+  }
  },
  {
   "id": 4,
@@ -142,7 +157,12 @@
    "✏️ Custom name or message",
    "🔋 Rechargeable via USB",
    "🌙 Highly visible at night"
-  ]
+  ],
+  "specs_sv": {
+   "Styrning": "Bluetooth-app (Android & iOS)",
+   "Ström": "Uppladdningsbar (USB)",
+   "Skärm": "LED i full färg"
+  }
  },
  {
   "category": "Backpacks",
@@ -165,7 +185,14 @@
   "name_sv": "demonögon-rustning",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "36*48*17.5cm",
+   "Material": "High Quality PC Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "48 × 96"
+  }
  },
  {
   "category": "Backpacks",
@@ -188,7 +215,14 @@
   "name_sv": "LED astronaut ryggsäck",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "43.7*34*12.5cm",
+   "Material": "High Quality PC Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  }
  },
  {
   "category": "Backpacks",
@@ -212,7 +246,14 @@
   "name_sv": "järnriddare",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "38*49.5*20cm",
+   "Material": "High Quality PC Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "32 × 60"
+  }
  },
  {
   "category": "Backpacks",
@@ -236,7 +277,14 @@
   "name_sv": "LED ryggsäck B302",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "32*43*16cm",
+   "Material": "High Quality PU Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  }
  },
  {
   "category": "Backpacks",
@@ -259,7 +307,14 @@
   "name_sv": "LED dödskalle ryggsäck",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "41*30*14.8cm",
+   "Material": "High Quality PC Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "20 × 64"
+  }
  },
  {
   "category": "Backpacks",
@@ -283,7 +338,14 @@
   "name_sv": "LED cykel ryggsäck",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "40*50*20cm",
+   "Material": "High Quality PC Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "32 × 60"
+  }
  },
  {
   "category": "Backpacks",
@@ -307,7 +369,14 @@
   "name_sv": "LED panda ryggsäck",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "35*31.7*9cm",
+   "Material": "High Quality PC Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "16 × 64"
+  }
  },
  {
   "category": "Backpacks",
@@ -331,7 +400,14 @@
   "name_sv": "LED ryggsäck B308",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "29*41*14cm",
+   "Material": "High Quality PU Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "96 × 128"
+  }
  },
  {
   "category": "Backpacks",
@@ -355,7 +431,14 @@
   "name_sv": "LED fladdermus ryggsäck",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "26.8*23*9.5cm",
+   "Material": "High Quality PC Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "14 × 62"
+  }
  },
  {
   "category": "Backpacks",
@@ -378,7 +461,14 @@
   "name_sv": "LED ryggsäck 601",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "27.5*31*13cm",
+   "Material": "High Quality PU Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  }
  },
  {
   "category": "Backpacks",
@@ -403,7 +493,14 @@
   "name_sv": "lilla monstret ryggsäck 3232K",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "28*36*10cm",
+   "Material": "High Quality Polyester Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "32 × 32"
+  }
  },
  {
   "category": "Backpacks",
@@ -427,7 +524,14 @@
   "name_sv": "astronaut ryggsäck MINI",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "20*15.4*6.4cm",
+   "Material": "High Quality PC Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "32 × 32"
+  }
  },
  {
   "category": "Backpacks",
@@ -453,7 +557,14 @@
   "name_sv": "LED ryggsäck B201",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "35*41*10cm",
+   "Material": "High Quality Polyester Fabr",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  }
  },
  {
   "category": "Backpacks",
@@ -477,7 +588,14 @@
   "name_sv": "LED ryggsäck B202",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
-  "category_sv": "Ryggsäckar"
+  "category_sv": "Ryggsäckar",
+  "specs_sv": {
+   "Storlek": "35*41*10cm",
+   "Material": "High Quality Polyester Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "48 × 48"
+  }
  },
  {
   "category": "Bags",
@@ -501,7 +619,14 @@
   "name_sv": "änglaögon midjeväska B132",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Snygg väska med inbyggd LED-skärm. Byt bild eller budskap när du vill från appen.",
-  "category_sv": "Väskor"
+  "category_sv": "Väskor",
+  "specs_sv": {
+   "Storlek": "37*16*7.5cm",
+   "Material": "High Quality PU Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "32 × 32"
+  }
  },
  {
   "category": "Bags",
@@ -526,7 +651,14 @@
   "name_sv": "LED axelväska B104",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Snygg väska med inbyggd LED-skärm. Byt bild eller budskap när du vill från appen.",
-  "category_sv": "Väskor"
+  "category_sv": "Väskor",
+  "specs_sv": {
+   "Storlek": "20.5*31*7cm",
+   "Material": "High Quality PU Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  }
  },
  {
   "category": "Wearables",
@@ -550,7 +682,14 @@
   "name_sv": "LED keps MB1632",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Bärbar LED-skärm du styr från mobilen – visa namn, loggor eller budskap.",
-  "category_sv": "Bärbart"
+  "category_sv": "Bärbart",
+  "specs_sv": {
+   "Storlek": "24*9cm",
+   "Material": "Cotton Fabric",
+   "Ström": "Lithium Battery",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "16 × 32"
+  }
  },
  {
   "category": "Wearables",
@@ -575,7 +714,14 @@
   "name_sv": "LED väst Y102",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Bärbar LED-skärm du styr från mobilen – visa namn, loggor eller budskap.",
-  "category_sv": "Bärbart"
+  "category_sv": "Bärbart",
+  "specs_sv": {
+   "Storlek": "27*27cm",
+   "Material": "High Quality PU Fabric",
+   "Ström": "USB 5V – fungerar med valfri powerbank",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "64 × 64"
+  }
  },
  {
   "category": "Wearables",
@@ -600,7 +746,14 @@
   "name_sv": "LED t-shirt T1632",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Bärbar LED-skärm du styr från mobilen – visa namn, loggor eller budskap.",
-  "category_sv": "Bärbart"
+  "category_sv": "Bärbart",
+  "specs_sv": {
+   "Storlek": "M/L/XL/XXL",
+   "Material": "Cotton Fabric",
+   "Ström": "Lithium Battery",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "16 × 32"
+  }
  },
  {
   "category": "Wearables",
@@ -623,7 +776,14 @@
   "name_sv": "LED glasögon EYE1462",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Bärbar LED-skärm du styr från mobilen – visa namn, loggor eller budskap.",
-  "category_sv": "Bärbart"
+  "category_sv": "Bärbart",
+  "specs_sv": {
+   "Storlek": "19*5.8cm",
+   "Material": "ABS material",
+   "Ström": "Lithium Battery",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "14 × 62"
+  }
  },
  {
   "category": "Accessories",
@@ -647,7 +807,14 @@
   "name_sv": "LED sportflaska M1248",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Tillbehör med inbyggd LED-skärm för egna budskap.",
-  "category_sv": "Tillbehör"
+  "category_sv": "Tillbehör",
+  "specs_sv": {
+   "Storlek": "8*23cm",
+   "Material": "PPSU Materiall",
+   "Ström": "Lithium Battery",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "12 × 48"
+  }
  },
  {
   "category": "Accessories",
@@ -669,7 +836,11 @@
   "name_sv": "LED-ögonpaneler till ryggsäck",
   "tagline_sv": "Ge din väska levande ögon",
   "description_sv": "Programmerbara LED-ögon som ger ryggsäcken liv. Välj blinkande och animerade uttryck från appen.",
-  "category_sv": "Tillbehör"
+  "category_sv": "Tillbehör",
+  "specs_sv": {
+   "Styrning": "App (Bluetooth)",
+   "Skärm": "LED i full färg"
+  }
  },
  {
   "category": "Accessories",
@@ -687,7 +858,10 @@
   "name_sv": "LED-ljusstavar till fest",
   "tagline_sv": "Lys upp festen",
   "description_sv": "Färgglada lysande LED-stavar för fester, konserter och event.",
-  "category_sv": "Tillbehör"
+  "category_sv": "Tillbehör",
+  "specs_sv": {
+   "Skärm": "Multi-color LED"
+  }
  },
  {
   "category": "Bike & Helmet",
@@ -710,7 +884,14 @@
   "name_sv": "LED hjälmlampa",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Programmerbar LED-skärm för cykel och hjälm – signaler, pilar och budskap som syns och håller dig synlig.",
-  "category_sv": "Cykel & hjälm"
+  "category_sv": "Cykel & hjälm",
+  "specs_sv": {
+   "Storlek": "12*7.2*3.8cm",
+   "Material": "ABS Material",
+   "Ström": "USB 5V",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "16 × 32"
+  }
  },
  {
   "category": "Bike & Helmet",
@@ -734,7 +915,14 @@
   "name_sv": "cykellampa BK1616",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Programmerbar LED-skärm för cykel och hjälm – signaler, pilar och budskap som syns och håller dig synlig.",
-  "category_sv": "Cykel & hjälm"
+  "category_sv": "Cykel & hjälm",
+  "specs_sv": {
+   "Storlek": "5*5*2.6cm",
+   "Material": "ABS Material",
+   "Ström": "Lithium Battery",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "16 × 16"
+  }
  },
  {
   "category": "Bike & Helmet",
@@ -758,7 +946,14 @@
   "name_sv": "LED cykelskärm BK536",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Programmerbar LED-skärm för cykel och hjälm – signaler, pilar och budskap som syns och håller dig synlig.",
-  "category_sv": "Cykel & hjälm"
+  "category_sv": "Cykel & hjälm",
+  "specs_sv": {
+   "Storlek": "19.5*3*1.5cm",
+   "Material": "ABS material",
+   "Ström": "5V",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "5 × 36"
+  }
  },
  {
   "category": "Bike & Helmet",
@@ -783,7 +978,14 @@
   "name_sv": "cykellampa BK3232",
   "tagline_sv": "Programmerbar LED-skärm",
   "description_sv": "Programmerbar LED-skärm för cykel och hjälm – signaler, pilar och budskap som syns och håller dig synlig.",
-  "category_sv": "Cykel & hjälm"
+  "category_sv": "Cykel & hjälm",
+  "specs_sv": {
+   "Storlek": "10.5*10.5*1.5cm",
+   "Material": "ABS Material",
+   "Ström": "Lithium Battery",
+   "Styrning": "App (Bluetooth)",
+   "LED matrix": "32 × 32"
+  }
  },
  {
   "category": "Flexible Displays",
@@ -854,7 +1056,12 @@
   "name_sv": "Flexibel LED-skärm – S-serien",
   "tagline_sv": "Finns i många storlekar",
   "description_sv": "Mjuka, flexibla LED-skärmar som fäster på fönster och bilglas. Styr med appen – perfekt för bilar, butiker och kaféer.",
-  "category_sv": "Flexibla skärmar"
+  "category_sv": "Flexibla skärmar",
+  "specs_sv": {
+   "Material": "PU Glue (flexible)",
+   "Ström": "USB 5V or 12V & 110-220V",
+   "Styrning": "App (Bluetooth)"
+  }
  },
  {
   "category": "Flexible Displays",
@@ -947,7 +1154,12 @@
   "name_sv": "Flexibel LED-skärm – S/P-serien",
   "tagline_sv": "Finns i många storlekar",
   "description_sv": "Större flexibla LED-skärmar för lastbilar, bussar, butiksfönster och bilar. Perfekt för animerade ögon, skyltar och budskap.",
-  "category_sv": "Flexibla skärmar"
+  "category_sv": "Flexibla skärmar",
+  "specs_sv": {
+   "Material": "PU Glue (flexible)",
+   "Ström": "USB 5V or 12V & 110-220V",
+   "Styrning": "App (Bluetooth)"
+  }
  },
  {
   "category": "Flexible Displays",
@@ -1021,7 +1233,12 @@
   "name_sv": "Ultratunn LED-skärm – K-serien",
   "tagline_sv": "Finns i många storlekar",
   "description_sv": "Tunna LED-skyltar med aluminiumram som kan hängas i fönster eller placeras i bil. Perfekt för kaféer, butiker och kampanjer.",
-  "category_sv": "Flexibla skärmar"
+  "category_sv": "Flexibla skärmar",
+  "specs_sv": {
+   "Material": "Aluminum frame",
+   "Ström": "USB 5V",
+   "Styrning": "App (Bluetooth)"
+  }
  },
  {
   "category": "Flexible Displays",
@@ -1042,6 +1259,10 @@
   "name_sv": "Mini flexibel LED-skärm",
   "tagline_sv": "Liten, böjbar, appstyrd",
   "description_sv": "En kompakt flexibel LED-skärm du styr från mobilen. Visa rullande text, emojis och animationer på väskor, jackor och mer.",
-  "category_sv": "Flexibla skärmar"
+  "category_sv": "Flexibla skärmar",
+  "specs_sv": {
+   "Styrning": "App (Bluetooth)",
+   "Skärm": "Full-color flexible LED"
+  }
  }
 ]
