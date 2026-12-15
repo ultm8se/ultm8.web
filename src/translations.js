@@ -30,16 +30,16 @@ export const translations = {
     loading: "Loading...",
     rights: "All rights reserved",
     // النص الجديد هنا
-    priceBanner1: "🎄 Christmas gift? Order by 20 December for delivery before Christmas in Sweden. Free home delivery in Stockholm until 23 December. Order via",
+    priceBanner1: "🎄 Christmas gift? Order by 20 December for delivery before Christmas in Sweden. Free delivery at a meeting in Stockholm until 23 December. Order via",
     modalPriceBtn: "Order via DM on Instagram"
   },
   sv: {
     navProducts: "Produkter",
     navContact: "Kontakt",
-    heroBadge: "Fri hemleverans i Stockholm 🚚",
-    heroTitle1: "LED-ryggsäckar, kepsar &",
+    heroBadge: "Fri leverans vid möte i Stockholm 🚚",
+    heroTitle1: "Innovativa smarta produkter: exempelvis LED-ryggsäckar, kepsar &",
     heroTitle2: "hundhalsband med egen text",
-    heroDesc: "Byt budskap från mobilen — syns i mörkret, säger det utan ett ord. Fri hemleverans i Stockholm.",
+    heroDesc: "Byt budskap från mobilen — syns i mörkret, säger det utan ett ord. Fri leverans vid möte i Stockholm.",
     heroBtn: "Utforska produkter ↓",
     productsTitle: "Våra",
     productsTitleSpan: "Produkter",
@@ -63,7 +63,7 @@ export const translations = {
     loading: "Laddar...",
     rights: "Alla rättigheter förbehållna",
     // النص الجديد هنا
-    priceBanner1: "🎄 Julklapp? Beställ senast 20 december för leverans före jul inom Sverige. Fri hemleverans i Stockholm t.o.m. 23 december. Beställ via",
+    priceBanner1: "🎄 Julklapp? Beställ senast 20 december för leverans före jul inom Sverige. Fri leverans vid möte i Stockholm t.o.m. 23 december. Beställ via",
     modalPriceBtn: "Beställ via DM på Instagram"
   }
 }

@@ -190,7 +190,7 @@ function HomePage() {
 
       {/* Footer */}
               <section className="grid grid-cols-1 sm:grid-cols-3 gap-3 my-10 text-center">
-          <div className="border border-white/15 rounded-2xl p-4"><div className="text-2xl mb-1">🚚</div><div className="font-bold">{lang === 'sv' ? 'Fri hemleverans i Stockholm' : 'Free home delivery in Stockholm'}</div><div className="text-sm text-white/70">{lang === 'sv' ? 'Skickas från Sverige, leverans vanligtvis inom ca 2 dagar.' : 'Ships from Sweden, usually delivered in about 2 days.'}</div></div>
+          <div className="border border-white/15 rounded-2xl p-4"><div className="text-2xl mb-1">🚚</div><div className="font-bold">{lang === 'sv' ? 'Fri leverans vid möte i Stockholm' : 'Free delivery at a meeting in Stockholm'}</div><div className="text-sm text-white/70">{lang === 'sv' ? 'Skickas från Sverige, leverans vanligtvis inom ca 7 dagar.' : 'Ships from Sweden, usually delivered in about 7 days.'}</div></div>
           <div className="border border-white/15 rounded-2xl p-4"><div className="text-2xl mb-1">💳</div><div className="font-bold">{lang === 'sv' ? 'Betalning' : 'Payment'}</div><div className="text-sm text-white/70">Swish, {lang === 'sv' ? 'kort eller kontant' : 'card or cash'}.</div></div>
           <div className="border border-white/15 rounded-2xl p-4"><div className="text-2xl mb-1">↩️</div><div className="font-bold">{lang === 'sv' ? '14 dagars ångerrätt' : '14-day right of withdrawal'}</div><div className="text-sm text-white/70">{lang === 'sv' ? 'Du har rätt att ångra köpet inom 14 dagar från mottagandet. Kontakta oss via DM eller e-post så hjälper vi dig med returen. Varan ska vara oanvänd och i originalskick.' : 'Contact us by DM and we will help you.'}</div></div>
         </section>

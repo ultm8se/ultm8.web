@@ -63,7 +63,7 @@ export default function ProductPage() {
       <div className="max-w-4xl mx-auto">
         <div className="flex justify-between items-center mb-6"><Link to="/" className="text-cyan-400 hover:text-white transition font-semibold">
           ← {lang === 'sv' ? 'Tillbaka till alla produkter' : 'Back to all products'}</Link>        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 my-6 text-center text-sm">
-          <div className="border border-white/15 rounded-2xl p-3">🚚 {lang === 'sv' ? 'Fri hemleverans i Stockholm · ca 2 dagar i Sverige' : 'Free Stockholm delivery · about 2 days in Sweden'}</div>
+          <div className="border border-white/15 rounded-2xl p-3">🚚 {lang === 'sv' ? 'Fri leverans vid möte i Stockholm · ca 7 dagar i Sverige' : 'Free meeting delivery in Stockholm · about 7 days in Sweden'}</div>
           <div className="border border-white/15 rounded-2xl p-3">💳 Swish, {lang === 'sv' ? 'kort eller kontant' : 'card or cash'}</div>
           <div className="border border-white/15 rounded-2xl p-3">↩️ {lang === 'sv' ? '14 dagars ångerrätt' : '14-day right of withdrawal'}</div>
         </div>
@@ -79,7 +79,7 @@ export default function ProductPage() {
             <h1 className="text-3xl md:text-4xl font-black mt-2">{lang === 'sv' ? (product.name_sv || product.name) : product.name}</h1>
             {product.tagline && <p className="text-neon font-semibold mt-2">{lang === 'sv' ? (product.tagline_sv || product.tagline) : product.tagline}</p>}
             {product.price && <p className="text-3xl font-black mt-4">{product.price} kr</p>}
-            <p className="text-white/70 mt-3 text-sm">Fri hemleverans i Stockholm. Vi skickar från vårt lager i Sverige med PostNord eller annan fraktfirma, frakt betalas av kunden och leveransen tar vanligtvis cirka 2 dagar. Beställ senast 20 december för jul, Stockholm t.o.m. 23 december.</p>
+            <p className="text-white/70 mt-3 text-sm">Fri leverans vid möte i Stockholm. Vi skickar från vårt lager i Sverige med PostNord eller annan fraktfirma, frakt betalas av kunden och leveransen tar vanligtvis cirka 7 dagar. Beställ senast 20 december för jul, Stockholm t.o.m. 23 december.</p>
             <p className="text-white/70 mt-4">{lang === 'sv' ? (product.description_sv || product.description) : product.description}</p>
             
             {product.powerbank && (
