@@ -62,7 +62,12 @@ export default function ProductPage() {
     <div className="min-h-screen bg-[#07070d] text-white p-4 md:p-10">
       <div className="max-w-4xl mx-auto">
         <div className="flex justify-between items-center mb-6"><Link to="/" className="text-cyan-400 hover:text-white transition font-semibold">
-          ← {lang === 'sv' ? 'Tillbaka till alla produkter' : 'Back to all products'}</Link><div className="flex gap-1 border border-white/20 rounded-full p-1 text-xs"><button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full ${lang === 'sv' ? 'bg-white text-black font-bold' : ''}`}>SV</button><button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full ${lang === 'en' ? 'bg-white text-black font-bold' : ''}`}>EN</button></div></div>
+          ← {lang === 'sv' ? 'Tillbaka till alla produkter' : 'Back to all products'}</Link>        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 my-6 text-center text-sm">
+          <div className="border border-white/15 rounded-2xl p-3">🚚 {lang === 'sv' ? 'Fri hemleverans i Stockholm · ca 2 dagar i Sverige' : 'Free Stockholm delivery · about 2 days in Sweden'}</div>
+          <div className="border border-white/15 rounded-2xl p-3">💳 Swish, {lang === 'sv' ? 'kort eller kontant' : 'card or cash'}</div>
+          <div className="border border-white/15 rounded-2xl p-3">↩️ {lang === 'sv' ? 'Retur inom 48 timmar' : 'Returns within 48 hours'}</div>
+        </div>
+<div className="flex gap-1 border border-white/20 rounded-full p-1 text-xs"><button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full ${lang === 'sv' ? 'bg-white text-black font-bold' : ''}`}>SV</button><button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full ${lang === 'en' ? 'bg-white text-black font-bold' : ''}`}>EN</button></div></div>
         
         <div className="grid md:grid-cols-2 gap-8 bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10">
           <div className="bg-white rounded-xl overflow-hidden">
