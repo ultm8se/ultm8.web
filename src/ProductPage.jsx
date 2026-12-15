@@ -24,7 +24,7 @@ export default function ProductPage() {
   useEffect(() => {
     if (product) {
       // 1. تغيير عنوان الصفحة
-      document.title = `${product.name} | ULTM8`
+      document.title = `${lang === 'sv' ? (product.name_sv || product.name) : product.name} | ULTM8`
       
       // 2. تحديث وصف الصفحة
       let metaDescription = document.querySelector('meta[name="description"]')
@@ -58,22 +58,21 @@ export default function ProductPage() {
   return (
     <div className="min-h-screen bg-[#07070d] text-white p-4 md:p-10">
       <div className="max-w-4xl mx-auto">
-        <Link to="/" className="inline-block mb-6 text-cyan-400 hover:text-white transition font-semibold">
-          ← {lang === 'sv' ? 'Tillbaka till alla produkter' : 'Back to all products'}
-        </Link>
+        <div className="flex justify-between items-center mb-6"><Link to="/" className="text-cyan-400 hover:text-white transition font-semibold">
+          ← {lang === 'sv' ? 'Tillbaka till alla produkter' : 'Back to all products'}</Link><div className="flex gap-1 border border-white/20 rounded-full p-1 text-xs"><button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full ${lang === 'sv' ? 'bg-white text-black font-bold' : ''}`}>SV</button><button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full ${lang === 'en' ? 'bg-white text-black font-bold' : ''}`}>EN</button></div></div>
         
         <div className="grid md:grid-cols-2 gap-8 bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10">
           <div className="bg-white rounded-xl overflow-hidden">
-            <img src={product.images[0]} alt={product.name} className={`w-full aspect-square ${product.fit === 'contain' ? 'object-contain p-4' : 'object-cover'}`} />
+            <img src={product.images[0]} alt={lang === 'sv' ? (product.name_sv || product.name) : product.name} className={`w-full aspect-square ${product.fit === 'contain' ? 'object-contain p-4' : 'object-cover'}`} />
           </div>
           
           <div>
-            <span className="text-xs tracking-widest text-cyan-300 uppercase">{product.category}</span>
-            <h1 className="text-3xl md:text-4xl font-black mt-2">{product.name}</h1>
-            {product.tagline && <p className="text-neon font-semibold mt-2">{product.tagline}</p>}
+            <span className="text-xs tracking-widest text-cyan-300 uppercase">{lang === 'sv' ? (product.category_sv || product.category) : product.category}</span>
+            <h1 className="text-3xl md:text-4xl font-black mt-2">{lang === 'sv' ? (product.name_sv || product.name) : product.name}</h1>
+            {product.tagline && <p className="text-neon font-semibold mt-2">{lang === 'sv' ? (product.tagline_sv || product.tagline) : product.tagline}</p>}
             {product.price && <p className="text-3xl font-black mt-4">{product.price} kr</p>}
             <p className="text-white/70 mt-3 text-sm">Fri hemleverans i Stockholm. Vi skickar från vårt lager i Sverige med PostNord eller annan fraktfirma, frakt betalas av kunden och leveransen tar vanligtvis cirka 2 dagar. Beställ senast 20 december för jul, Stockholm t.o.m. 23 december.</p>
-            <p className="text-white/70 mt-4">{product.description}</p>
+            <p className="text-white/70 mt-4">{lang === 'sv' ? (product.description_sv || product.description) : product.description}</p>
             
             {product.powerbank && (
               <div className="mt-5 rounded-xl border border-cyan-400/30 bg-cyan-400/10 px-4 py-3 text-sm text-cyan-100">
@@ -83,7 +82,7 @@ export default function ProductPage() {
             
             {product.features && (
               <ul className="mt-5 space-y-2 text-sm text-white/80">
-                {product.features.map(f => <li key={f}>{f}</li>)}
+                {(lang === 'sv' ? (product.features_sv || product.features) : product.features).map(f => <li key={f}>{f}</li>)}
               </ul>
             )}
             

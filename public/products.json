@@ -26,7 +26,17 @@
   "featured": true,
   "powerbank": true,
   "price": 599,
-  "name_sv": "LED-ryggsäck med egen text"
+  "name_sv": "LED-ryggsäck med egen text",
+  "tagline_sv": "Din rygg, din skylt.",
+  "description_sv": "Stick ut från mängden med en LED-skärm i full färg på ryggen. Ladda ner appen och visa egen text, animationer och bilder. Perfekt för festivaler, konserter, skolan eller som en unik julklapp.",
+  "category_sv": "Ryggsäckar",
+  "features_sv": [
+   "📱 Appstyrd via Bluetooth – ladda upp bilder, videor & text",
+   "🎨 Skärm i full färg, ljus även i dagsljus",
+   "🔋 Drivs med vanlig USB 5V-powerbank",
+   "🎒 Rymlig och bekväm för vardagen",
+   "💧 Vattenavvisande material"
+  ]
  },
  {
   "id": 2,
@@ -53,7 +63,16 @@
   "featured": true,
   "powerbank": true,
   "price": 320,
-  "name_sv": "LED-midjeväska med egen text"
+  "name_sv": "LED-midjeväska med egen text",
+  "tagline_sv": "Visa ditt lag. Visa ditt humör.",
+  "description_sv": "En snygg midjeväska/crossbody med LED-skärm. Visa klubblogga, en hälsning eller valfri text. Fungerar med Android och iPhone via Bluetooth.",
+  "category_sv": "Väskor",
+  "features_sv": [
+   "⚽ Visa klubbloggor & bilder",
+   "💬 Rullande textmeddelanden",
+   "📱 App för Android & iOS",
+   "🔋 Drivs med vanlig USB 5V-powerbank"
+  ]
  },
  {
   "id": 3,
@@ -79,7 +98,16 @@
   },
   "featured": true,
   "price": 249,
-  "name_sv": "LED-keps med text"
+  "name_sv": "LED-keps med text",
+  "tagline_sv": "Säg det utan ett ord.",
+  "description_sv": "En klassisk snapback med programmerbar LED-skärm i full färg. Byt färger, rulla text och visa animationer till fester, event och nyår.",
+  "category_sv": "Bärbart",
+  "features_sv": [
+   "📱 Programmerbar från mobilen",
+   "🌈 Byt färger & animationer",
+   "🔋 Uppladdningsbart batteri",
+   "🧢 Bekväm justerbar passform"
+  ]
  },
  {
   "id": 4,
@@ -105,7 +133,16 @@
   },
   "featured": true,
   "price": 199,
-  "name_sv": "LED-hundhalsband med egen text"
+  "name_sv": "LED-hundhalsband med egen text",
+  "tagline_sv": "Låt din hund prata.",
+  "description_sv": "Ett hållbart, justerbart halsband med ljus rullande LED-skärm. Visa hundens namn eller ditt telefonnummer – bra för säkerhet och stil på kvällspromenaden.",
+  "category_sv": "Husdjur",
+  "features_sv": [
+   "📱 Bluetooth connection with the app",
+   "✏️ Custom name or message",
+   "🔋 Rechargeable via USB",
+   "🌙 Highly visible at night"
+  ]
  },
  {
   "category": "Backpacks",
@@ -124,7 +161,11 @@
   ],
   "fit": "contain",
   "id": 5,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "demonögon-rustning",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -143,7 +184,11 @@
   ],
   "fit": "contain",
   "id": 6,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED astronaut ryggsäck",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -163,7 +208,11 @@
   ],
   "fit": "contain",
   "id": 7,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "järnriddare",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -183,7 +232,11 @@
   ],
   "fit": "contain",
   "id": 8,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED ryggsäck B302",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -202,7 +255,11 @@
   ],
   "fit": "contain",
   "id": 9,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED dödskalle ryggsäck",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -222,7 +279,11 @@
   ],
   "fit": "contain",
   "id": 10,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED cykel ryggsäck",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -242,7 +303,11 @@
   ],
   "fit": "contain",
   "id": 11,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED panda ryggsäck",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -262,7 +327,11 @@
   ],
   "fit": "contain",
   "id": 12,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED ryggsäck B308",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -282,7 +351,11 @@
   ],
   "fit": "contain",
   "id": 13,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED fladdermus ryggsäck",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -301,7 +374,11 @@
   ],
   "fit": "contain",
   "id": 14,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED ryggsäck 601",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -322,7 +399,11 @@
   ],
   "fit": "contain",
   "id": 15,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "lilla monstret ryggsäck 3232K",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -342,7 +423,11 @@
   ],
   "fit": "contain",
   "id": 16,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "astronaut ryggsäck MINI",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -364,7 +449,11 @@
   ],
   "fit": "contain",
   "id": 17,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED ryggsäck B201",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Backpacks",
@@ -384,7 +473,11 @@
   ],
   "fit": "contain",
   "id": 18,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED ryggsäck B202",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Ryggsäck med programmerbar LED-skärm. Visa bilder, animationer och text från mobilen – gjord för att synas.",
+  "category_sv": "Ryggsäckar"
  },
  {
   "category": "Bags",
@@ -404,7 +497,11 @@
   ],
   "fit": "contain",
   "id": 19,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "änglaögon midjeväska B132",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Snygg väska med inbyggd LED-skärm. Byt bild eller budskap när du vill från appen.",
+  "category_sv": "Väskor"
  },
  {
   "category": "Bags",
@@ -425,7 +522,11 @@
   ],
   "fit": "contain",
   "id": 20,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED axelväska B104",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Snygg väska med inbyggd LED-skärm. Byt bild eller budskap när du vill från appen.",
+  "category_sv": "Väskor"
  },
  {
   "category": "Wearables",
@@ -445,7 +546,11 @@
    "/images/cat/p8-led-baseball-cap-mb1632-16-32-1.jpg"
   ],
   "fit": "contain",
-  "id": 21
+  "id": 21,
+  "name_sv": "LED keps MB1632",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Bärbar LED-skärm du styr från mobilen – visa namn, loggor eller budskap.",
+  "category_sv": "Bärbart"
  },
  {
   "category": "Wearables",
@@ -466,7 +571,11 @@
   ],
   "fit": "contain",
   "id": 22,
-  "powerbank": true
+  "powerbank": true,
+  "name_sv": "LED väst Y102",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Bärbar LED-skärm du styr från mobilen – visa namn, loggor eller budskap.",
+  "category_sv": "Bärbart"
  },
  {
   "category": "Wearables",
@@ -487,7 +596,11 @@
    "/images/web/w26.jpg"
   ],
   "fit": "contain",
-  "id": 23
+  "id": 23,
+  "name_sv": "LED t-shirt T1632",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Bärbar LED-skärm du styr från mobilen – visa namn, loggor eller budskap.",
+  "category_sv": "Bärbart"
  },
  {
   "category": "Wearables",
@@ -506,7 +619,11 @@
    "/images/hd/hd-32-9.jpg"
   ],
   "fit": "contain",
-  "id": 24
+  "id": 24,
+  "name_sv": "LED glasögon EYE1462",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Bärbar LED-skärm du styr från mobilen – visa namn, loggor eller budskap.",
+  "category_sv": "Bärbart"
  },
  {
   "category": "Accessories",
@@ -526,7 +643,11 @@
    "/images/web/w27.jpg"
   ],
   "fit": "contain",
-  "id": 25
+  "id": 25,
+  "name_sv": "LED sportflaska M1248",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Tillbehör med inbyggd LED-skärm för egna budskap.",
+  "category_sv": "Tillbehör"
  },
  {
   "category": "Accessories",
@@ -544,7 +665,11 @@
    "/images/web/w32.jpg",
    "/images/web/w33.jpg"
   ],
-  "fit": "contain"
+  "fit": "contain",
+  "name_sv": "LED-ögonpaneler till ryggsäck",
+  "tagline_sv": "Ge din väska levande ögon",
+  "description_sv": "Programmerbara LED-ögon som ger ryggsäcken liv. Välj blinkande och animerade uttryck från appen.",
+  "category_sv": "Tillbehör"
  },
  {
   "category": "Accessories",
@@ -558,7 +683,11 @@
   "images": [
    "/images/web/w37.jpg"
   ],
-  "fit": "contain"
+  "fit": "contain",
+  "name_sv": "LED-ljusstavar till fest",
+  "tagline_sv": "Lys upp festen",
+  "description_sv": "Färgglada lysande LED-stavar för fester, konserter och event.",
+  "category_sv": "Tillbehör"
  },
  {
   "category": "Bike & Helmet",
@@ -577,7 +706,11 @@
    "/images/hd/hd-37-1.jpg"
   ],
   "fit": "contain",
-  "id": 28
+  "id": 28,
+  "name_sv": "LED hjälmlampa",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Programmerbar LED-skärm för cykel och hjälm – signaler, pilar och budskap som syns och håller dig synlig.",
+  "category_sv": "Cykel & hjälm"
  },
  {
   "category": "Bike & Helmet",
@@ -597,7 +730,11 @@
    "/images/web/w9.jpg"
   ],
   "fit": "contain",
-  "id": 29
+  "id": 29,
+  "name_sv": "cykellampa BK1616",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Programmerbar LED-skärm för cykel och hjälm – signaler, pilar och budskap som syns och håller dig synlig.",
+  "category_sv": "Cykel & hjälm"
  },
  {
   "category": "Bike & Helmet",
@@ -617,7 +754,11 @@
    "/images/web/w12.jpg"
   ],
   "fit": "contain",
-  "id": 30
+  "id": 30,
+  "name_sv": "LED cykelskärm BK536",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Programmerbar LED-skärm för cykel och hjälm – signaler, pilar och budskap som syns och håller dig synlig.",
+  "category_sv": "Cykel & hjälm"
  },
  {
   "category": "Bike & Helmet",
@@ -638,7 +779,11 @@
    "/images/web/w8.jpg"
   ],
   "fit": "contain",
-  "id": 31
+  "id": 31,
+  "name_sv": "cykellampa BK3232",
+  "tagline_sv": "Programmerbar LED-skärm",
+  "description_sv": "Programmerbar LED-skärm för cykel och hjälm – signaler, pilar och budskap som syns och håller dig synlig.",
+  "category_sv": "Cykel & hjälm"
  },
  {
   "category": "Flexible Displays",
@@ -705,7 +850,11 @@
   ],
   "tagline": "Available in many sizes",
   "fit": "contain",
-  "id": 32
+  "id": 32,
+  "name_sv": "Flexibel LED-skärm – S-serien",
+  "tagline_sv": "Finns i många storlekar",
+  "description_sv": "Mjuka, flexibla LED-skärmar som fäster på fönster och bilglas. Styr med appen – perfekt för bilar, butiker och kaféer.",
+  "category_sv": "Flexibla skärmar"
  },
  {
   "category": "Flexible Displays",
@@ -794,7 +943,11 @@
   ],
   "tagline": "Available in many sizes",
   "fit": "cover",
-  "id": 33
+  "id": 33,
+  "name_sv": "Flexibel LED-skärm – S/P-serien",
+  "tagline_sv": "Finns i många storlekar",
+  "description_sv": "Större flexibla LED-skärmar för lastbilar, bussar, butiksfönster och bilar. Perfekt för animerade ögon, skyltar och budskap.",
+  "category_sv": "Flexibla skärmar"
  },
  {
   "category": "Flexible Displays",
@@ -864,7 +1017,11 @@
   ],
   "tagline": "Available in many sizes",
   "fit": "cover",
-  "id": 34
+  "id": 34,
+  "name_sv": "Ultratunn LED-skärm – K-serien",
+  "tagline_sv": "Finns i många storlekar",
+  "description_sv": "Tunna LED-skyltar med aluminiumram som kan hängas i fönster eller placeras i bil. Perfekt för kaféer, butiker och kampanjer.",
+  "category_sv": "Flexibla skärmar"
  },
  {
   "category": "Flexible Displays",
@@ -881,6 +1038,10 @@
    "/images/web/w35.jpg",
    "/images/web/w36.jpg"
   ],
-  "fit": "contain"
+  "fit": "contain",
+  "name_sv": "Mini flexibel LED-skärm",
+  "tagline_sv": "Liten, böjbar, appstyrd",
+  "description_sv": "En kompakt flexibel LED-skärm du styr från mobilen. Visa rullande text, emojis och animationer på väskor, jackor och mer.",
+  "category_sv": "Flexibla skärmar"
  }
 ]

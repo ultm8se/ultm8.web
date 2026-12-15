@@ -51,7 +51,7 @@ function HomePage() {
   }, [])
 
   const cats = ['All', ...new Set(products.map(p => p.category))]
-  const shown = products.filter(p => (cat === 'All' || p.category === cat) && p.name.toLowerCase().includes(q.trim().toLowerCase()))
+  const shown = products.filter(p => (cat === 'All' || p.category === cat) && (p.name + ' ' + (p.name_sv || '')).toLowerCase().includes(q.trim().toLowerCase()))
 
   return (
     <div className="min-h-screen bg-[#07070d] text-white overflow-x-hidden">
@@ -149,12 +149,12 @@ function HomePage() {
               <Link to={`/product/${p.id}`} key={p.id} className="card-glow text-left rounded-[1.25rem] group block">
                 <div className="relative z-10 m-[1px] rounded-[1.2rem] bg-[#0f0f1a] overflow-hidden h-full">
                   <div className="aspect-square bg-white overflow-hidden">
-                    <img src={p.images[0]} alt={p.name} loading="lazy" className={`w-full h-full ${p.fit === 'contain' ? 'object-contain p-3' : 'object-cover'} group-hover:scale-105 transition duration-500`} />
+                    <img src={p.images[0]} alt={lang === 'sv' ? (p.name_sv || p.name) : p.name} loading="lazy" className={`w-full h-full ${p.fit === 'contain' ? 'object-contain p-3' : 'object-cover'} group-hover:scale-105 transition duration-500`} />
                   </div>
                   <div className="p-3 md:p-5">
-                    <span className="text-xs tracking-widest text-cyan-300 uppercase">{p.category}</span>
-                    <h3 className="text-base md:text-xl font-bold mt-1">{p.name}</h3>
-                    <p className="text-white/50 text-xs md:text-sm mt-1">{p.tagline}</p>
+                    <span className="text-xs tracking-widest text-cyan-300 uppercase">{lang === 'sv' ? (p.category_sv || p.category) : p.category}</span>
+                    <h3 className="text-base md:text-xl font-bold mt-1">{lang === 'sv' ? (p.name_sv || p.name) : p.name}</h3>
+                    <p className="text-white/50 text-xs md:text-sm mt-1">{lang === 'sv' ? (p.tagline_sv || p.tagline) : p.tagline}</p>
                     {p.price && <p className="text-lg font-black mt-2">{p.price} kr</p>}
                     <span className="inline-block mt-3 text-sm text-white/60 group-hover:text-white">{t.viewDetails}</span>
                   </div>
