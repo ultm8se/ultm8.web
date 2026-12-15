@@ -33,7 +33,7 @@ export default function ProductPage() {
         metaDescription.setAttribute('name', 'description')
         document.head.appendChild(metaDescription)
       }
-      metaDescription.setAttribute('content', product.description)
+      metaDescription.setAttribute('content', product.description_sv || product.description)
 
       // 3. تحديث صورة المشاركة (Open Graph Image)
       let ogImage = document.querySelector('meta[property="og:image"]')
@@ -44,6 +44,9 @@ export default function ProductPage() {
       }
       // نأخذ أول صورة من صور المنتج
       ogImage.setAttribute('content', `https://ultm8.se${product.images[0]}`)
+      let schema = document.querySelector('script[data-product-schema]')
+      if (!schema) { schema = document.createElement('script'); schema.type = 'application/ld+json'; schema.dataset.productSchema = 'true'; document.head.appendChild(schema) }
+      schema.textContent = JSON.stringify({'@context':'https://schema.org','@type':'Product',name:product.name_sv || product.name,description:product.description_sv || product.description,image:`https://ultm8.se${product.images[0]}`,brand:{'@type':'Brand',name:'Ultm8'},offers:product.price ? {'@type':'Offer',url:`https://ultm8.se/product/${product.id}`,priceCurrency:'SEK',price:product.price,availability:'https://schema.org/InStock'} : undefined})
     }
   }, [product])
 
