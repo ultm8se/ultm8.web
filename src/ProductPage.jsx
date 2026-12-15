@@ -71,6 +71,8 @@ export default function ProductPage() {
             <span className="text-xs tracking-widest text-cyan-300 uppercase">{product.category}</span>
             <h1 className="text-3xl md:text-4xl font-black mt-2">{product.name}</h1>
             {product.tagline && <p className="text-neon font-semibold mt-2">{product.tagline}</p>}
+            {product.price && <p className="text-3xl font-black mt-4">{product.price} kr</p>}
+            <p className="text-white/70 mt-3 text-sm">Fri hemleverans i Stockholm. Vi skickar från vårt lager i Sverige med PostNord eller annan fraktfirma, frakt betalas av kunden och leveransen tar vanligtvis cirka 2 dagar. Beställ senast 20 december för jul, Stockholm t.o.m. 23 december.</p>
             <p className="text-white/70 mt-4">{product.description}</p>
             
             {product.powerbank && (

@@ -10,7 +10,9 @@ const INSTAGRAM_URL = 'https://www.instagram.com/ultm8.se/'
 const SOCIALS = [
   { name: 'Instagram', url: INSTAGRAM_URL, ig: true },
   { name: 'TikTok', url: 'https://www.tiktok.com/@ultm8.se', d: 'M19.600 6.300a4.800 4.800 0 01-3.800-4.300h-3.400v13.300a2.900 2.900 0 11-2-2.800V8.900a6.300 6.300 0 105.400 6.200V9a8.100 8.100 0 004.700 1.500V7.100c-.3 0-.6-.4-.9-.8z' },
-  { name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61596360104000', d: 'M24 12a12 12 0 10-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.900v8.400A12 12 0 0024 12z' },
+  { name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61597300407526', d: 'M24 12a12 12 0 10-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.900v8.400A12 12 0 0024 12z' },
+,
+  { name: 'Threads', url: 'https://www.threads.com/@ultm8.se', d: 'M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm4.7 7.1c-.3-1.6-1.5-2.6-3.2-2.6-2 0-3.5 1.5-3.5 3.5s1.5 3.5 3.5 3.5c1.2 0 2.2-.5 2.8-1.4l-1.2-.8c-.4.5-1 .8-1.6.8-1.1 0-2-.9-2-2.1s.9-2.1 2-2.1c.8 0 1.4.4 1.7 1.1l1.5-.9z' },
 ]
 
 function Socials({ size = 'w-10 h-10' }) {
@@ -153,6 +155,7 @@ function HomePage() {
                     <span className="text-xs tracking-widest text-cyan-300 uppercase">{p.category}</span>
                     <h3 className="text-base md:text-xl font-bold mt-1">{p.name}</h3>
                     <p className="text-white/50 text-xs md:text-sm mt-1">{p.tagline}</p>
+                    {p.price && <p className="text-lg font-black mt-2">{p.price} kr</p>}
                     <span className="inline-block mt-3 text-sm text-white/60 group-hover:text-white">{t.viewDetails}</span>
                   </div>
                 </div>

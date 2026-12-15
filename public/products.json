@@ -24,7 +24,9 @@
    "Display": "Full-color LED"
   },
   "featured": true,
-  "powerbank": true
+  "powerbank": true,
+  "price": 599,
+  "name_sv": "LED-ryggsäck med egen text"
  },
  {
   "id": 2,
@@ -49,7 +51,9 @@
    "Display": "Full-color LED"
   },
   "featured": true,
-  "powerbank": true
+  "powerbank": true,
+  "price": 320,
+  "name_sv": "LED-midjeväska med egen text"
  },
  {
   "id": 3,
@@ -73,7 +77,9 @@
    "Power": "Rechargeable (USB)",
    "Display": "Full-color LED"
   },
-  "featured": true
+  "featured": true,
+  "price": 249,
+  "name_sv": "LED-keps med text"
  },
  {
   "id": 4,
@@ -97,7 +103,9 @@
    "Power": "Rechargeable (USB)",
    "Display": "Full-color LED"
   },
-  "featured": true
+  "featured": true,
+  "price": 199,
+  "name_sv": "LED-hundhalsband med egen text"
  },
  {
   "category": "Backpacks",

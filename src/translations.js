@@ -30,16 +30,16 @@ export const translations = {
     loading: "Loading...",
     rights: "All rights reserved",
     // النص الجديد هنا
-    priceBanner1: "THE FUTURE IS NOW, THINK SMART. For prices & offers, visit our",
-    modalPriceBtn: "Get price & offers on Instagram"
+    priceBanner1: "🎄 Christmas gift? Order by 20 December for delivery before Christmas in Sweden. Free home delivery in Stockholm until 23 December. Order via",
+    modalPriceBtn: "Order via DM on Instagram"
   },
   sv: {
     navProducts: "Produkter",
     navContact: "Kontakt",
-    heroBadge: "LED-BÄRBARA PRODUKTER",
-    heroTitle1: "Bär ditt",
-    heroTitle2: "budskap.",
-    heroDesc: "Ryggsäckar, kepsar, halsband och väskor med programmerbara LED-skärmar i full färg. Ändra vad du visar på några sekunder från din telefon.",
+    heroBadge: "Fri hemleverans i Stockholm 🚚",
+    heroTitle1: "LED-ryggsäckar, kepsar &",
+    heroTitle2: "hundhalsband med egen text",
+    heroDesc: "Byt budskap från mobilen — syns i mörkret, säger det utan ett ord. Fri hemleverans i Stockholm.",
     heroBtn: "Utforska produkter ↓",
     productsTitle: "Våra",
     productsTitleSpan: "Produkter",
@@ -63,7 +63,7 @@ export const translations = {
     loading: "Laddar...",
     rights: "Alla rättigheter förbehållna",
     // النص الجديد هنا
-    priceBanner1: "THE FUTURE IS NOW, THINK SMART. För priser & erbjudanden, besök vår",
-    modalPriceBtn: "Få pris & erbjudanden på Instagram"
+    priceBanner1: "🎄 Julklapp? Beställ senast 20 december för leverans före jul inom Sverige. Fri hemleverans i Stockholm t.o.m. 23 december. Beställ via",
+    modalPriceBtn: "Beställ via DM på Instagram"
   }
 }
