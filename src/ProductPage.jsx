@@ -65,7 +65,7 @@ export default function ProductPage() {
           ← {lang === 'sv' ? 'Tillbaka till alla produkter' : 'Back to all products'}</Link>        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 my-6 text-center text-sm">
           <div className="border border-white/15 rounded-2xl p-3">🚚 {lang === 'sv' ? 'Fri hemleverans i Stockholm · ca 2 dagar i Sverige' : 'Free Stockholm delivery · about 2 days in Sweden'}</div>
           <div className="border border-white/15 rounded-2xl p-3">💳 Swish, {lang === 'sv' ? 'kort eller kontant' : 'card or cash'}</div>
-          <div className="border border-white/15 rounded-2xl p-3">↩️ {lang === 'sv' ? 'Retur inom 48 timmar' : 'Returns within 48 hours'}</div>
+          <div className="border border-white/15 rounded-2xl p-3">↩️ {lang === 'sv' ? '14 dagars ångerrätt' : '14-day right of withdrawal'}</div>
         </div>
 <div className="flex gap-1 border border-white/20 rounded-full p-1 text-xs"><button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full ${lang === 'sv' ? 'bg-white text-black font-bold' : ''}`}>SV</button><button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full ${lang === 'en' ? 'bg-white text-black font-bold' : ''}`}>EN</button></div></div>
         
