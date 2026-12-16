@@ -106,9 +106,9 @@ function HomePage() {
           </div>
           <div className="relative flex justify-center mt-12 md:mt-0">
             <div className="absolute inset-8 bg-gradient-to-tr from-fuchsia-500/40 to-cyan-400/40 blur-3xl rounded-full" />
-            <img src="/images/bag-emoji.jpg" alt="LED backpack" className="floaty relative w-64 md:w-96 rounded-3xl shadow-2xl shadow-fuchsia-500/30" />
-            <img src="/images/cap-newyear.jpg" alt="LED cap" className="floaty absolute -bottom-6 -left-2 md:left-0 w-24 md:w-40 rounded-2xl border border-white/20 shadow-xl" style={{ animationDelay: '1s' }} />
-            <img src="/images/collar-2.jpg" alt="LED collar" className="floaty absolute -top-4 -right-2 md:right-0 w-20 md:w-36 rounded-2xl border border-white/20 shadow-xl" style={{ animationDelay: '2s' }} />
+            <img src="/images/bag-emoji.jpg" alt="LED-ryggsäck med egen text i Stockholm" className="floaty relative w-64 md:w-96 rounded-3xl shadow-2xl shadow-fuchsia-500/30" />
+            <img src="/images/cap-newyear.jpg" alt="LED-keps med egen text" className="floaty absolute -bottom-6 -left-2 md:left-0 w-24 md:w-40 rounded-2xl border border-white/20 shadow-xl" style={{ animationDelay: '1s' }} />
+            <img src="/images/collar-2.jpg" alt="LED-hundhalsband med egen text" className="floaty absolute -top-4 -right-2 md:right-0 w-20 md:w-36 rounded-2xl border border-white/20 shadow-xl" style={{ animationDelay: '2s' }} />
           </div>
         </div>
       </section>
@@ -164,6 +164,21 @@ function HomePage() {
           </div>
         )}
       </main>
+
+      {/* SEO: popular products in Stockholm */}
+      <section className="max-w-6xl mx-auto px-4 py-14">
+        <h2 className="text-3xl font-black">{lang === 'sv' ? 'Populära LED-produkter med egen text i Stockholm' : 'Popular LED products with your own text in Stockholm'}</h2>
+        <p className="text-white/60 mt-3 max-w-3xl">{lang === 'sv' ? 'Ultm8 säljer innovativa smarta produkter som styrs från mobilen. Beställ via DM på Instagram: fri leverans vid möte i Stockholm, annars skickas varan från Sverige med PostNord eller annan fraktfirma (frakt betalas av kunden, leverans vanligtvis cirka 7 dagar). Betalning med Swish, kort eller kontant.' : 'Order via Instagram DM: free delivery at a meeting in Stockholm, otherwise shipped from Sweden in about 7 days. Pay with Swish, card or cash.'}</p>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+          {[[1,'LED-ryggsäck med egen text',599],[3,'LED-keps med egen text',249],[4,'LED-hundhalsband med egen text',199],[2,'LED-midjeväska med egen text',320]].map(([id,name,price]) => (
+            <Link key={id} to={`/product/${id}`} className="rounded-2xl bg-white/5 border border-white/10 p-5 hover:border-fuchsia-500/60 transition">
+              <h3 className="font-bold">{name}</h3>
+              <p className="text-white/50 text-sm mt-1">{lang === 'sv' ? 'Visa egen text, bild eller animation från mobilen.' : 'Show your own text, image or animation from your phone.'}</p>
+              <p className="text-lg font-black mt-3">{price} kr</p>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       {/* Features */}
       <section className="border-y border-white/10 led-grid">
