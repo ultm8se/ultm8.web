@@ -24,7 +24,7 @@ export default function ProductPage() {
   useEffect(() => {
     if (product) {
       // 1. تغيير عنوان الصفحة
-      document.title = lang === 'sv' ? `${product.name_sv || product.name} i Stockholm${product.price ? ` – ${product.price} kr` : ''} | Ultm8` : `${product.name} | ULTM8`
+      document.title = `${lang === 'sv' ? (product.name_sv || product.name) : product.name} | ULTM8`
       
       // 2. تحديث وصف الصفحة
       let metaDescription = document.querySelector('meta[name="description"]')
@@ -33,7 +33,7 @@ export default function ProductPage() {
         metaDescription.setAttribute('name', 'description')
         document.head.appendChild(metaDescription)
       }
-      metaDescription.setAttribute('content', lang === 'sv' ? (product.description_sv || product.description) : product.description)
+      metaDescription.setAttribute('content', product.description_sv || product.description)
 
       // 3. تحديث صورة المشاركة (Open Graph Image)
       let ogImage = document.querySelector('meta[property="og:image"]')
@@ -44,19 +44,11 @@ export default function ProductPage() {
       }
       // نأخذ أول صورة من صور المنتج
       ogImage.setAttribute('content', `https://ultm8.se${product.images[0]}`)
-      let canonical = document.querySelector('link[rel="canonical"]')
-      if (!canonical) { canonical = document.createElement('link'); canonical.setAttribute('rel', 'canonical'); document.head.appendChild(canonical) }
-      canonical.setAttribute('href', `https://ultm8.se/product/${product.id}`)
-      ;[['og:title', document.title], ['og:description', metaDescription.getAttribute('content')], ['og:url', `https://ultm8.se/product/${product.id}`]].forEach(([prop, val]) => {
-        let el = document.querySelector(`meta[property="${prop}"]`)
-        if (!el) { el = document.createElement('meta'); el.setAttribute('property', prop); document.head.appendChild(el) }
-        el.setAttribute('content', val)
-      })
       let schema = document.querySelector('script[data-product-schema]')
       if (!schema) { schema = document.createElement('script'); schema.type = 'application/ld+json'; schema.dataset.productSchema = 'true'; document.head.appendChild(schema) }
-      schema.textContent = JSON.stringify({'@context':'https://schema.org','@type':'Product',name:product.name_sv || product.name,description:product.description_sv || product.description,image:`https://ultm8.se${product.images[0]}`,brand:{'@type':'Brand',name:'Ultm8'},offers:product.price ? {'@type':'Offer',url:`https://ultm8.se/product/${product.id}`,priceCurrency:'SEK',price:product.price,availability:'https://schema.org/InStock'} : undefined})
+      schema.textContent = JSON.stringify({'@context':'https://schema.org','@type':'Product',name:product.name_sv || product.name,description:product.description_sv || product.description,image:`https://ultm8.se${product.images[0]}`,brand:{'@type':'Brand',name:'Ultm8'},offers:product.price ? {'@type':'Offer',url:`https://ultm8.se/product/${product.id}`,priceCurrency:'SEK',price:product.price,availability:'https://schema.org/InStock',shippingDetails:{'@type':'OfferShippingDetails',shippingDestination:{'@type':'DefinedRegion',addressCountry:'SE'},deliveryTime:{'@type':'ShippingDeliveryTime',handlingTime:{'@type':'QuantitativeValue',minValue:0,maxValue:2,unitCode:'DAY'},transitTime:{'@type':'QuantitativeValue',minValue:3,maxValue:7,unitCode:'DAY'}}},hasMerchantReturnPolicy:{'@type':'MerchantReturnPolicy',applicableCountry:'SE',returnPolicyCategory:'https://schema.org/MerchantReturnFiniteReturnWindow',merchantReturnDays:14,returnMethod:'https://schema.org/ReturnByMail'}} : undefined})
     }
-  }, [product, lang])
+  }, [product])
 
   if (loading) return <div className="min-h-screen bg-[#07070d] text-white flex justify-center items-center">Laddar... / Loading...</div>
   if (!product) return (
