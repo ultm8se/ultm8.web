@@ -37,7 +37,7 @@ export const translations = {
     navProducts: "Produkter",
     navContact: "Kontakt",
     heroBadge: "Fri leverans vid möte i Stockholm 🚚",
-    heroTitle1: "Innovativa smarta produkter: exempelvis LED-ryggsäckar, kepsar &",
+    heroTitle1: "Vending Machines & innovativa smarta produkter: exempelvis LED-ryggsäckar, kepsar &",
     heroTitle2: "hundhalsband med egen text",
     heroDesc: "Byt budskap från mobilen — syns i mörkret, säger det utan ett ord. Fri leverans vid möte i Stockholm.",
     heroBtn: "Utforska produkter ↓",
