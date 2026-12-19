@@ -142,7 +142,6 @@ function HomePage() {
                   <li>💳 {lang === 'sv' ? 'Betalning med kort, Apple Pay, Google Pay och Samsung Pay' : 'Payment by card, Apple Pay, Google Pay and Samsung Pay'}</li>
                   <li>☁️ {lang === 'sv' ? 'Molnplattform: följ försäljning och lager och ladda upp annonser på skärmen' : 'Cloud platform: track sales and stock and upload ads to the screen'}</li>
                   <li>📍 {lang === 'sv' ? 'Passar köpcentrum, offentliga platser och företag' : 'Suitable for shopping centres, public venues and businesses'}</li>
-                  <li>🔧 {lang === 'sv' ? 'Byggd för minst 10 års drift' : 'Built for at least 10 years of operation'}</li>
                   <li>✅ {lang === 'sv' ? 'CE-, FCC- och CQC-certifierad · ISO 9001' : 'CE, FCC and CQC certified · ISO 9001'}</li>
                 </ul>
                 <a href="https://ig.me/m/ultm8.se" target="_blank" rel="noopener noreferrer" className="inline-block mt-8 px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 hover:scale-105 transition">
