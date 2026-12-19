@@ -161,6 +161,22 @@ function HomePage() {
                 <li>☁️ {lang === 'sv' ? 'Molnplattform för att följa försäljning och lager' : 'Cloud platform to track sales and stock'}</li>
               </ul>
               <p className="mt-6 rounded-xl border border-amber-300/40 bg-amber-300/10 px-4 py-3 text-sm text-amber-200">⏳ {lang === 'sv' ? 'Observera: Ett skräddarsytt vendingprojekt tar minst 3 månader i design och tillverkning, eftersom varje maskin byggs på beställning.' : 'Please note: A custom vending project takes at least 3 months for design and production, as every machine is built to order.'}</p>
+              <p className="mt-6 text-sm font-semibold text-white/90">{lang === 'sv' ? 'Exempel på automater vi kan bygga efter din idé.' : 'Examples of machines we can build for your idea.'}</p>
+              <div className="mt-3 grid grid-cols-3 gap-2">
+                {[
+                  { src: '/images/example-flowers.svg', sv: 'Blommor', en: 'Flowers' },
+                  { src: '/images/example-snacks.svg', sv: 'Snacks & dryck', en: 'Snacks & drinks' },
+                  { src: '/images/example-freshfood.svg', sv: 'Färsk mat', en: 'Fresh food' },
+                  { src: '/images/example-noodles.svg', sv: 'Nudlar', en: 'Noodles' },
+                  { src: '/images/example-perfume.svg', sv: 'Parfym', en: 'Perfume' },
+                  { src: '/images/example-giftbox.svg', sv: 'Presentbox', en: 'Gift box' },
+                ].map((ex) => (
+                  <figure key={ex.src} className="overflow-hidden rounded-xl border border-white/10">
+                    <img src={ex.src} alt={lang === 'sv' ? ex.sv : ex.en} loading="lazy" className="w-full h-auto" />
+                    <figcaption className="bg-white/5 px-1 py-1.5 text-center text-[11px] text-white/70">{lang === 'sv' ? ex.sv : ex.en}</figcaption>
+                  </figure>
+                ))}
+              </div>
               <div className="mt-auto pt-8">
                 <a href="https://ig.me/m/ultm8.se" target="_blank" rel="noopener noreferrer" className="inline-block px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 hover:scale-105 transition">
                   {lang === 'sv' ? 'Berätta om din idé via Instagram DM' : 'Tell us your idea via Instagram DM'}
