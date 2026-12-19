@@ -91,7 +91,7 @@ function HomePage() {
       <section id="top" className="relative led-grid">
         <div className="absolute -top-24 left-1/4 w-96 h-96 bg-fuchsia-600/30 blur-[120px] rounded-full" />
         <div className="absolute top-40 right-1/4 w-96 h-96 bg-cyan-500/30 blur-[120px] rounded-full" />
-        <div className="relative max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+        <div className="relative max-w-6xl mx-auto px-4 py-12 md:py-16 grid md:grid-cols-2 gap-10 items-center">
           <div>
             <p className="inline-block text-xs tracking-[.3em] text-cyan-300 border border-cyan-300/40 rounded-full px-4 py-1 mb-6">{t.heroBadge}</p>
             <h1 className="text-5xl md:text-7xl font-black leading-[1.05]">
@@ -113,6 +113,60 @@ function HomePage() {
         </div>
       </section>
 
+      {/* Vending Machines */}
+      <section id="vending-machines" className="border-t border-white/10">
+        <div className="max-w-6xl mx-auto px-4 py-12">
+          <div className="text-center mb-8">
+            <p className="inline-block text-xs tracking-[.3em] text-cyan-300 border border-cyan-300/40 rounded-full px-4 py-1 mb-6">{lang === 'sv' ? 'NYHET' : 'NEW'}</p>
+            <h2 className="text-3xl md:text-4xl font-black">Vending <span className="text-neon">Machines</span></h2>
+            <p className="text-white/50 mt-3 max-w-2xl mx-auto">{lang === 'sv' ? 'Ultm8 säljer även automatiska försäljningsmaskiner för företag, köpcentrum och offentliga miljöer. Vår första modell är en helautomatisk pizzaautomat.' : 'Ultm8 also sells automatic vending machines for businesses, shopping centres and public venues. Our first model is a fully automatic pizza vending machine.'}</p>
+          </div>
+          <div className="grid md:grid-cols-2 gap-8 items-stretch">
+            <div className="bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10">
+              <div className="bg-white rounded-xl overflow-hidden">
+                <img src="/images/pizza-machine-ultm8.svg" alt={lang === 'sv' ? 'Pizzaautomat som bakar färsk pizza' : 'Pizza vending machine that bakes fresh pizza'} loading="lazy" className="w-full h-auto" />
+              </div>
+              <div className="mt-6">
+                <span className="text-xs tracking-widest text-cyan-300 uppercase">Vending Machines</span>
+                <h3 className="text-2xl md:text-3xl font-black mt-2">{lang === 'sv' ? 'Pizzaautomat' : 'Pizza Vending Machine'}</h3>
+                <p className="text-white/70 mt-3">{lang === 'sv' ? 'En helautomatisk pizzaautomat som bakar pizzan färsk inne i maskinen och serverar den varm i kartong, på bara några minuter.' : 'A fully automatic pizza vending machine that bakes the pizza fresh inside the machine and serves it hot in a box, in just a few minutes.'}</p>
+                <ul className="mt-5 space-y-2 text-sm text-white/80">
+                  <li>🍕 {lang === 'sv' ? 'Bakar färskt i maskinen vid 230–250 °C – klar på några minuter' : 'Bakes fresh inside the machine at 230–250 °C – ready in a few minutes'}</li>
+                  <li>🕒 {lang === 'sv' ? 'Öppen dygnet runt, 24/7' : 'Open around the clock, 24/7'}</li>
+                  <li>📦 {lang === 'sv' ? 'Kapacitet: 96 pizzor' : 'Capacity: 96 pizzas'}</li>
+                  <li>📐 {lang === 'sv' ? 'Mått: 176 × 114,5 × 235 cm' : 'Dimensions: 176 × 114.5 × 235 cm'}</li>
+                  <li>🔌 {lang === 'sv' ? 'El: 220V' : 'Power: 220V'}</li>
+                  <li>💳 {lang === 'sv' ? 'Betalning med kort, Apple Pay, Google Pay och Samsung Pay' : 'Payment by card, Apple Pay, Google Pay and Samsung Pay'}</li>
+                  <li>☁️ {lang === 'sv' ? 'Molnplattform: följ försäljning och lager och ladda upp annonser på skärmen' : 'Cloud platform: track sales and stock and upload ads to the screen'}</li>
+                  <li>📍 {lang === 'sv' ? 'Passar köpcentrum, offentliga platser och företag' : 'Suitable for shopping centres, public venues and businesses'}</li>
+                </ul>
+                <a href="https://ig.me/m/ultm8.se" target="_blank" rel="noopener noreferrer" className="inline-block mt-8 px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 hover:scale-105 transition">
+                  {lang === 'sv' ? 'Fråga eller beställ via Instagram DM' : 'Ask or order via Instagram DM'}
+                </a>
+              </div>
+            </div>
+            <div className="bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10 flex flex-col">
+              <span className="text-xs tracking-widest text-cyan-300 uppercase">{lang === 'sv' ? 'Skräddarsydd automat' : 'Custom vending machine'}</span>
+              <h3 className="text-2xl md:text-3xl font-black mt-2">{lang === 'sv' ? 'Har du en egen idé? Vi bygger automaten för den.' : "Have an idea of your own? We'll build the machine for it."}</h3>
+              <p className="text-white/70 mt-3">{lang === 'sv' ? 'Vi erbjuder alla typer av vending machines, helt anpassade efter din idé och din produkt. Berätta vad du vill sälja, så tar vi fram en automat som passar dig: rätt storlek, rätt temperatur, betalning med kort och mobil, och din egen design med din logga på maskinen. Från idé till färdig automat på plats hos dig.' : "We offer all types of vending machines, fully customized to your idea and your product. Tell us what you want to sell and we'll create a machine that fits: the right size, the right temperature, card and mobile payment, and your own design with your logo on the machine. From idea to a finished machine at your location."}</p>
+              <ul className="mt-5 space-y-2 text-sm text-white/80">
+                <li>🛠️ {lang === 'sv' ? 'Vilken produkt som helst: mat, drycker, snacks, glass, kaffe, blommor, elektronik och mer' : 'Any product: food, drinks, snacks, ice cream, coffee, flowers, electronics and more'}</li>
+                <li>❄️ {lang === 'sv' ? 'Kyl, frys eller värme efter din produkt' : 'Cooling, freezing or heating to suit your product'}</li>
+                <li>💳 {lang === 'sv' ? 'Betalning med kort och mobil' : 'Card and mobile payment'}</li>
+                <li>🎨 {lang === 'sv' ? 'Din egen design och logga på maskinen' : 'Your own design and logo on the machine'}</li>
+                <li>☁️ {lang === 'sv' ? 'Molnplattform för att följa försäljning och lager' : 'Cloud platform to track sales and stock'}</li>
+              </ul>
+              <p className="mt-6 rounded-xl border border-amber-300/40 bg-amber-300/10 px-4 py-3 text-sm text-amber-200">⏳ {lang === 'sv' ? 'Observera: Ett skräddarsytt vendingprojekt tar minst 3 månader i design och tillverkning, eftersom varje maskin byggs på beställning.' : 'Please note: A custom vending project takes at least 3 months for design and production, as every machine is built to order.'}</p>
+              <div className="mt-auto pt-8">
+                <a href="https://ig.me/m/ultm8.se" target="_blank" rel="noopener noreferrer" className="inline-block px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 hover:scale-105 transition">
+                  {lang === 'sv' ? 'Berätta om din idé via Instagram DM' : 'Tell us your idea via Instagram DM'}
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* LED ticker */}
       <div className="border-y border-white/10 bg-black py-3 overflow-hidden">
         <div className="marquee flex w-max whitespace-nowrap font-mono tracking-[.25em] text-sm">
@@ -123,15 +177,15 @@ function HomePage() {
       </div>
 
       {/* Products */}
-      <main id="products" className="max-w-6xl mx-auto px-4 py-20">
-        <div className="text-center mb-10">
+      <main id="products" className="max-w-6xl mx-auto px-4 py-12">
+        <div className="text-center mb-8">
           <h2 className="text-3xl md:text-4xl font-black">{t.productsTitle} <span className="text-neon">{t.productsTitleSpan}</span></h2>
           <p className="text-white/50 mt-2">{t.productsSub}</p>
         </div>
 
         <input value={q} onChange={e => setQ(e.target.value)} placeholder={t.searchPlaceholder}
           className="block mx-auto mb-6 w-full max-w-md px-5 py-3 rounded-full bg-white/5 border border-white/15 text-white placeholder-white/40 outline-none focus:border-fuchsia-500" />
-        <div className="flex flex-wrap justify-center gap-2 mb-10">
+        <div className="flex flex-wrap justify-center gap-2 mb-8">
           {cats.map(c => (
             <button key={c} onClick={() => setCat(c)}
               className={`px-5 py-2 rounded-full text-sm border transition ${cat === c ? 'bg-white text-black border-white' : 'border-white/20 text-white/70 hover:border-white/60'}`}>
@@ -166,7 +220,7 @@ function HomePage() {
       </main>
 
       {/* SEO: popular products in Stockholm */}
-      <section className="max-w-6xl mx-auto px-4 py-14">
+      <section className="max-w-6xl mx-auto px-4 py-10">
         <h2 className="text-3xl font-black">{lang === 'sv' ? 'Populära LED-produkter med egen text i Stockholm' : 'Popular LED products with your own text in Stockholm'}</h2>
         <p className="text-white/60 mt-3 max-w-3xl">{lang === 'sv' ? 'Ultm8 säljer innovativa smarta produkter som styrs från mobilen. Beställ via DM på Instagram: fri leverans vid möte i Stockholm, annars skickas varan från Sverige med PostNord eller annan fraktfirma (frakt betalas av kunden, leverans vanligtvis cirka 7 dagar). Betalning med Swish, kort eller kontant.' : 'Order via Instagram DM: free delivery at a meeting in Stockholm, otherwise shipped from Sweden in about 7 days. Pay with Swish, card or cash.'}</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
@@ -180,43 +234,9 @@ function HomePage() {
         </div>
       </section>
 
-      {/* Vending Machines */}
-      <section id="vending-machines" className="border-t border-white/10">
-        <div className="max-w-6xl mx-auto px-4 py-20">
-          <div className="text-center mb-10">
-            <p className="inline-block text-xs tracking-[.3em] text-cyan-300 border border-cyan-300/40 rounded-full px-4 py-1 mb-6">{lang === 'sv' ? 'NYHET' : 'NEW'}</p>
-            <h2 className="text-3xl md:text-4xl font-black">Vending <span className="text-neon">Machines</span></h2>
-            <p className="text-white/50 mt-3 max-w-2xl mx-auto">{lang === 'sv' ? 'Ultm8 säljer även automatiska försäljningsmaskiner för företag, köpcentrum och offentliga miljöer. Vår första modell är en helautomatisk pizzaautomat.' : 'Ultm8 also sells automatic vending machines for businesses, shopping centres and public venues. Our first model is a fully automatic pizza vending machine.'}</p>
-          </div>
-          <div className="grid md:grid-cols-2 gap-8 bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10 items-center">
-            <div className="bg-white rounded-xl overflow-hidden">
-              <img src="/images/pizza-machine.svg" alt={lang === 'sv' ? 'Pizzaautomat som bakar färsk pizza' : 'Pizza vending machine that bakes fresh pizza'} loading="lazy" className="w-full h-auto" />
-            </div>
-            <div>
-              <span className="text-xs tracking-widest text-cyan-300 uppercase">Vending Machines</span>
-              <h3 className="text-2xl md:text-3xl font-black mt-2">{lang === 'sv' ? 'Pizzaautomat' : 'Pizza Vending Machine'}</h3>
-              <p className="text-white/70 mt-3">{lang === 'sv' ? 'En helautomatisk pizzaautomat som bakar pizzan färsk inne i maskinen och serverar den varm i kartong, på bara några minuter.' : 'A fully automatic pizza vending machine that bakes the pizza fresh inside the machine and serves it hot in a box, in just a few minutes.'}</p>
-              <ul className="mt-5 space-y-2 text-sm text-white/80">
-                <li>🍕 {lang === 'sv' ? 'Bakar färskt i maskinen vid 230–250 °C – klar på några minuter' : 'Bakes fresh inside the machine at 230–250 °C – ready in a few minutes'}</li>
-                <li>🕒 {lang === 'sv' ? 'Öppen dygnet runt, 24/7' : 'Open around the clock, 24/7'}</li>
-                <li>📦 {lang === 'sv' ? 'Kapacitet: 96 pizzor' : 'Capacity: 96 pizzas'}</li>
-                <li>📐 {lang === 'sv' ? 'Mått: 176 × 114,5 × 235 cm' : 'Dimensions: 176 × 114.5 × 235 cm'}</li>
-                <li>🔌 {lang === 'sv' ? 'El: 220V' : 'Power: 220V'}</li>
-                <li>💳 {lang === 'sv' ? 'Betalning med kort, Apple Pay, Google Pay och Samsung Pay' : 'Payment by card, Apple Pay, Google Pay and Samsung Pay'}</li>
-                <li>☁️ {lang === 'sv' ? 'Molnplattform: följ försäljning och lager och ladda upp annonser på skärmen' : 'Cloud platform: track sales and stock and upload ads to the screen'}</li>
-                <li>📍 {lang === 'sv' ? 'Passar köpcentrum, offentliga platser och företag' : 'Suitable for shopping centres, public venues and businesses'}</li>
-              </ul>
-              <a href="https://ig.me/m/ultm8.se" target="_blank" rel="noopener noreferrer" className="inline-block mt-8 px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 hover:scale-105 transition">
-                {lang === 'sv' ? 'Fråga eller beställ via Instagram DM' : 'Ask or order via Instagram DM'}
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Features */}
       <section className="border-y border-white/10 led-grid">
-        <div className="max-w-6xl mx-auto px-4 py-14 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div className="max-w-6xl mx-auto px-4 py-10 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           {t.features.map(([i, text]) => (
             <div key={text} className="rounded-2xl bg-white/5 border border-white/10 p-6">
               <div className="text-4xl">{i}</div>
@@ -227,7 +247,7 @@ function HomePage() {
       </section>
 
       {/* Contact */}
-      <section id="contact" className="max-w-3xl mx-auto px-4 py-20 text-center">
+      <section id="contact" className="max-w-3xl mx-auto px-4 py-12 text-center">
         <h2 className="text-3xl font-black">{t.contactTitle1} <span className="text-neon">{t.contactTitle2}</span></h2>
         <p className="text-white/50 mt-3">{t.contactDesc}</p>
         <a href={`mailto:${CONTACT_EMAIL}`} className="inline-block mt-6 px-7 py-3 rounded-full font-semibold bg-white text-black hover:scale-105 transition">
