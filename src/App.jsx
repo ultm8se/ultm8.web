@@ -132,13 +132,18 @@ function HomePage() {
                 <p className="text-white/70 mt-3">{lang === 'sv' ? 'En helautomatisk pizzaautomat som bakar pizzan färsk inne i maskinen och serverar den varm i kartong, på bara några minuter.' : 'A fully automatic pizza vending machine that bakes the pizza fresh inside the machine and serves it hot in a box, in just a few minutes.'}</p>
                 <ul className="mt-5 space-y-2 text-sm text-white/80">
                   <li>🍕 {lang === 'sv' ? 'Bakar färskt i maskinen vid 230–250 °C – klar på några minuter' : 'Bakes fresh inside the machine at 230–250 °C – ready in a few minutes'}</li>
+                  <li>🌡️ {lang === 'sv' ? 'Självutvecklad varmluftsteknik med AI-styrd temperaturkontroll (±1 °C)' : 'Self-developed hot-air technology with AI temperature control (±1 °C)'}</li>
+                  <li>⏱️ {lang === 'sv' ? 'Klar på 180–260 sekunder' : 'Ready in 180–260 seconds'}</li>
                   <li>🕒 {lang === 'sv' ? 'Öppen dygnet runt, 24/7' : 'Open around the clock, 24/7'}</li>
                   <li>📦 {lang === 'sv' ? 'Kapacitet: 96 pizzor' : 'Capacity: 96 pizzas'}</li>
                   <li>📐 {lang === 'sv' ? 'Mått: 176 × 114,5 × 235 cm' : 'Dimensions: 176 × 114.5 × 235 cm'}</li>
                   <li>🔌 {lang === 'sv' ? 'El: 220V' : 'Power: 220V'}</li>
+                  <li>❄️ {lang === 'sv' ? 'Embraco-kompressor för kyl och frys' : 'Embraco compressor for cooling and freezing'}</li>
                   <li>💳 {lang === 'sv' ? 'Betalning med kort, Apple Pay, Google Pay och Samsung Pay' : 'Payment by card, Apple Pay, Google Pay and Samsung Pay'}</li>
                   <li>☁️ {lang === 'sv' ? 'Molnplattform: följ försäljning och lager och ladda upp annonser på skärmen' : 'Cloud platform: track sales and stock and upload ads to the screen'}</li>
                   <li>📍 {lang === 'sv' ? 'Passar köpcentrum, offentliga platser och företag' : 'Suitable for shopping centres, public venues and businesses'}</li>
+                  <li>🔧 {lang === 'sv' ? 'Byggd för minst 10 års drift' : 'Built for at least 10 years of operation'}</li>
+                  <li>✅ {lang === 'sv' ? 'CE-, FCC- och CQC-certifierad · ISO 9001' : 'CE, FCC and CQC certified · ISO 9001'}</li>
                 </ul>
                 <a href="https://ig.me/m/ultm8.se" target="_blank" rel="noopener noreferrer" className="inline-block mt-8 px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 hover:scale-105 transition">
                   {lang === 'sv' ? 'Fråga eller beställ via Instagram DM' : 'Ask or order via Instagram DM'}
