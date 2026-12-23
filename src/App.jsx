@@ -6,6 +6,7 @@ import { GOD_JUL_IMG } from './godjul'
 
 const BRAND = 'ULTM8'
 const CONTACT_EMAIL = 'INFO@ULTM8.SE'
+const CONTACT_EMAIL_2 = 'ULTM8SE@GMAIL.COM'
 const INSTAGRAM_URL = 'https://www.instagram.com/ultm8.se/'
 
 const SOCIALS = [
@@ -278,6 +279,10 @@ function HomePage() {
         <p className="text-white/50 mt-3">{t.contactDesc}</p>
         <a href={`mailto:${CONTACT_EMAIL}`} className="inline-block mt-6 px-7 py-3 rounded-full font-semibold bg-white text-black hover:scale-105 transition">
           {CONTACT_EMAIL}
+        </a>
+        <br />
+        <a href={`mailto:${CONTACT_EMAIL_2}`} className="inline-block mt-3 px-7 py-3 rounded-full font-semibold border border-white/40 text-white hover:scale-105 transition">
+          {CONTACT_EMAIL_2}
         </a>
         <p className="text-white/40 text-sm mt-10 mb-4">{t.followUs}</p>
         <Socials size="w-12 h-12" />
