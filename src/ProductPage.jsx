@@ -112,7 +112,7 @@ export default function ProductPage() {
                 className="inline-block px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 text-center hover:scale-105 transition">
                 {t.modalPriceBtn}
               </a>
-              <a href={`mailto:ULTM8SE@GMAIL.COM?subject=${encodeURIComponent('Question about ' + product.name)}`}
+              <a href={`mailto:INFO@ULTM8.SE?subject=${encodeURIComponent('Question about ' + product.name)}`}
                 className="inline-block px-6 py-3 rounded-full font-semibold bg-white/10 text-white text-center hover:bg-white/20 transition border border-white/20">
                 {t.modalAskBtn}
               </a>

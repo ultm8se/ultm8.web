@@ -5,7 +5,7 @@ import ProductPage from './ProductPage'
 import { GOD_JUL_IMG } from './godjul'
 
 const BRAND = 'ULTM8'
-const CONTACT_EMAIL = 'ULTM8SE@GMAIL.COM'
+const CONTACT_EMAIL = 'INFO@ULTM8.SE'
 const INSTAGRAM_URL = 'https://www.instagram.com/ultm8.se/'
 
 const SOCIALS = [
