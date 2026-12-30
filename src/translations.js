@@ -30,7 +30,7 @@ export const translations = {
     loading: "Loading...",
     rights: "All rights reserved",
     // النص الجديد هنا
-    priceBanner1: "🎄 Christmas gift? Order by 20 December for delivery before Christmas in Sweden. Free delivery at a meeting in Stockholm until 23 December. Order via",
+    priceBanner1: "✨ Happy New Year! Shop right here at ultm8.se and pay by card, Klarna or Apple Pay. Free delivery at a meeting in Stockholm, otherwise SEK 69 shipping within Sweden.",
     modalPriceBtn: "Order via DM on Instagram"
   },
   sv: {
@@ -63,7 +63,7 @@ export const translations = {
     loading: "Laddar...",
     rights: "Alla rättigheter förbehållna",
     // النص الجديد هنا
-    priceBanner1: "🎄 Julklapp? Beställ senast 20 december för leverans före jul inom Sverige. Fri leverans vid möte i Stockholm t.o.m. 23 december. Beställ via",
+    priceBanner1: "✨ Gott nytt år! Handla direkt här på ultm8.se och betala med kort, Klarna eller Apple Pay. Fri leverans vid möte i Stockholm, annars frakt 69 kr inom Sverige.",
     modalPriceBtn: "Beställ via DM på Instagram"
   }
 }
