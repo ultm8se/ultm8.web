@@ -82,7 +82,7 @@ export default function ProductPage() {
             <h1 className="text-3xl md:text-4xl font-black mt-2">{lang === 'sv' ? (product.name_sv || product.name) : product.name}</h1>
             {product.tagline && <p className="text-neon font-semibold mt-2">{lang === 'sv' ? (product.tagline_sv || product.tagline) : product.tagline}</p>}
             {product.price && <p className="text-3xl font-black mt-4">{product.price} kr</p>}
-            <p className="text-white/70 mt-3 text-sm">Fri leverans vid möte i Stockholm. Vi skickar från vårt lager i Sverige med PostNord eller annan fraktfirma, frakt betalas av kunden och leveransen tar vanligtvis cirka 7 dagar. Beställ senast 20 december för jul, Stockholm t.o.m. 23 december.</p>
+            <p className="text-white/70 mt-3 text-sm">Fri leverans vid möte i Stockholm. Vi skickar från vårt lager i Sverige med PostNord eller annan fraktfirma, frakt 69 kr inom Sverige och leveransen tar vanligtvis 3–7 arbetsdagar.</p>
             <p className="text-white/70 mt-4">{lang === 'sv' ? (product.description_sv || product.description) : product.description}</p>
             
             {product.powerbank && (
@@ -107,7 +107,17 @@ export default function ProductPage() {
               </dl>
             )}
 
+            <style>{`@keyframes kopNuPulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(34,197,94,.55)}50%{transform:scale(1.045);box-shadow:0 0 22px 4px rgba(34,197,94,.45)}}.kop-nu-btn{animation:kopNuPulse 1.6s ease-in-out infinite}`}</style>
             <div className="mt-8 flex flex-col gap-3">
+              {{1:'https://buy.stripe.com/5kQ5kFalCckb7393Imf3a00',2:'https://buy.stripe.com/8x2aEZ3Xebg79bh6Uyf3a01',3:'https://buy.stripe.com/00w28t1P6fwn1IP6Uyf3a02',4:'https://buy.stripe.com/bJe28t51i4RJ0ELbaOf3a03'}[product.id] && (
+                <>
+                  <a href={{1:'https://buy.stripe.com/5kQ5kFalCckb7393Imf3a00',2:'https://buy.stripe.com/8x2aEZ3Xebg79bh6Uyf3a01',3:'https://buy.stripe.com/00w28t1P6fwn1IP6Uyf3a02',4:'https://buy.stripe.com/bJe28t51i4RJ0ELbaOf3a03'}[product.id]} target="_blank" rel="noopener noreferrer"
+                    className="kop-nu-btn inline-block px-6 py-3 rounded-full font-bold bg-gradient-to-r from-green-500 to-emerald-500 text-white text-center transition">
+                    {lang === 'sv' ? 'Köp nu' : 'Buy now'}
+                  </a>
+                  <p className="text-white/60 text-xs text-center">{lang === 'sv' ? 'Betala med kort, Klarna eller Apple Pay. Fri leverans vid möte i Stockholm, annars frakt 69 kr inom Sverige.' : 'Pay by card, Klarna or Apple Pay. Free delivery at a meeting in Stockholm, otherwise SEK 69 shipping within Sweden.'}</p>
+                </>
+              )}
               <a href="https://www.instagram.com/ultm8.se/" target="_blank" rel="noopener noreferrer"
                 className="inline-block px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 text-center hover:scale-105 transition">
                 {t.modalPriceBtn}
