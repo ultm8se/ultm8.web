@@ -43,6 +43,54 @@ const pageText = {
     returns: '14 päivän peruutusoikeus',
     buyNow: 'Osta nyt',
     payNote: 'Maksa kortilla, Klarnalla tai Apple Paylla. Ilmainen toimitus tapaamisella Tukholmassa, muuten toimitus 69 kr Ruotsin sisällä.'
+  },
+  de: {
+    back: 'Zurück zu allen Produkten',
+    delivery: 'Kostenlose Lieferung bei Treffen in Stockholm · ca. 7 Tage in Schweden',
+    payment: 'Karte oder Bargeld',
+    returns: '14 Tage Widerrufsrecht',
+    buyNow: 'Jetzt kaufen',
+    payNote: 'Zahle mit Karte, Klarna oder Apple Pay. Kostenlose Lieferung bei Treffen in Stockholm, sonst 69 kr Versand innerhalb Schwedens.'
+  },
+  fr: {
+    back: 'Retour à tous les produits',
+    delivery: 'Livraison gratuite lors d\'un rendez-vous à Stockholm · environ 7 jours en Suède',
+    payment: 'Carte ou espèces',
+    returns: 'Droit de rétractation de 14 jours',
+    buyNow: 'Acheter',
+    payNote: 'Paie par carte, Klarna ou Apple Pay. Livraison gratuite lors d\'un rendez-vous à Stockholm, sinon 69 kr de frais de port en Suède.'
+  },
+  it: {
+    back: 'Torna a tutti i prodotti',
+    delivery: 'Consegna gratuita con incontro a Stoccolma · circa 7 giorni in Svezia',
+    payment: 'Carta o contanti',
+    returns: 'Diritto di recesso di 14 giorni',
+    buyNow: 'Acquista ora',
+    payNote: 'Paga con carta, Klarna o Apple Pay. Consegna gratuita con incontro a Stoccolma, altrimenti 69 kr di spedizione in Svezia.'
+  },
+  es: {
+    back: 'Volver a todos los productos',
+    delivery: 'Entrega gratuita en un encuentro en Estocolmo · aprox. 7 días en Suecia',
+    payment: 'Tarjeta o efectivo',
+    returns: 'Derecho de desistimiento de 14 días',
+    buyNow: 'Comprar ahora',
+    payNote: 'Paga con tarjeta, Klarna o Apple Pay. Entrega gratuita en un encuentro en Estocolmo, en caso contrario 69 kr de envío dentro de Suecia.'
+  },
+  nl: {
+    back: 'Terug naar alle producten',
+    delivery: 'Gratis levering bij een afspraak in Stockholm · ca. 7 dagen in Zweden',
+    payment: 'Kaart of contant',
+    returns: '14 dagen herroepingsrecht',
+    buyNow: 'Koop nu',
+    payNote: 'Betaal met kaart, Klarna of Apple Pay. Gratis levering bij een afspraak in Stockholm, anders 69 kr verzending binnen Zweden.'
+  },
+  pl: {
+    back: 'Powrót do wszystkich produktów',
+    delivery: 'Darmowa dostawa przy spotkaniu w Sztokholmie · ok. 7 dni w Szwecji',
+    payment: 'Karta lub gotówka',
+    returns: '14 dni na odstąpienie od umowy',
+    buyNow: 'Kup teraz',
+    payNote: 'Płać kartą, Klarną lub Apple Pay. Darmowa dostawa przy spotkaniu w Sztokholmie, w przeciwnym razie 69 kr wysyłki w Szwecji.'
   }
 }
 
@@ -115,7 +163,7 @@ export default function ProductPage() {
           <div className="border border-white/15 rounded-2xl p-3">💳 {ui.payment}</div>
           <div className="border border-white/15 rounded-2xl p-3">↩️ {ui.returns}</div>
         </div>
-<div className="flex gap-1 border border-white/20 rounded-full p-1 text-xs"><button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full ${lang === 'sv' ? 'bg-white text-black font-bold' : ''}`}>SV</button><button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full ${lang === 'en' ? 'bg-white text-black font-bold' : ''}`}>EN</button><button onClick={() => setLang('no')} className={`px-2 py-1 rounded-full ${lang === 'no' ? 'bg-white text-black font-bold' : ''}`}>NO</button><button onClick={() => setLang('da')} className={`px-2 py-1 rounded-full ${lang === 'da' ? 'bg-white text-black font-bold' : ''}`}>DA</button><button onClick={() => setLang('fi')} className={`px-2 py-1 rounded-full ${lang === 'fi' ? 'bg-white text-black font-bold' : ''}`}>FI</button></div></div>
+<div className="flex gap-1 border border-white/20 rounded-full p-1 text-xs"><button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full ${lang === 'sv' ? 'bg-white text-black font-bold' : ''}`}>SV</button><button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full ${lang === 'en' ? 'bg-white text-black font-bold' : ''}`}>EN</button><button onClick={() => setLang('no')} className={`px-2 py-1 rounded-full ${lang === 'no' ? 'bg-white text-black font-bold' : ''}`}>NO</button><button onClick={() => setLang('da')} className={`px-2 py-1 rounded-full ${lang === 'da' ? 'bg-white text-black font-bold' : ''}`}>DA</button><button onClick={() => setLang('fi')} className={`px-2 py-1 rounded-full ${lang === 'fi' ? 'bg-white text-black font-bold' : ''}`}>FI</button><button onClick={() => setLang('de')} className={`px-2 py-1 rounded-full ${lang === 'de' ? 'bg-white text-black font-bold' : ''}`}>DE</button><button onClick={() => setLang('fr')} className={`px-2 py-1 rounded-full ${lang === 'fr' ? 'bg-white text-black font-bold' : ''}`}>FR</button><button onClick={() => setLang('it')} className={`px-2 py-1 rounded-full ${lang === 'it' ? 'bg-white text-black font-bold' : ''}`}>IT</button><button onClick={() => setLang('es')} className={`px-2 py-1 rounded-full ${lang === 'es' ? 'bg-white text-black font-bold' : ''}`}>ES</button><button onClick={() => setLang('nl')} className={`px-2 py-1 rounded-full ${lang === 'nl' ? 'bg-white text-black font-bold' : ''}`}>NL</button><button onClick={() => setLang('pl')} className={`px-2 py-1 rounded-full ${lang === 'pl' ? 'bg-white text-black font-bold' : ''}`}>PL</button></div></div>
         
         <div className="grid md:grid-cols-2 gap-8 bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10">
           <div className="bg-white rounded-xl overflow-hidden">
