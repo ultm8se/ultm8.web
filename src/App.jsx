@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import { Routes, Route, Link } from 'react-router-dom'
 import { translations } from './translations'
 import ProductPage from './ProductPage'
-import { HERO_IMG } from './hero'
 
 const BRAND = 'ULTM8'
 const CONTACT_EMAIL = 'INFO@ULTM8.SE'
@@ -271,11 +270,6 @@ function HomePage() {
           Instagram
         </a>
       </div>
-
-      {/* Christmas Greeting */}
-      <section className="max-w-6xl mx-auto px-4 pt-8">
-        <img src={HERO_IMG} alt="ULTM8" className="w-full rounded-3xl border border-white/10 shadow-2xl" />
-      </section>
 
       {/* Hero Section */}
       <section id="top" className="relative led-grid">
