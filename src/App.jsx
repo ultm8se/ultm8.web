@@ -37,6 +37,10 @@ function Socials({ size = 'w-10 h-10' }) {
 
 const TICKER = ['WEAR YOUR MESSAGE', 'FULL COLOR LED', 'BLUETOOTH APP', 'ANDROID & iOS', 'RECHARGEABLE', 'WATER-RESISTANT']
 
+// --- قائمة اللغات ---
+const LANG_LIST = [['sv','Svenska'],['en','English'],['no','Norsk'],['da','Dansk'],['fi','Suomi'],['de','Deutsch'],['fr','Français'],['it','Italiano'],['es','Español'],['nl','Nederlands'],['pl','Polski'],['ar','العربية']]
+const LANG_NAMES = Object.fromEntries(LANG_LIST)
+
 // --- نصوص قسم ماكينات البيع حسب اللغة ---
 const vendingText = {
   sv: {
@@ -470,6 +474,7 @@ function HomePage() {
   
   const [lang, setLangState] = useState(() => { try { return localStorage.getItem('ultm8-lang') || 'sv' } catch (e) { return 'sv' } })
   const setLang = (l) => { setLangState(l); try { localStorage.setItem('ultm8-lang', l) } catch (e) {} }
+  const [langOpen, setLangOpen] = useState(false)
   const t = translations[lang]
   const v = vendingText[lang] || vendingText.en
 
@@ -496,12 +501,20 @@ function HomePage() {
             <a href="#products" className="hover:text-white transition hidden md:block">{t.navProducts}</a>
             <a href="#contact" className="hover:text-white transition hidden md:block">{t.navContact}</a>
             
-            <div className="flex items-center gap-1 text-[10px] md:text-xs border border-white/20 rounded-full p-1">
-              <button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full transition ${lang === 'sv' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>SV</button>
-              <button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full transition ${lang === 'en' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>EN</button>
-              <button onClick={() => setLang('no')} className={`px-2 py-1 rounded-full transition ${lang === 'no' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>NO</button>
-              <button onClick={() => setLang('da')} className={`px-2 py-1 rounded-full transition ${lang === 'da' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>DA</button>
-              <button onClick={() => setLang('fi')} className={`px-2 py-1 rounded-full transition ${lang === 'fi' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>FI</button><button onClick={() => setLang('de')} className={`px-2 py-1 rounded-full transition ${lang === 'de' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>DE</button><button onClick={() => setLang('fr')} className={`px-2 py-1 rounded-full transition ${lang === 'fr' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>FR</button><button onClick={() => setLang('it')} className={`px-2 py-1 rounded-full transition ${lang === 'it' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>IT</button><button onClick={() => setLang('es')} className={`px-2 py-1 rounded-full transition ${lang === 'es' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>ES</button><button onClick={() => setLang('nl')} className={`px-2 py-1 rounded-full transition ${lang === 'nl' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>NL</button><button onClick={() => setLang('pl')} className={`px-2 py-1 rounded-full transition ${lang === 'pl' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>PL</button><button onClick={() => setLang('ar')} className={`px-2 py-1 rounded-full transition ${lang === 'ar' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>AR</button>
+                        <div className="relative">
+              <button onClick={() => setLangOpen(!langOpen)} className="flex items-center gap-1.5 border border-white/20 rounded-full px-3 py-1.5 text-xs hover:bg-white/10 transition">
+                <span>🌐</span><span className="font-bold">{LANG_NAMES[lang]}</span><span className="text-white/50">▾</span>
+              </button>
+              {langOpen && (
+                <>
+                  <div className="fixed inset-0 z-40" onClick={() => setLangOpen(false)} />
+                  <div className="absolute end-0 mt-2 z-50 w-44 max-h-80 overflow-auto rounded-xl border border-white/15 bg-[#0b0b14] shadow-2xl py-1">
+                    {LANG_LIST.map(([code, name]) => (
+                      <button key={code} onClick={() => { setLang(code); setLangOpen(false) }} className={`block w-full text-start px-4 py-2 text-sm hover:bg-white/10 ${lang === code ? 'font-bold text-white' : 'text-white/70'}`}>{name}</button>
+                    ))}
+                  </div>
+                </>
+              )}
             </div>
 
             <span className="hidden sm:block ml-2"><Socials size="w-7 h-7 md:w-8 md:h-8" /></span>

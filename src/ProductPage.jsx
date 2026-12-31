@@ -2,11 +2,16 @@ import { useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { translations } from './translations'
 
+// قائمة اللغات
+const LANG_LIST = [['sv','Svenska'],['en','English'],['no','Norsk'],['da','Dansk'],['fi','Suomi'],['de','Deutsch'],['fr','Français'],['it','Italiano'],['es','Español'],['nl','Nederlands'],['pl','Polski'],['ar','العربية']]
+const LANG_NAMES = Object.fromEntries(LANG_LIST)
+
 // نصوص واجهة صفحة المنتج حسب اللغة
 const pageText = {
   sv: {
     back: 'Tillbaka till alla produkter',
     delivery: 'Fri leverans vid möte i Stockholm · ca 7 dagar i Sverige',
+    deliveryLong: 'Fri leverans vid möte i Stockholm. Vi skickar från vårt lager i Sverige med PostNord eller annan fraktfirma, frakt 69 kr inom Sverige och leveransen tar vanligtvis 3–7 arbetsdagar.',
     payment: 'Swish, kort eller kontant',
     returns: '14 dagars ångerrätt',
     buyNow: 'Köp nu',
@@ -15,6 +20,7 @@ const pageText = {
   en: {
     back: 'Back to all products',
     delivery: 'Free meeting delivery in Stockholm · about 7 days in Sweden',
+    deliveryLong: 'Free delivery at a meeting in Stockholm. We ship from our warehouse in Sweden with PostNord or another carrier, SEK 69 shipping within Sweden, and delivery usually takes 3–7 business days.',
     payment: 'Swish, card or cash',
     returns: '14-day right of withdrawal',
     buyNow: 'Buy now',
@@ -23,6 +29,7 @@ const pageText = {
   no: {
     back: 'Tilbake til alle produkter',
     delivery: 'Gratis levering ved møte i Stockholm · ca. 7 dager i Sverige',
+    deliveryLong: 'Gratis levering ved møte i Stockholm. Vi sender fra lageret vårt i Sverige med PostNord eller et annet fraktselskap, frakt 69 kr innen Sverige, og leveransen tar vanligvis 3–7 virkedager.',
     payment: 'Kort eller kontant',
     returns: '14 dagers angrerett',
     buyNow: 'Kjøp nå',
@@ -31,6 +38,7 @@ const pageText = {
   da: {
     back: 'Tilbage til alle produkter',
     delivery: 'Gratis levering ved møde i Stockholm · ca. 7 dage i Sverige',
+    deliveryLong: 'Gratis levering ved møde i Stockholm. Vi sender fra vores lager i Sverige med PostNord eller et andet fragtfirma, fragt 69 kr inden for Sverige, og leveringen tager normalt 3–7 hverdage.',
     payment: 'Kort eller kontant',
     returns: '14 dages fortrydelsesret',
     buyNow: 'Køb nu',
@@ -39,6 +47,7 @@ const pageText = {
   fi: {
     back: 'Takaisin kaikkiin tuotteisiin',
     delivery: 'Ilmainen toimitus tapaamisella Tukholmassa · n. 7 päivää Ruotsissa',
+    deliveryLong: 'Ilmainen toimitus tapaamisella Tukholmassa. Lähetämme varastostamme Ruotsista PostNordilla tai muulla kuljetusyrityksellä, toimitus 69 kr Ruotsin sisällä, ja toimitus kestää yleensä 3–7 arkipäivää.',
     payment: 'Kortti tai käteinen',
     returns: '14 päivän peruutusoikeus',
     buyNow: 'Osta nyt',
@@ -47,6 +56,7 @@ const pageText = {
   de: {
     back: 'Zurück zu allen Produkten',
     delivery: 'Kostenlose Lieferung bei Treffen in Stockholm · ca. 7 Tage in Schweden',
+    deliveryLong: 'Kostenlose Lieferung bei Treffen in Stockholm. Wir versenden aus unserem Lager in Schweden mit PostNord oder einem anderen Spediteur, 69 kr Versand innerhalb Schwedens, und die Lieferung dauert in der Regel 3–7 Werktage.',
     payment: 'Karte oder Bargeld',
     returns: '14 Tage Widerrufsrecht',
     buyNow: 'Jetzt kaufen',
@@ -55,6 +65,7 @@ const pageText = {
   fr: {
     back: 'Retour à tous les produits',
     delivery: 'Livraison gratuite lors d\'un rendez-vous à Stockholm · environ 7 jours en Suède',
+    deliveryLong: 'Livraison gratuite lors d\'un rendez-vous à Stockholm. Nous expédions depuis notre entrepôt en Suède avec PostNord ou un autre transporteur, 69 kr de frais de port en Suède, et la livraison prend en général 3 à 7 jours ouvrables.',
     payment: 'Carte ou espèces',
     returns: 'Droit de rétractation de 14 jours',
     buyNow: 'Acheter',
@@ -63,6 +74,7 @@ const pageText = {
   it: {
     back: 'Torna a tutti i prodotti',
     delivery: 'Consegna gratuita con incontro a Stoccolma · circa 7 giorni in Svezia',
+    deliveryLong: 'Consegna gratuita con incontro a Stoccolma. Spediamo dal nostro magazzino in Svezia con PostNord o un altro corriere, 69 kr di spedizione in Svezia, e la consegna richiede in genere 3–7 giorni lavorativi.',
     payment: 'Carta o contanti',
     returns: 'Diritto di recesso di 14 giorni',
     buyNow: 'Acquista ora',
@@ -71,6 +83,7 @@ const pageText = {
   es: {
     back: 'Volver a todos los productos',
     delivery: 'Entrega gratuita en un encuentro en Estocolmo · aprox. 7 días en Suecia',
+    deliveryLong: 'Entrega gratuita en un encuentro en Estocolmo. Enviamos desde nuestro almacén en Suecia con PostNord u otro transportista, 69 kr de envío dentro de Suecia, y la entrega tarda normalmente 3–7 días laborables.',
     payment: 'Tarjeta o efectivo',
     returns: 'Derecho de desistimiento de 14 días',
     buyNow: 'Comprar ahora',
@@ -79,6 +92,7 @@ const pageText = {
   nl: {
     back: 'Terug naar alle producten',
     delivery: 'Gratis levering bij een afspraak in Stockholm · ca. 7 dagen in Zweden',
+    deliveryLong: 'Gratis levering bij een afspraak in Stockholm. Wij verzenden vanuit ons magazijn in Zweden met PostNord of een andere vervoerder, 69 kr verzending binnen Zweden, en de levering duurt meestal 3–7 werkdagen.',
     payment: 'Kaart of contant',
     returns: '14 dagen herroepingsrecht',
     buyNow: 'Koop nu',
@@ -87,6 +101,7 @@ const pageText = {
   pl: {
     back: 'Powrót do wszystkich produktów',
     delivery: 'Darmowa dostawa przy spotkaniu w Sztokholmie · ok. 7 dni w Szwecji',
+    deliveryLong: 'Darmowa dostawa przy spotkaniu w Sztokholmie. Wysyłamy z naszego magazynu w Szwecji przez PostNord lub innego przewoźnika, 69 kr wysyłki w Szwecji, a dostawa trwa zwykle 3–7 dni roboczych.',
     payment: 'Karta lub gotówka',
     returns: '14 dni na odstąpienie od umowy',
     buyNow: 'Kup teraz',
@@ -95,6 +110,7 @@ const pageText = {
   ar: {
     back: 'العودة إلى كل المنتجات',
     delivery: 'توصيل مجاني عند المقابلة في ستوكهولم · حوالي 7 أيام داخل السويد',
+    deliveryLong: 'توصيل مجاني عند المقابلة في ستوكهولم. نشحن من مستودعنا في السويد عبر PostNord أو شركة شحن أخرى، الشحن 69 كرونة داخل السويد، والتوصيل يستغرق عادة 3–7 أيام عمل.',
     payment: 'بطاقة أو نقدًا',
     returns: 'حق الإرجاع خلال 14 يومًا',
     buyNow: 'اشترِ الآن',
@@ -108,6 +124,7 @@ export default function ProductPage() {
   const [loading, setLoading] = useState(true)
   const [lang, setLangState] = useState(() => { try { return localStorage.getItem('ultm8-lang') || 'sv' } catch (e) { return 'sv' } }) // اللغة الافتراضية
   const setLang = (l) => { setLangState(l); try { localStorage.setItem('ultm8-lang', l) } catch (e) {} }
+  const [langOpen, setLangOpen] = useState(false)
   const t = translations[lang]
   const ui = pageText[lang] || pageText.en
 
@@ -172,7 +189,21 @@ export default function ProductPage() {
           <div className="border border-white/15 rounded-2xl p-3">💳 {ui.payment}</div>
           <div className="border border-white/15 rounded-2xl p-3">↩️ {ui.returns}</div>
         </div>
-<div className="flex gap-1 border border-white/20 rounded-full p-1 text-xs"><button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full ${lang === 'sv' ? 'bg-white text-black font-bold' : ''}`}>SV</button><button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full ${lang === 'en' ? 'bg-white text-black font-bold' : ''}`}>EN</button><button onClick={() => setLang('no')} className={`px-2 py-1 rounded-full ${lang === 'no' ? 'bg-white text-black font-bold' : ''}`}>NO</button><button onClick={() => setLang('da')} className={`px-2 py-1 rounded-full ${lang === 'da' ? 'bg-white text-black font-bold' : ''}`}>DA</button><button onClick={() => setLang('fi')} className={`px-2 py-1 rounded-full ${lang === 'fi' ? 'bg-white text-black font-bold' : ''}`}>FI</button><button onClick={() => setLang('de')} className={`px-2 py-1 rounded-full ${lang === 'de' ? 'bg-white text-black font-bold' : ''}`}>DE</button><button onClick={() => setLang('fr')} className={`px-2 py-1 rounded-full ${lang === 'fr' ? 'bg-white text-black font-bold' : ''}`}>FR</button><button onClick={() => setLang('it')} className={`px-2 py-1 rounded-full ${lang === 'it' ? 'bg-white text-black font-bold' : ''}`}>IT</button><button onClick={() => setLang('es')} className={`px-2 py-1 rounded-full ${lang === 'es' ? 'bg-white text-black font-bold' : ''}`}>ES</button><button onClick={() => setLang('nl')} className={`px-2 py-1 rounded-full ${lang === 'nl' ? 'bg-white text-black font-bold' : ''}`}>NL</button><button onClick={() => setLang('pl')} className={`px-2 py-1 rounded-full ${lang === 'pl' ? 'bg-white text-black font-bold' : ''}`}>PL</button><button onClick={() => setLang('ar')} className={`px-2 py-1 rounded-full ${lang === 'ar' ? 'bg-white text-black font-bold' : ''}`}>AR</button></div></div>
+<div className="relative">
+  <button onClick={() => setLangOpen(!langOpen)} className="flex items-center gap-1.5 border border-white/20 rounded-full px-3 py-1.5 text-xs hover:bg-white/10 transition">
+    <span>🌐</span><span className="font-bold">{LANG_NAMES[lang]}</span><span className="text-white/50">▾</span>
+  </button>
+  {langOpen && (
+    <>
+      <div className="fixed inset-0 z-40" onClick={() => setLangOpen(false)} />
+      <div className="absolute end-0 mt-2 z-50 w-44 max-h-80 overflow-auto rounded-xl border border-white/15 bg-[#0b0b14] shadow-2xl py-1">
+        {LANG_LIST.map(([code, name]) => (
+          <button key={code} onClick={() => { setLang(code); setLangOpen(false) }} className={`block w-full text-start px-4 py-2 text-sm hover:bg-white/10 ${lang === code ? 'font-bold text-white' : 'text-white/70'}`}>{name}</button>
+        ))}
+      </div>
+    </>
+  )}
+</div>
         
         <div className="grid md:grid-cols-2 gap-8 bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10">
           <div className="bg-white rounded-xl overflow-hidden">
@@ -184,7 +215,7 @@ export default function ProductPage() {
             <h1 className="text-3xl md:text-4xl font-black mt-2">{lang === 'sv' ? (product.name_sv || product.name) : product.name}</h1>
             {product.tagline && <p className="text-neon font-semibold mt-2">{lang === 'sv' ? (product.tagline_sv || product.tagline) : product.tagline}</p>}
             {product.price && <p className="text-3xl font-black mt-4">{product.price} kr</p>}
-            <p className="text-white/70 mt-3 text-sm">Fri leverans vid möte i Stockholm. Vi skickar från vårt lager i Sverige med PostNord eller annan fraktfirma, frakt 69 kr inom Sverige och leveransen tar vanligtvis 3–7 arbetsdagar.</p>
+            <p className="text-white/70 mt-3 text-sm">{ui.deliveryLong}</p>
             <p className="text-white/70 mt-4">{lang === 'sv' ? (product.description_sv || product.description) : product.description}</p>
             
             {product.powerbank && (
