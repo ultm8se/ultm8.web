@@ -204,6 +204,7 @@ export default function ProductPage() {
     </>
   )}
 </div>
+        </div>
         
         <div className="grid md:grid-cols-2 gap-8 bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10">
           <div className="bg-white rounded-xl overflow-hidden">
