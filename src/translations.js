@@ -353,5 +353,37 @@ export const translations = {
     rights: "Wszelkie prawa zastrzeżone",
     priceBanner1: "✨ Szczęśliwego Nowego Roku! Kupuj bezpośrednio tutaj na ultm8.se i płać kartą, Klarną lub Apple Pay. Darmowa dostawa przy spotkaniu w Sztokholmie, w przeciwnym razie 69 kr wysyłki w Szwecji.",
     modalPriceBtn: "Zamów przez DM na Instagramie"
+  },
+  ar: {
+    navProducts: "المنتجات",
+    navContact: "اتصل بنا",
+    heroBadge: "توصيل مجاني عند المقابلة في ستوكهولم 🚚",
+    heroTitle1: "ارتدِ",
+    heroTitle2: "رسالتك.",
+    heroDesc: "حقائب ظهر وقبعات وأطواق وأكياس بشاشات LED ملونة قابلة للبرمجة. غيّر ما تعرضه في ثوانٍ من هاتفك.",
+    heroBtn: "اكتشف المنتجات ↓",
+    productsTitle: "تصفح",
+    productsTitleSpan: "منتجاتنا",
+    productsSub: "اضغط على أي منتج لعرض التفاصيل",
+    searchPlaceholder: "ابحث عن المنتجات...",
+    noProducts: "لا توجد منتجات.",
+    viewDetails: "عرض التفاصيل ←",
+    features: [
+      ["📱", "تحكم من التطبيق"],
+      ["🎨", "LED بألوان كاملة"],
+      ["🔋", "يعمل بالباور بانك"],
+      ["💧", "مقاوم للماء"]
+    ],
+    contactTitle1: "مهتم؟",
+    contactTitle2: "تواصل معنا.",
+    contactDesc: "أسئلة عن منتج؟ أرسل لنا رسالة.",
+    followUs: "تابعنا",
+    modalAskBtn: "اسأل عن هذا المنتج",
+    modalPowerbank: "🔋 مهم: الباور بانك غير مشمول. تعمل الشاشة بأي باور بانك USB 5V قياسي تقوم بتوصيله.",
+    modalAvailable: "الموديلات المتوفرة",
+    loading: "جارٍ التحميل...",
+    rights: "جميع الحقوق محفوظة",
+    priceBanner1: "✨ سنة جديدة سعيدة! تسوق مباشرة هنا على ultm8.se وادفع بالبطاقة أو Klarna أو Apple Pay. توصيل مجاني عند المقابلة في ستوكهولم، وإلا 69 كرونة شحن داخل السويد.",
+    modalPriceBtn: "اطلب عبر رسائل إنستغرام"
   }
 }

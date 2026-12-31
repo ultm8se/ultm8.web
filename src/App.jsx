@@ -423,6 +423,41 @@ const vendingText = {
     customNote: 'Uwaga: projekt automatu na zamówienie trwa co najmniej 3 miesiące (projektowanie i produkcja), ponieważ każda maszyna jest budowana na zamówienie.',
     examplesTitle: 'Przykłady automatów, które możemy zbudować według Twojego pomysłu.',
     customBtn: 'Opowiedz nam o swoim pomyśle przez DM na Instagramie'
+  },
+  ar: {
+    badge: 'جديد',
+    intro: 'تبيع Ultm8 أيضًا ماكينات بيع آلية للشركات والمراكز التجارية والأماكن العامة. أول موديل لدينا هو ماكينة بيتزا آلية بالكامل.',
+    pizzaAlt: 'ماكينة بيتزا تخبز البيتزا طازجة',
+    pizzaTitle: 'ماكينة بيتزا',
+    pizzaDesc: 'ماكينة بيتزا آلية بالكامل تخبز البيتزا طازجة داخل الماكينة وتقدمها ساخنة في علبة، في دقائق قليلة فقط.',
+    pizzaFeatures: [
+      'تخبز طازجة داخل الماكينة عند 230–250 درجة مئوية – جاهزة في دقائق',
+      'تقنية هواء ساخن مطورة ذاتيًا مع تحكم بالحرارة بالذكاء الاصطناعي (±1 درجة)',
+      'جاهزة في 180–260 ثانية',
+      'مفتوحة على مدار الساعة 24/7',
+      'السعة: 96 بيتزا',
+      'الأبعاد: 176 × 114.5 × 235 سم',
+      'الكهرباء: 220V',
+      'ضاغط Embraco للتبريد والتجميد',
+      'الدفع بالبطاقة وApple Pay وGoogle Pay وSamsung Pay',
+      'منصة سحابية: تابع المبيعات والمخزون وارفع الإعلانات على الشاشة',
+      'مناسبة للمراكز التجارية والأماكن العامة والشركات',
+      'معتمدة CE وFCC وCQC · ISO 9001'
+    ],
+    pizzaBtn: 'اسأل أو اطلب عبر رسائل إنستغرام',
+    customEyebrow: 'ماكينة حسب الطلب',
+    customTitle: 'عندك فكرة خاصة؟ نبني الماكينة من أجلها.',
+    customDesc: 'نوفر جميع أنواع ماكينات البيع، مخصصة بالكامل لفكرتك ومنتجك. أخبرنا بما تريد بيعه وسنصنع ماكينة تناسبك: الحجم المناسب، الحرارة المناسبة، الدفع بالبطاقة والهاتف، وتصميمك الخاص مع شعارك على الماكينة. من الفكرة إلى ماكينة جاهزة في موقعك.',
+    customFeatures: [
+      'أي منتج: طعام ومشروبات ووجبات خفيفة وآيس كريم وقهوة وزهور وإلكترونيات والمزيد',
+      'تبريد أو تجميد أو تسخين حسب منتجك',
+      'الدفع بالبطاقة والهاتف',
+      'تصميمك وشعارك الخاص على الماكينة',
+      'منصة سحابية لمتابعة المبيعات والمخزون'
+    ],
+    customNote: 'ملاحظة: مشروع الماكينة المخصصة يستغرق 3 أشهر على الأقل في التصميم والتصنيع، لأن كل ماكينة تُبنى حسب الطلب.',
+    examplesTitle: 'أمثلة لماكينات يمكننا بناؤها حسب فكرتك.',
+    customBtn: 'أخبرنا بفكرتك عبر رسائل إنستغرام'
   }
 }
 
@@ -446,7 +481,7 @@ function HomePage() {
   const shown = products.filter(p => (cat === 'All' || p.category === cat) && (p.name + ' ' + (p.name_sv || '')).toLowerCase().includes(q.trim().toLowerCase()))
 
   return (
-    <div className="min-h-screen bg-[#07070d] text-white overflow-x-hidden">
+    <div dir={lang === 'ar' ? 'rtl' : 'ltr'} className="min-h-screen bg-[#07070d] text-white overflow-x-hidden">
       
       {/* --- HEADER --- */}
       <header className="sticky top-0 z-30 backdrop-blur bg-[#07070d]/80 border-b border-white/10">
@@ -466,7 +501,7 @@ function HomePage() {
               <button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full transition ${lang === 'en' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>EN</button>
               <button onClick={() => setLang('no')} className={`px-2 py-1 rounded-full transition ${lang === 'no' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>NO</button>
               <button onClick={() => setLang('da')} className={`px-2 py-1 rounded-full transition ${lang === 'da' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>DA</button>
-              <button onClick={() => setLang('fi')} className={`px-2 py-1 rounded-full transition ${lang === 'fi' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>FI</button><button onClick={() => setLang('de')} className={`px-2 py-1 rounded-full transition ${lang === 'de' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>DE</button><button onClick={() => setLang('fr')} className={`px-2 py-1 rounded-full transition ${lang === 'fr' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>FR</button><button onClick={() => setLang('it')} className={`px-2 py-1 rounded-full transition ${lang === 'it' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>IT</button><button onClick={() => setLang('es')} className={`px-2 py-1 rounded-full transition ${lang === 'es' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>ES</button><button onClick={() => setLang('nl')} className={`px-2 py-1 rounded-full transition ${lang === 'nl' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>NL</button><button onClick={() => setLang('pl')} className={`px-2 py-1 rounded-full transition ${lang === 'pl' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>PL</button>
+              <button onClick={() => setLang('fi')} className={`px-2 py-1 rounded-full transition ${lang === 'fi' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>FI</button><button onClick={() => setLang('de')} className={`px-2 py-1 rounded-full transition ${lang === 'de' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>DE</button><button onClick={() => setLang('fr')} className={`px-2 py-1 rounded-full transition ${lang === 'fr' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>FR</button><button onClick={() => setLang('it')} className={`px-2 py-1 rounded-full transition ${lang === 'it' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>IT</button><button onClick={() => setLang('es')} className={`px-2 py-1 rounded-full transition ${lang === 'es' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>ES</button><button onClick={() => setLang('nl')} className={`px-2 py-1 rounded-full transition ${lang === 'nl' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>NL</button><button onClick={() => setLang('pl')} className={`px-2 py-1 rounded-full transition ${lang === 'pl' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>PL</button><button onClick={() => setLang('ar')} className={`px-2 py-1 rounded-full transition ${lang === 'ar' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>AR</button>
             </div>
 
             <span className="hidden sm:block ml-2"><Socials size="w-7 h-7 md:w-8 md:h-8" /></span>
@@ -559,12 +594,12 @@ function HomePage() {
               <p className="mt-6 text-sm font-semibold text-white/90">{v.examplesTitle}</p>
               <div className="mt-3 grid grid-cols-3 gap-2">
                 {[
-                  { src: '/images/example-flowers.svg', sv: 'Blommor', en: 'Flowers', no: 'Blomster', da: 'Blomster', fi: 'Kukat', de: 'Blumen', fr: 'Fleurs', it: 'Fiori', es: 'Flores', nl: 'Bloemen', pl: 'Kwiaty' },
-                  { src: '/images/example-snacks.svg', sv: 'Snacks & dryck', en: 'Snacks & drinks', no: 'Snacks og drikke', da: 'Snacks og drikke', fi: 'Välipalat ja juomat', de: 'Snacks & Getränke', fr: 'Snacks et boissons', it: 'Snack e bevande', es: 'Snacks y bebidas', nl: 'Snacks en drankjes', pl: 'Przekąski i napoje' },
-                  { src: '/images/example-freshfood.svg', sv: 'Färsk mat', en: 'Fresh food', no: 'Fersk mat', da: 'Frisk mad', fi: 'Tuoretta ruokaa', de: 'Frisches Essen', fr: 'Nourriture fraîche', it: 'Cibo fresco', es: 'Comida fresca', nl: 'Vers eten', pl: 'Świeże jedzenie' },
-                  { src: '/images/example-noodles.svg', sv: 'Nudlar', en: 'Noodles', no: 'Nudler', da: 'Nudler', fi: 'Nuudelit', de: 'Nudeln', fr: 'Nouilles', it: 'Noodle', es: 'Fideos', nl: 'Noedels', pl: 'Makarony' },
-                  { src: '/images/example-perfume.svg', sv: 'Parfym', en: 'Perfume', no: 'Parfyme', da: 'Parfume', fi: 'Hajuvesi', de: 'Parfüm', fr: 'Parfum', it: 'Profumo', es: 'Perfume', nl: 'Parfum', pl: 'Perfumy' },
-                  { src: '/images/example-giftbox.svg', sv: 'Presentbox', en: 'Gift box', no: 'Gaveeske', da: 'Gaveæske', fi: 'Lahjapakkaus', de: 'Geschenkbox', fr: 'Coffret cadeau', it: 'Confezione regalo', es: 'Caja de regalo', nl: 'Cadeauverpakking', pl: 'Pudełko prezentowe' },
+                  { src: '/images/example-flowers.svg', sv: 'Blommor', en: 'Flowers', no: 'Blomster', da: 'Blomster', fi: 'Kukat', de: 'Blumen', fr: 'Fleurs', it: 'Fiori', es: 'Flores', nl: 'Bloemen', pl: 'Kwiaty', ar: 'زهور' },
+                  { src: '/images/example-snacks.svg', sv: 'Snacks & dryck', en: 'Snacks & drinks', no: 'Snacks og drikke', da: 'Snacks og drikke', fi: 'Välipalat ja juomat', de: 'Snacks & Getränke', fr: 'Snacks et boissons', it: 'Snack e bevande', es: 'Snacks y bebidas', nl: 'Snacks en drankjes', pl: 'Przekąski i napoje', ar: 'وجبات خفيفة ومشروبات' },
+                  { src: '/images/example-freshfood.svg', sv: 'Färsk mat', en: 'Fresh food', no: 'Fersk mat', da: 'Frisk mad', fi: 'Tuoretta ruokaa', de: 'Frisches Essen', fr: 'Nourriture fraîche', it: 'Cibo fresco', es: 'Comida fresca', nl: 'Vers eten', pl: 'Świeże jedzenie', ar: 'طعام طازج' },
+                  { src: '/images/example-noodles.svg', sv: 'Nudlar', en: 'Noodles', no: 'Nudler', da: 'Nudler', fi: 'Nuudelit', de: 'Nudeln', fr: 'Nouilles', it: 'Noodle', es: 'Fideos', nl: 'Noedels', pl: 'Makarony', ar: 'نودلز' },
+                  { src: '/images/example-perfume.svg', sv: 'Parfym', en: 'Perfume', no: 'Parfyme', da: 'Parfume', fi: 'Hajuvesi', de: 'Parfüm', fr: 'Parfum', it: 'Profumo', es: 'Perfume', nl: 'Parfum', pl: 'Perfumy', ar: 'عطور' },
+                  { src: '/images/example-giftbox.svg', sv: 'Presentbox', en: 'Gift box', no: 'Gaveeske', da: 'Gaveæske', fi: 'Lahjapakkaus', de: 'Geschenkbox', fr: 'Coffret cadeau', it: 'Confezione regalo', es: 'Caja de regalo', nl: 'Cadeauverpakking', pl: 'Pudełko prezentowe', ar: 'علبة هدايا' },
                 ].map((ex) => (
                   <figure key={ex.src} className="overflow-hidden rounded-xl border border-white/10">
                     <img src={ex.src} alt={ex[lang] || ex.en} loading="lazy" className="w-full h-auto" />
