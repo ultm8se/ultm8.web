@@ -433,7 +433,8 @@ function HomePage() {
   const [cat, setCat] = useState('All')
   const [q, setQ] = useState('')
   
-  const [lang, setLang] = useState('sv')
+  const [lang, setLangState] = useState(() => { try { return localStorage.getItem('ultm8-lang') || 'sv' } catch (e) { return 'sv' } })
+  const setLang = (l) => { setLangState(l); try { localStorage.setItem('ultm8-lang', l) } catch (e) {} }
   const t = translations[lang]
   const v = vendingText[lang] || vendingText.en
 

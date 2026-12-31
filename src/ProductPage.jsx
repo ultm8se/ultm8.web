@@ -98,7 +98,8 @@ export default function ProductPage() {
   const { id } = useParams() // جلب الـ ID من الرابط
   const [product, setProduct] = useState(null)
   const [loading, setLoading] = useState(true)
-  const [lang, setLang] = useState('sv') // اللغة الافتراضية
+  const [lang, setLangState] = useState(() => { try { return localStorage.getItem('ultm8-lang') || 'sv' } catch (e) { return 'sv' } }) // اللغة الافتراضية
+  const setLang = (l) => { setLangState(l); try { localStorage.setItem('ultm8-lang', l) } catch (e) {} }
   const t = translations[lang]
   const ui = pageText[lang] || pageText.en
 
