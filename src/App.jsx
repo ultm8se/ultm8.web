@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Routes, Route, Link } from 'react-router-dom'
 import { translations } from './translations'
 import ProductPage from './ProductPage'
-import { GOD_JUL_IMG } from './godjul'
+import { HERO_IMG } from './hero'
 
 const BRAND = 'ULTM8'
 const CONTACT_EMAIL = 'INFO@ULTM8.SE'
@@ -38,6 +38,185 @@ function Socials({ size = 'w-10 h-10' }) {
 
 const TICKER = ['WEAR YOUR MESSAGE', 'FULL COLOR LED', 'BLUETOOTH APP', 'ANDROID & iOS', 'RECHARGEABLE', 'WATER-RESISTANT']
 
+// --- نصوص قسم ماكينات البيع حسب اللغة ---
+const vendingText = {
+  sv: {
+    badge: 'NYHET',
+    intro: 'Ultm8 säljer även automatiska försäljningsmaskiner för företag, köpcentrum och offentliga miljöer. Vår första modell är en helautomatisk pizzaautomat.',
+    pizzaAlt: 'Pizzaautomat som bakar färsk pizza',
+    pizzaTitle: 'Pizzaautomat',
+    pizzaDesc: 'En helautomatisk pizzaautomat som bakar pizzan färsk inne i maskinen och serverar den varm i kartong, på bara några minuter.',
+    pizzaFeatures: [
+      'Bakar färskt i maskinen vid 230–250 °C – klar på några minuter',
+      'Självutvecklad varmluftsteknik med AI-styrd temperaturkontroll (±1 °C)',
+      'Klar på 180–260 sekunder',
+      'Öppen dygnet runt, 24/7',
+      'Kapacitet: 96 pizzor',
+      'Mått: 176 × 114,5 × 235 cm',
+      'El: 220V',
+      'Embraco-kompressor för kyl och frys',
+      'Betalning med kort, Apple Pay, Google Pay och Samsung Pay',
+      'Molnplattform: följ försäljning och lager och ladda upp annonser på skärmen',
+      'Passar köpcentrum, offentliga platser och företag',
+      'CE-, FCC- och CQC-certifierad · ISO 9001'
+    ],
+    pizzaBtn: 'Fråga eller beställ via Instagram DM',
+    customEyebrow: 'Skräddarsydd automat',
+    customTitle: 'Har du en egen idé? Vi bygger automaten för den.',
+    customDesc: 'Vi erbjuder alla typer av vending machines, helt anpassade efter din idé och din produkt. Berätta vad du vill sälja, så tar vi fram en automat som passar dig: rätt storlek, rätt temperatur, betalning med kort och mobil, och din egen design med din logga på maskinen. Från idé till färdig automat på plats hos dig.',
+    customFeatures: [
+      'Vilken produkt som helst: mat, drycker, snacks, glass, kaffe, blommor, elektronik och mer',
+      'Kyl, frys eller värme efter din produkt',
+      'Betalning med kort och mobil',
+      'Din egen design och logga på maskinen',
+      'Molnplattform för att följa försäljning och lager'
+    ],
+    customNote: 'Observera: Ett skräddarsytt vendingprojekt tar minst 3 månader i design och tillverkning, eftersom varje maskin byggs på beställning.',
+    examplesTitle: 'Exempel på automater vi kan bygga efter din idé.',
+    customBtn: 'Berätta om din idé via Instagram DM'
+  },
+  en: {
+    badge: 'NEW',
+    intro: 'Ultm8 also sells automatic vending machines for businesses, shopping centres and public venues. Our first model is a fully automatic pizza vending machine.',
+    pizzaAlt: 'Pizza vending machine that bakes fresh pizza',
+    pizzaTitle: 'Pizza Vending Machine',
+    pizzaDesc: 'A fully automatic pizza vending machine that bakes the pizza fresh inside the machine and serves it hot in a box, in just a few minutes.',
+    pizzaFeatures: [
+      'Bakes fresh inside the machine at 230–250 °C – ready in a few minutes',
+      'Self-developed hot-air technology with AI temperature control (±1 °C)',
+      'Ready in 180–260 seconds',
+      'Open around the clock, 24/7',
+      'Capacity: 96 pizzas',
+      'Dimensions: 176 × 114.5 × 235 cm',
+      'Power: 220V',
+      'Embraco compressor for cooling and freezing',
+      'Payment by card, Apple Pay, Google Pay and Samsung Pay',
+      'Cloud platform: track sales and stock and upload ads to the screen',
+      'Suitable for shopping centres, public venues and businesses',
+      'CE, FCC and CQC certified · ISO 9001'
+    ],
+    pizzaBtn: 'Ask or order via Instagram DM',
+    customEyebrow: 'Custom vending machine',
+    customTitle: "Have an idea of your own? We'll build the machine for it.",
+    customDesc: "We offer all types of vending machines, fully customized to your idea and your product. Tell us what you want to sell and we'll create a machine that fits: the right size, the right temperature, card and mobile payment, and your own design with your logo on the machine. From idea to a finished machine at your location.",
+    customFeatures: [
+      'Any product: food, drinks, snacks, ice cream, coffee, flowers, electronics and more',
+      'Cooling, freezing or heating to suit your product',
+      'Card and mobile payment',
+      'Your own design and logo on the machine',
+      'Cloud platform to track sales and stock'
+    ],
+    customNote: 'Please note: A custom vending project takes at least 3 months for design and production, as every machine is built to order.',
+    examplesTitle: 'Examples of machines we can build for your idea.',
+    customBtn: 'Tell us your idea via Instagram DM'
+  },
+  no: {
+    badge: 'NYHET',
+    intro: 'Ultm8 selger også automatiske salgsautomater for bedrifter, kjøpesentre og offentlige miljøer. Vår første modell er en helautomatisk pizzaautomat.',
+    pizzaAlt: 'Pizzaautomat som baker fersk pizza',
+    pizzaTitle: 'Pizzaautomat',
+    pizzaDesc: 'En helautomatisk pizzaautomat som baker pizzaen fersk inne i maskinen og serverer den varm i eske, på bare noen få minutter.',
+    pizzaFeatures: [
+      'Baker ferskt i maskinen ved 230–250 °C – klar på noen få minutter',
+      'Selvutviklet varmluftsteknologi med AI-styrt temperaturkontroll (±1 °C)',
+      'Klar på 180–260 sekunder',
+      'Åpen døgnet rundt, 24/7',
+      'Kapasitet: 96 pizzaer',
+      'Mål: 176 × 114,5 × 235 cm',
+      'Strøm: 220V',
+      'Embraco-kompressor for kjøling og frysing',
+      'Betaling med kort, Apple Pay, Google Pay og Samsung Pay',
+      'Skyplattform: følg salg og lager og last opp annonser på skjermen',
+      'Passer for kjøpesentre, offentlige steder og bedrifter',
+      'CE-, FCC- og CQC-sertifisert · ISO 9001'
+    ],
+    pizzaBtn: 'Spør eller bestill via Instagram DM',
+    customEyebrow: 'Skreddersydd automat',
+    customTitle: 'Har du en egen idé? Vi bygger automaten for den.',
+    customDesc: 'Vi tilbyr alle typer salgsautomater, helt tilpasset din idé og ditt produkt. Fortell oss hva du vil selge, så lager vi en automat som passer for deg: riktig størrelse, riktig temperatur, betaling med kort og mobil, og ditt eget design med logoen din på maskinen. Fra idé til ferdig automat på plass hos deg.',
+    customFeatures: [
+      'Hvilket produkt som helst: mat, drikke, snacks, is, kaffe, blomster, elektronikk og mer',
+      'Kjøling, frysing eller varme etter produktet ditt',
+      'Betaling med kort og mobil',
+      'Ditt eget design og logo på maskinen',
+      'Skyplattform for å følge salg og lager'
+    ],
+    customNote: 'Merk: Et skreddersydd automatprosjekt tar minst 3 måneder i design og produksjon, siden hver maskin bygges på bestilling.',
+    examplesTitle: 'Eksempler på automater vi kan bygge etter din idé.',
+    customBtn: 'Fortell oss om ideen din via Instagram DM'
+  },
+  da: {
+    badge: 'NYHED',
+    intro: 'Ultm8 sælger også automatiske salgsautomater til virksomheder, shoppingcentre og offentlige miljøer. Vores første model er en fuldautomatisk pizzaautomat.',
+    pizzaAlt: 'Pizzaautomat, der bager frisk pizza',
+    pizzaTitle: 'Pizzaautomat',
+    pizzaDesc: 'En fuldautomatisk pizzaautomat, der bager pizzaen frisk inde i maskinen og serverer den varm i en æske på bare få minutter.',
+    pizzaFeatures: [
+      'Bager frisk i maskinen ved 230–250 °C – klar på få minutter',
+      'Selvudviklet varmluftsteknologi med AI-styret temperaturkontrol (±1 °C)',
+      'Klar på 180–260 sekunder',
+      'Åben døgnet rundt, 24/7',
+      'Kapacitet: 96 pizzaer',
+      'Mål: 176 × 114,5 × 235 cm',
+      'Strøm: 220V',
+      'Embraco-kompressor til køling og frysning',
+      'Betaling med kort, Apple Pay, Google Pay og Samsung Pay',
+      'Skyplatform: følg salg og lager og upload annoncer på skærmen',
+      'Velegnet til shoppingcentre, offentlige steder og virksomheder',
+      'CE-, FCC- og CQC-certificeret · ISO 9001'
+    ],
+    pizzaBtn: 'Spørg eller bestil via Instagram DM',
+    customEyebrow: 'Skræddersyet automat',
+    customTitle: 'Har du din egen idé? Vi bygger automaten til den.',
+    customDesc: 'Vi tilbyder alle typer salgsautomater, helt tilpasset din idé og dit produkt. Fortæl os, hvad du vil sælge, så laver vi en automat, der passer til dig: den rigtige størrelse, den rigtige temperatur, betaling med kort og mobil og dit eget design med dit logo på maskinen. Fra idé til færdig automat på plads hos dig.',
+    customFeatures: [
+      'Ethvert produkt: mad, drikkevarer, snacks, is, kaffe, blomster, elektronik og mere',
+      'Køling, frysning eller varme efter dit produkt',
+      'Betaling med kort og mobil',
+      'Dit eget design og logo på maskinen',
+      'Skyplatform til at følge salg og lager'
+    ],
+    customNote: 'Bemærk: Et skræddersyet automatprojekt tager mindst 3 måneder i design og produktion, da hver maskin bygges på bestilling.',
+    examplesTitle: 'Eksempler på automater, vi kan bygge efter din idé.',
+    customBtn: 'Fortæl os om din idé via Instagram DM'
+  },
+  fi: {
+    badge: 'UUTUUS',
+    intro: 'Ultm8 myy myös automaattisia myyntiautomaatteja yrityksille, kauppakeskuksiin ja julkisiin tiloihin. Ensimmäinen mallimme on täysin automaattinen pizza-automaatti.',
+    pizzaAlt: 'Pizza-automaatti, joka paistaa tuoretta pizzaa',
+    pizzaTitle: 'Pizza-automaatti',
+    pizzaDesc: 'Täysin automaattinen pizza-automaatti, joka paistaa pizzan tuoreena koneen sisällä ja tarjoilee sen lämpimänä rasiassa vain muutamassa minuutissa.',
+    pizzaFeatures: [
+      'Paistaa tuoreena koneessa 230–250 °C:ssa – valmista muutamassa minuutissa',
+      'Itse kehitetty kuumailmatekniikka tekoälyohjatulla lämpötilan säädöllä (±1 °C)',
+      'Valmista 180–260 sekunnissa',
+      'Avoinna ympäri vuorokauden, 24/7',
+      'Kapasiteetti: 96 pizzaa',
+      'Mitat: 176 × 114,5 × 235 cm',
+      'Virta: 220V',
+      'Embraco-kompressori jäähdytykseen ja pakastukseen',
+      'Maksu kortilla, Apple Paylla, Google Paylla ja Samsung Paylla',
+      'Pilvialusta: seuraa myyntiä ja varastoa ja lataa mainoksia näytölle',
+      'Sopii kauppakeskuksiin, julkisiin tiloihin ja yrityksille',
+      'CE-, FCC- ja CQC-sertifioitu · ISO 9001'
+    ],
+    pizzaBtn: 'Kysy tai tilaa Instagramin yksityisviestillä',
+    customEyebrow: 'Räätälöity automaatti',
+    customTitle: 'Onko sinulla oma idea? Rakennamme automaatin sitä varten.',
+    customDesc: 'Tarjoamme kaikenlaisia myyntiautomaatteja, täysin räätälöityinä ideasi ja tuotteesi mukaan. Kerro meille, mitä haluat myydä, niin teemme sinulle sopivan automaatin: oikea koko, oikea lämpötila, maksu kortilla ja mobiililla sekä oma designisi ja logosi koneessa. Ideasta valmiiseen automaattiin paikallasi.',
+    customFeatures: [
+      'Mikä tahansa tuote: ruoka, juomat, välipalat, jäätelö, kahvi, kukat, elektroniikka ja paljon muuta',
+      'Jäähdytys, pakastus tai lämmitys tuotteesi mukaan',
+      'Maksu kortilla ja mobiililla',
+      'Oma designisi ja logosi koneessa',
+      'Pilvialusta myynnin ja varaston seuraamiseen'
+    ],
+    customNote: 'Huomaa: Räätälöity automaattiprojekti kestää vähintään 3 kuukautta suunnittelussa ja valmistuksessa, koska jokainen kone valmistetaan tilauksesta.',
+    examplesTitle: 'Esimerkkejä automaateista, joita voimme rakentaa ideasi pohjalta.',
+    customBtn: 'Kerro ideastasi Instagramin yksityisviestillä'
+  }
+}
+
 // --- الصفحة الرئيسية ---
 function HomePage() {
   const [products, setProducts] = useState([])
@@ -47,6 +226,7 @@ function HomePage() {
   
   const [lang, setLang] = useState('sv')
   const t = translations[lang]
+  const v = vendingText[lang] || vendingText.en
 
   useEffect(() => {
     fetch('/products.json').then(r => r.json()).then(setProducts).catch(() => {}).finally(() => setLoading(false))
@@ -74,6 +254,9 @@ function HomePage() {
             <div className="flex items-center gap-1 text-[10px] md:text-xs border border-white/20 rounded-full p-1">
               <button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full transition ${lang === 'sv' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>SV</button>
               <button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full transition ${lang === 'en' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>EN</button>
+              <button onClick={() => setLang('no')} className={`px-2 py-1 rounded-full transition ${lang === 'no' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>NO</button>
+              <button onClick={() => setLang('da')} className={`px-2 py-1 rounded-full transition ${lang === 'da' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>DA</button>
+              <button onClick={() => setLang('fi')} className={`px-2 py-1 rounded-full transition ${lang === 'fi' ? 'bg-white text-black font-bold' : 'hover:text-white'}`}>FI</button>
             </div>
 
             <span className="hidden sm:block ml-2"><Socials size="w-7 h-7 md:w-8 md:h-8" /></span>
@@ -91,7 +274,7 @@ function HomePage() {
 
       {/* Christmas Greeting */}
       <section className="max-w-6xl mx-auto px-4 pt-8">
-        <img src={GOD_JUL_IMG} alt="God Jul och gott nytt år önskar Ultm8" className="w-full rounded-3xl border border-white/10 shadow-2xl" />
+        <img src={HERO_IMG} alt="ULTM8" className="w-full rounded-3xl border border-white/10 shadow-2xl" />
       </section>
 
       {/* Hero Section */}
@@ -124,69 +307,69 @@ function HomePage() {
       <section id="vending-machines" className="border-t border-white/10">
         <div className="max-w-6xl mx-auto px-4 py-12">
           <div className="text-center mb-8">
-            <p className="inline-block text-xs tracking-[.3em] text-cyan-300 border border-cyan-300/40 rounded-full px-4 py-1 mb-6">{lang === 'sv' ? 'NYHET' : 'NEW'}</p>
+            <p className="inline-block text-xs tracking-[.3em] text-cyan-300 border border-cyan-300/40 rounded-full px-4 py-1 mb-6">{v.badge}</p>
             <h2 className="text-3xl md:text-4xl font-black">Vending <span className="text-neon">Machines</span></h2>
-            <p className="text-white/50 mt-3 max-w-2xl mx-auto">{lang === 'sv' ? 'Ultm8 säljer även automatiska försäljningsmaskiner för företag, köpcentrum och offentliga miljöer. Vår första modell är en helautomatisk pizzaautomat.' : 'Ultm8 also sells automatic vending machines for businesses, shopping centres and public venues. Our first model is a fully automatic pizza vending machine.'}</p>
+            <p className="text-white/50 mt-3 max-w-2xl mx-auto">{v.intro}</p>
           </div>
           <div className="grid md:grid-cols-2 gap-8 items-stretch">
             <div className="bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10">
               <div className="bg-white rounded-xl overflow-hidden">
-                <img src="/images/pizza-machine-ultm8.svg" alt={lang === 'sv' ? 'Pizzaautomat som bakar färsk pizza' : 'Pizza vending machine that bakes fresh pizza'} loading="lazy" className="w-full h-auto" />
+                <img src="/images/pizza-machine-ultm8.svg" alt={v.pizzaAlt} loading="lazy" className="w-full h-auto" />
               </div>
               <div className="mt-6">
                 <span className="text-xs tracking-widest text-cyan-300 uppercase">Vending Machines</span>
-                <h3 className="text-2xl md:text-3xl font-black mt-2">{lang === 'sv' ? 'Pizzaautomat' : 'Pizza Vending Machine'}</h3>
-                <p className="text-white/70 mt-3">{lang === 'sv' ? 'En helautomatisk pizzaautomat som bakar pizzan färsk inne i maskinen och serverar den varm i kartong, på bara några minuter.' : 'A fully automatic pizza vending machine that bakes the pizza fresh inside the machine and serves it hot in a box, in just a few minutes.'}</p>
+                <h3 className="text-2xl md:text-3xl font-black mt-2">{v.pizzaTitle}</h3>
+                <p className="text-white/70 mt-3">{v.pizzaDesc}</p>
                 <ul className="mt-5 space-y-2 text-sm text-white/80">
-                  <li>🍕 {lang === 'sv' ? 'Bakar färskt i maskinen vid 230–250 °C – klar på några minuter' : 'Bakes fresh inside the machine at 230–250 °C – ready in a few minutes'}</li>
-                  <li>🌡️ {lang === 'sv' ? 'Självutvecklad varmluftsteknik med AI-styrd temperaturkontroll (±1 °C)' : 'Self-developed hot-air technology with AI temperature control (±1 °C)'}</li>
-                  <li>⏱️ {lang === 'sv' ? 'Klar på 180–260 sekunder' : 'Ready in 180–260 seconds'}</li>
-                  <li>🕒 {lang === 'sv' ? 'Öppen dygnet runt, 24/7' : 'Open around the clock, 24/7'}</li>
-                  <li>📦 {lang === 'sv' ? 'Kapacitet: 96 pizzor' : 'Capacity: 96 pizzas'}</li>
-                  <li>📐 {lang === 'sv' ? 'Mått: 176 × 114,5 × 235 cm' : 'Dimensions: 176 × 114.5 × 235 cm'}</li>
-                  <li>🔌 {lang === 'sv' ? 'El: 220V' : 'Power: 220V'}</li>
-                  <li>❄️ {lang === 'sv' ? 'Embraco-kompressor för kyl och frys' : 'Embraco compressor for cooling and freezing'}</li>
-                  <li>💳 {lang === 'sv' ? 'Betalning med kort, Apple Pay, Google Pay och Samsung Pay' : 'Payment by card, Apple Pay, Google Pay and Samsung Pay'}</li>
-                  <li>☁️ {lang === 'sv' ? 'Molnplattform: följ försäljning och lager och ladda upp annonser på skärmen' : 'Cloud platform: track sales and stock and upload ads to the screen'}</li>
-                  <li>📍 {lang === 'sv' ? 'Passar köpcentrum, offentliga platser och företag' : 'Suitable for shopping centres, public venues and businesses'}</li>
-                  <li>✅ {lang === 'sv' ? 'CE-, FCC- och CQC-certifierad · ISO 9001' : 'CE, FCC and CQC certified · ISO 9001'}</li>
+                  <li>🍕 {v.pizzaFeatures[0]}</li>
+                  <li>🌡️ {v.pizzaFeatures[1]}</li>
+                  <li>⏱️ {v.pizzaFeatures[2]}</li>
+                  <li>🕒 {v.pizzaFeatures[3]}</li>
+                  <li>📦 {v.pizzaFeatures[4]}</li>
+                  <li>📐 {v.pizzaFeatures[5]}</li>
+                  <li>🔌 {v.pizzaFeatures[6]}</li>
+                  <li>❄️ {v.pizzaFeatures[7]}</li>
+                  <li>💳 {v.pizzaFeatures[8]}</li>
+                  <li>☁️ {v.pizzaFeatures[9]}</li>
+                  <li>📍 {v.pizzaFeatures[10]}</li>
+                  <li>✅ {v.pizzaFeatures[11]}</li>
                 </ul>
                 <a href="https://ig.me/m/ultm8.se" target="_blank" rel="noopener noreferrer" className="inline-block mt-8 px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 hover:scale-105 transition">
-                  {lang === 'sv' ? 'Fråga eller beställ via Instagram DM' : 'Ask or order via Instagram DM'}
+                  {v.pizzaBtn}
                 </a>
               </div>
             </div>
             <div className="bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10 flex flex-col">
-              <span className="text-xs tracking-widest text-cyan-300 uppercase">{lang === 'sv' ? 'Skräddarsydd automat' : 'Custom vending machine'}</span>
-              <h3 className="text-2xl md:text-3xl font-black mt-2">{lang === 'sv' ? 'Har du en egen idé? Vi bygger automaten för den.' : "Have an idea of your own? We'll build the machine for it."}</h3>
-              <p className="text-white/70 mt-3">{lang === 'sv' ? 'Vi erbjuder alla typer av vending machines, helt anpassade efter din idé och din produkt. Berätta vad du vill sälja, så tar vi fram en automat som passar dig: rätt storlek, rätt temperatur, betalning med kort och mobil, och din egen design med din logga på maskinen. Från idé till färdig automat på plats hos dig.' : "We offer all types of vending machines, fully customized to your idea and your product. Tell us what you want to sell and we'll create a machine that fits: the right size, the right temperature, card and mobile payment, and your own design with your logo on the machine. From idea to a finished machine at your location."}</p>
+              <span className="text-xs tracking-widest text-cyan-300 uppercase">{v.customEyebrow}</span>
+              <h3 className="text-2xl md:text-3xl font-black mt-2">{v.customTitle}</h3>
+              <p className="text-white/70 mt-3">{v.customDesc}</p>
               <ul className="mt-5 space-y-2 text-sm text-white/80">
-                <li>🛠️ {lang === 'sv' ? 'Vilken produkt som helst: mat, drycker, snacks, glass, kaffe, blommor, elektronik och mer' : 'Any product: food, drinks, snacks, ice cream, coffee, flowers, electronics and more'}</li>
-                <li>❄️ {lang === 'sv' ? 'Kyl, frys eller värme efter din produkt' : 'Cooling, freezing or heating to suit your product'}</li>
-                <li>💳 {lang === 'sv' ? 'Betalning med kort och mobil' : 'Card and mobile payment'}</li>
-                <li>🎨 {lang === 'sv' ? 'Din egen design och logga på maskinen' : 'Your own design and logo on the machine'}</li>
-                <li>☁️ {lang === 'sv' ? 'Molnplattform för att följa försäljning och lager' : 'Cloud platform to track sales and stock'}</li>
+                <li>🛠️ {v.customFeatures[0]}</li>
+                <li>❄️ {v.customFeatures[1]}</li>
+                <li>💳 {v.customFeatures[2]}</li>
+                <li>🎨 {v.customFeatures[3]}</li>
+                <li>☁️ {v.customFeatures[4]}</li>
               </ul>
-              <p className="mt-6 rounded-xl border border-amber-300/40 bg-amber-300/10 px-4 py-3 text-sm text-amber-200">⏳ {lang === 'sv' ? 'Observera: Ett skräddarsytt vendingprojekt tar minst 3 månader i design och tillverkning, eftersom varje maskin byggs på beställning.' : 'Please note: A custom vending project takes at least 3 months for design and production, as every machine is built to order.'}</p>
-              <p className="mt-6 text-sm font-semibold text-white/90">{lang === 'sv' ? 'Exempel på automater vi kan bygga efter din idé.' : 'Examples of machines we can build for your idea.'}</p>
+              <p className="mt-6 rounded-xl border border-amber-300/40 bg-amber-300/10 px-4 py-3 text-sm text-amber-200">⏳ {v.customNote}</p>
+              <p className="mt-6 text-sm font-semibold text-white/90">{v.examplesTitle}</p>
               <div className="mt-3 grid grid-cols-3 gap-2">
                 {[
-                  { src: '/images/example-flowers.svg', sv: 'Blommor', en: 'Flowers' },
-                  { src: '/images/example-snacks.svg', sv: 'Snacks & dryck', en: 'Snacks & drinks' },
-                  { src: '/images/example-freshfood.svg', sv: 'Färsk mat', en: 'Fresh food' },
-                  { src: '/images/example-noodles.svg', sv: 'Nudlar', en: 'Noodles' },
-                  { src: '/images/example-perfume.svg', sv: 'Parfym', en: 'Perfume' },
-                  { src: '/images/example-giftbox.svg', sv: 'Presentbox', en: 'Gift box' },
+                  { src: '/images/example-flowers.svg', sv: 'Blommor', en: 'Flowers', no: 'Blomster', da: 'Blomster', fi: 'Kukat' },
+                  { src: '/images/example-snacks.svg', sv: 'Snacks & dryck', en: 'Snacks & drinks', no: 'Snacks og drikke', da: 'Snacks og drikke', fi: 'Välipalat ja juomat' },
+                  { src: '/images/example-freshfood.svg', sv: 'Färsk mat', en: 'Fresh food', no: 'Fersk mat', da: 'Frisk mad', fi: 'Tuoretta ruokaa' },
+                  { src: '/images/example-noodles.svg', sv: 'Nudlar', en: 'Noodles', no: 'Nudler', da: 'Nudler', fi: 'Nuudelit' },
+                  { src: '/images/example-perfume.svg', sv: 'Parfym', en: 'Perfume', no: 'Parfyme', da: 'Parfume', fi: 'Hajuvesi' },
+                  { src: '/images/example-giftbox.svg', sv: 'Presentbox', en: 'Gift box', no: 'Gaveeske', da: 'Gaveæske', fi: 'Lahjapakkaus' },
                 ].map((ex) => (
                   <figure key={ex.src} className="overflow-hidden rounded-xl border border-white/10">
-                    <img src={ex.src} alt={lang === 'sv' ? ex.sv : ex.en} loading="lazy" className="w-full h-auto" />
-                    <figcaption className="bg-white/5 px-1 py-1.5 text-center text-[11px] text-white/70">{lang === 'sv' ? ex.sv : ex.en}</figcaption>
+                    <img src={ex.src} alt={ex[lang] || ex.en} loading="lazy" className="w-full h-auto" />
+                    <figcaption className="bg-white/5 px-1 py-1.5 text-center text-[11px] text-white/70">{ex[lang] || ex.en}</figcaption>
                   </figure>
                 ))}
               </div>
               <div className="mt-auto pt-8">
                 <a href="https://ig.me/m/ultm8.se" target="_blank" rel="noopener noreferrer" className="inline-block px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-fuchsia-500 to-pink-500 hover:scale-105 transition">
-                  {lang === 'sv' ? 'Berätta om din idé via Instagram DM' : 'Tell us your idea via Instagram DM'}
+                  {v.customBtn}
                 </a>
               </div>
             </div>

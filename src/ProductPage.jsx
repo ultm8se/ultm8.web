@@ -2,12 +2,57 @@ import { useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { translations } from './translations'
 
+// نصوص واجهة صفحة المنتج حسب اللغة
+const pageText = {
+  sv: {
+    back: 'Tillbaka till alla produkter',
+    delivery: 'Fri leverans vid möte i Stockholm · ca 7 dagar i Sverige',
+    payment: 'Swish, kort eller kontant',
+    returns: '14 dagars ångerrätt',
+    buyNow: 'Köp nu',
+    payNote: 'Betala med kort, Klarna eller Apple Pay. Fri leverans vid möte i Stockholm, annars frakt 69 kr inom Sverige.'
+  },
+  en: {
+    back: 'Back to all products',
+    delivery: 'Free meeting delivery in Stockholm · about 7 days in Sweden',
+    payment: 'Swish, card or cash',
+    returns: '14-day right of withdrawal',
+    buyNow: 'Buy now',
+    payNote: 'Pay by card, Klarna or Apple Pay. Free delivery at a meeting in Stockholm, otherwise SEK 69 shipping within Sweden.'
+  },
+  no: {
+    back: 'Tilbake til alle produkter',
+    delivery: 'Gratis levering ved møte i Stockholm · ca. 7 dager i Sverige',
+    payment: 'Kort eller kontant',
+    returns: '14 dagers angrerett',
+    buyNow: 'Kjøp nå',
+    payNote: 'Betal med kort, Klarna eller Apple Pay. Gratis levering ved møte i Stockholm, ellers frakt 69 kr innen Sverige.'
+  },
+  da: {
+    back: 'Tilbage til alle produkter',
+    delivery: 'Gratis levering ved møde i Stockholm · ca. 7 dage i Sverige',
+    payment: 'Kort eller kontant',
+    returns: '14 dages fortrydelsesret',
+    buyNow: 'Køb nu',
+    payNote: 'Betal med kort, Klarna eller Apple Pay. Gratis levering ved møde i Stockholm, ellers fragt 69 kr inden for Sverige.'
+  },
+  fi: {
+    back: 'Takaisin kaikkiin tuotteisiin',
+    delivery: 'Ilmainen toimitus tapaamisella Tukholmassa · n. 7 päivää Ruotsissa',
+    payment: 'Kortti tai käteinen',
+    returns: '14 päivän peruutusoikeus',
+    buyNow: 'Osta nyt',
+    payNote: 'Maksa kortilla, Klarnalla tai Apple Paylla. Ilmainen toimitus tapaamisella Tukholmassa, muuten toimitus 69 kr Ruotsin sisällä.'
+  }
+}
+
 export default function ProductPage() {
   const { id } = useParams() // جلب الـ ID من الرابط
   const [product, setProduct] = useState(null)
   const [loading, setLoading] = useState(true)
   const [lang, setLang] = useState('sv') // اللغة الافتراضية
   const t = translations[lang]
+  const ui = pageText[lang] || pageText.en
 
   useEffect(() => {
     // جلب بيانات المنتجات واختيار المنتج المطلوب
@@ -65,12 +110,12 @@ export default function ProductPage() {
     <div className="min-h-screen bg-[#07070d] text-white p-4 md:p-10">
       <div className="max-w-4xl mx-auto">
         <div className="flex justify-between items-center mb-6"><Link to="/" className="text-cyan-400 hover:text-white transition font-semibold">
-          ← {lang === 'sv' ? 'Tillbaka till alla produkter' : 'Back to all products'}</Link>        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 my-6 text-center text-sm">
-          <div className="border border-white/15 rounded-2xl p-3">🚚 {lang === 'sv' ? 'Fri leverans vid möte i Stockholm · ca 7 dagar i Sverige' : 'Free meeting delivery in Stockholm · about 7 days in Sweden'}</div>
-          <div className="border border-white/15 rounded-2xl p-3">💳 Swish, {lang === 'sv' ? 'kort eller kontant' : 'card or cash'}</div>
-          <div className="border border-white/15 rounded-2xl p-3">↩️ {lang === 'sv' ? '14 dagars ångerrätt' : '14-day right of withdrawal'}</div>
+          ← {ui.back}</Link>        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 my-6 text-center text-sm">
+          <div className="border border-white/15 rounded-2xl p-3">🚚 {ui.delivery}</div>
+          <div className="border border-white/15 rounded-2xl p-3">💳 {ui.payment}</div>
+          <div className="border border-white/15 rounded-2xl p-3">↩️ {ui.returns}</div>
         </div>
-<div className="flex gap-1 border border-white/20 rounded-full p-1 text-xs"><button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full ${lang === 'sv' ? 'bg-white text-black font-bold' : ''}`}>SV</button><button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full ${lang === 'en' ? 'bg-white text-black font-bold' : ''}`}>EN</button></div></div>
+<div className="flex gap-1 border border-white/20 rounded-full p-1 text-xs"><button onClick={() => setLang('sv')} className={`px-2 py-1 rounded-full ${lang === 'sv' ? 'bg-white text-black font-bold' : ''}`}>SV</button><button onClick={() => setLang('en')} className={`px-2 py-1 rounded-full ${lang === 'en' ? 'bg-white text-black font-bold' : ''}`}>EN</button><button onClick={() => setLang('no')} className={`px-2 py-1 rounded-full ${lang === 'no' ? 'bg-white text-black font-bold' : ''}`}>NO</button><button onClick={() => setLang('da')} className={`px-2 py-1 rounded-full ${lang === 'da' ? 'bg-white text-black font-bold' : ''}`}>DA</button><button onClick={() => setLang('fi')} className={`px-2 py-1 rounded-full ${lang === 'fi' ? 'bg-white text-black font-bold' : ''}`}>FI</button></div></div>
         
         <div className="grid md:grid-cols-2 gap-8 bg-[#0f0f1a] p-4 md:p-8 rounded-3xl border border-white/10">
           <div className="bg-white rounded-xl overflow-hidden">
@@ -113,9 +158,9 @@ export default function ProductPage() {
                 <>
                   <a href={{1:'https://buy.stripe.com/5kQ5kFalCckb7393Imf3a00',2:'https://buy.stripe.com/8x2aEZ3Xebg79bh6Uyf3a01',3:'https://buy.stripe.com/00w28t1P6fwn1IP6Uyf3a02',4:'https://buy.stripe.com/bJe28t51i4RJ0ELbaOf3a03'}[product.id]} target="_blank" rel="noopener noreferrer"
                     className="kop-nu-btn inline-block px-6 py-3 rounded-full font-bold bg-gradient-to-r from-green-500 to-emerald-500 text-white text-center transition">
-                    {lang === 'sv' ? 'Köp nu' : 'Buy now'}
+                    {ui.buyNow}
                   </a>
-                  <p className="text-white/60 text-xs text-center">{lang === 'sv' ? 'Betala med kort, Klarna eller Apple Pay. Fri leverans vid möte i Stockholm, annars frakt 69 kr inom Sverige.' : 'Pay by card, Klarna or Apple Pay. Free delivery at a meeting in Stockholm, otherwise SEK 69 shipping within Sweden.'}</p>
+                  <p className="text-white/60 text-xs text-center">{ui.payNote}</p>
                 </>
               )}
               <a href="https://www.instagram.com/ultm8.se/" target="_blank" rel="noopener noreferrer"
