@@ -38,7 +38,7 @@ function Socials({ size = 'w-10 h-10' }) {
 const TICKER = ['WEAR YOUR MESSAGE', 'FULL COLOR LED', 'BLUETOOTH APP', 'ANDROID & iOS', 'RECHARGEABLE', 'WATER-RESISTANT']
 
 // --- قائمة اللغات ---
-const LANG_LIST = [['sv','Svenska'],['en','English'],['no','Norsk'],['da','Dansk'],['fi','Suomi'],['de','Deutsch'],['fr','Français'],['it','Italiano'],['es','Español'],['nl','Nederlands'],['pl','Polski'],['ar','العربية']]
+const LANG_LIST = [['sv','Svenska'],['en','English'],['no','Norsk'],['da','Dansk'],['fi','Suomi'],['de','Deutsch'],['fr','Français'],['it','Italiano'],['es','Español'],['nl','Nederlands'],['pl','Polski'],['ar','العربية'],['cs','Čeština'],['sk','Slovenčina'],['hr','Hrvatski'],['sl','Slovenščina'],['hu','Magyar'],['bg','Български'],['el','Ελληνικά'],['pt','Português']]
 const LANG_NAMES = Object.fromEntries(LANG_LIST)
 
 // --- نصوص قسم ماكينات البيع حسب اللغة ---
@@ -462,6 +462,286 @@ const vendingText = {
     customNote: 'ملاحظة: مشروع الماكينة المخصصة يستغرق 3 أشهر على الأقل في التصميم والتصنيع، لأن كل ماكينة تُبنى حسب الطلب.',
     examplesTitle: 'أمثلة لماكينات يمكننا بناؤها حسب فكرتك.',
     customBtn: 'أخبرنا بفكرتك عبر رسائل إنستغرام'
+  },
+  cs: {
+    badge: 'NOVINKA',
+    intro: 'Ultm8 prodává také automatické prodejní automaty pro firmy, nákupní centra a veřejná místa. Naším prvním modelem je plně automatický automat na pizzu.',
+    pizzaAlt: 'Automat na pizzu, který peče čerstvou pizzu',
+    pizzaTitle: 'Automat na pizzu',
+    pizzaDesc: 'Plně automatický automat na pizzu, který pizzu upeče čerstvou uvnitř automatu a podává ji horkou v krabici, během pouhých několika minut.',
+    pizzaFeatures: [
+      'Peče čerstvě uvnitř automatu při 230–250 °C – hotovo během několika minut',
+      'Vlastní technologie horkého vzduchu s řízením teploty pomocí AI (±1 °C)',
+      'Hotovo za 180–260 sekund',
+      'Otevřeno nepřetržitě, 24/7',
+      'Kapacita: 96 pizz',
+      'Rozměry: 176 × 114,5 × 235 cm',
+      'Napájení: 220V',
+      'Kompresor Embraco pro chlazení a mrazení',
+      'Platba kartou, Apple Pay, Google Pay a Samsung Pay',
+      'Cloudová platforma: sledujte prodeje a zásoby a nahrávejte reklamy na obrazovku',
+      'Vhodné pro nákupní centra, veřejná místa a firmy',
+      'Certifikováno CE, FCC a CQC · ISO 9001'
+    ],
+    pizzaBtn: 'Zeptejte se nebo objednejte přes DM na Instagramu',
+    customEyebrow: 'Automat na míru',
+    customTitle: 'Máte vlastní nápad? Postavíme pro něj automat.',
+    customDesc: 'Nabízíme všechny typy prodejních automatů, plně přizpůsobené vašemu nápadu a vašemu produktu. Řekněte nám, co chcete prodávat, a my vytvoříme automat, který vám bude vyhovovat: správná velikost, správná teplota, platba kartou a mobilem a váš vlastní design s vaším logem na automatu. Od nápadu až po hotový automat na vašem místě.',
+    customFeatures: [
+      'Jakýkoli produkt: jídlo, nápoje, svačiny, zmrzlina, káva, květiny, elektronika a další',
+      'Chlazení, mrazení nebo ohřev podle vašeho produktu',
+      'Platba kartou a mobilem',
+      'Váš vlastní design a logo na automatu',
+      'Cloudová platforma pro sledování prodejů a zásob'
+    ],
+    customNote: 'Poznámka: Projekt automatu na míru trvá nejméně 3 měsíce na návrh a výrobu, protože každý automat se vyrábí na zakázku.',
+    examplesTitle: 'Příklady automatů, které můžeme postavit podle vašeho nápadu.',
+    customBtn: 'Řekněte nám o svém nápadu přes DM na Instagramu' 
+  },
+  sk: {
+    badge: 'NOVINKA',
+    intro: 'Ultm8 predáva aj automatické predajné automaty pre firmy, nákupné centrá a verejné miesta. Naším prvým modelom je plne automatický automat na pizzu.',
+    pizzaAlt: 'Automat na pizzu, ktorý pečie čerstvú pizzu',
+    pizzaTitle: 'Automat na pizzu',
+    pizzaDesc: 'Plne automatický automat na pizzu, ktorý pizzu upečie čerstvú vnútri automatu a podáva ju horúcu v škatuli, len za pár minút.',
+    pizzaFeatures: [
+      'Pečie čerstvú vnútri automatu pri 230–250 °C – hotové za pár minút',
+      'Vlastná technológia horúceho vzduchu s riadením teploty pomocou AI (±1 °C)',
+      'Hotové za 180–260 sekúnd',
+      'Otvorené nepretržite, 24/7',
+      'Kapacita: 96 pízz',
+      'Rozmery: 176 × 114,5 × 235 cm',
+      'Napájanie: 220V',
+      'Kompresor Embraco na chladenie a mrazenie',
+      'Platba kartou, Apple Pay, Google Pay a Samsung Pay',
+      'Cloudová platforma: sledujte predaje a zásoby a nahrávajte reklamy na obrazovku',
+      'Vhodné pre nákupné centrá, verejné miesta a firmy',
+      'Certifikované CE, FCC a CQC · ISO 9001'
+    ],
+    pizzaBtn: 'Opýtajte sa alebo objednajte cez DM na Instagrame',
+    customEyebrow: 'Automat na mieru',
+    customTitle: 'Máte vlastný nápad? Postavíme preň automat.',
+    customDesc: 'Ponúkame všetky typy predajných automatov, plne prispôsobené vášmu nápadu a vášmu produktu. Povedzte nám, čo chcete predávať, a my vytvoríme automat, ktorý vám bude vyhovovať: správna veľkosť, správna teplota, platba kartou a mobilom a váš vlastný dizajn s vaším logom na automate. Od nápadu až po hotový automat na vašom mieste.',
+    customFeatures: [
+      'Akýkoľvek produkt: jedlo, nápoje, pochutiny, zmrzlina, káva, kvety, elektronika a ďalšie',
+      'Chladenie, mrazenie alebo ohrev podľa vášho produktu',
+      'Platba kartou a mobilom',
+      'Váš vlastný dizajn a logo na automate',
+      'Cloudová platforma na sledovanie predajov a zásob'
+    ],
+    customNote: 'Poznámka: Projekt automatu na mieru trvá najmenej 3 mesiace na návrh a výrobu, pretože každý automat sa vyrába na zákazku.',
+    examplesTitle: 'Príklady automatov, ktoré môžeme postaviť podľa vášho nápadu.',
+    customBtn: 'Povedzte nám o svojom nápade cez DM na Instagrame' 
+  },
+  hr: {
+    badge: 'NOVO',
+    intro: 'Ultm8 također prodaje automatske prodajne automate za tvrtke, trgovačke centre i javna mjesta. Naš prvi model je potpuno automatski automat za pizzu.',
+    pizzaAlt: 'Automat za pizzu koji peče svježu pizzu',
+    pizzaTitle: 'Automat za pizzu',
+    pizzaDesc: 'Potpuno automatski automat za pizzu koji pizzu peče svježu unutar automata i poslužuje je vruću u kutiji, za samo nekoliko minuta.',
+    pizzaFeatures: [
+      'Peče svježe unutar automata na 230–250 °C – gotovo za nekoliko minuta',
+      'Vlastita tehnologija vrućeg zraka s AI upravljanjem temperaturom (±1 °C)',
+      'Gotovo za 180–260 sekundi',
+      'Otvoreno danonoćno, 24/7',
+      'Kapacitet: 96 pizza',
+      'Dimenzije: 176 × 114,5 × 235 cm',
+      'Napajanje: 220V',
+      'Embraco kompresor za hlađenje i zamrzavanje',
+      'Plaćanje karticom, Apple Payom, Google Payom i Samsung Payom',
+      'Platforma u oblaku: pratite prodaju i zalihe te učitavajte oglase na zaslon',
+      'Prikladno za trgovačke centre, javna mjesta i tvrtke',
+      'Certificirano CE, FCC i CQC · ISO 9001'
+    ],
+    pizzaBtn: 'Pitajte ili naručite putem DM-a na Instagramu',
+    customEyebrow: 'Automat po mjeri',
+    customTitle: 'Imate vlastitu ideju? Izgradit ćemo automat za nju.',
+    customDesc: 'Nudimo sve vrste prodajnih automata, potpuno prilagođene vašoj ideji i vašem proizvodu. Recite nam što želite prodavati i mi ćemo stvoriti automat koji vam odgovara: prava veličina, prava temperatura, plaćanje karticom i mobitelom te vaš vlastiti dizajn s vašim logotipom na automatu. Od ideje do gotovog automata na vašoj lokaciji.',
+    customFeatures: [
+      'Bilo koji proizvod: hrana, pića, grickalice, sladoled, kava, cvijeće, elektronika i više',
+      'Hlađenje, zamrzavanje ili grijanje prema vašem proizvodu',
+      'Plaćanje karticom i mobitelom',
+      'Vaš vlastiti dizajn i logotip na automatu',
+      'Platforma u oblaku za praćenje prodaje i zaliha'
+    ],
+    customNote: 'Napomena: Projekt automata po mjeri traje najmanje 3 mjeseca za dizajn i proizvodnju, jer se svaki automat izrađuje po narudžbi.',
+    examplesTitle: 'Primjeri automata koje možemo izgraditi prema vašoj ideji.',
+    customBtn: 'Recite nam svoju ideju putem DM-a na Instagramu' 
+  },
+  sl: {
+    badge: 'NOVO',
+    intro: 'Ultm8 prodaja tudi avtomatske prodajne avtomate za podjetja, nakupovalna središča in javne prostore. Naš prvi model je popolnoma avtomatski avtomat za pico.',
+    pizzaAlt: 'Avtomat za pico, ki peče svežo pico',
+    pizzaTitle: 'Avtomat za pico',
+    pizzaDesc: 'Popolnoma avtomatski avtomat za pico, ki pico speče svežo v avtomatu in jo postreže vročo v škatli, v le nekaj minutah.',
+    pizzaFeatures: [
+      'Peče sveže v avtomatu pri 230–250 °C – pripravljeno v nekaj minutah',
+      'Lastna tehnologija vročega zraka z AI nadzorom temperature (±1 °C)',
+      'Pripravljeno v 180–260 sekundah',
+      'Odprto ves čas, 24/7',
+      'Zmogljivost: 96 pic',
+      'Mere: 176 × 114,5 × 235 cm',
+      'Napajanje: 220V',
+      'Kompresor Embraco za hlajenje in zamrzovanje',
+      'Plačilo s kartico, Apple Pay, Google Pay in Samsung Pay',
+      'Platforma v oblaku: spremljajte prodajo in zaloge ter nalagajte oglase na zaslon',
+      'Primerno za nakupovalna središča, javne prostore in podjetja',
+      'Certificirano CE, FCC in CQC · ISO 9001'
+    ],
+    pizzaBtn: 'Vprašajte ali naročite prek DM na Instagramu',
+    customEyebrow: 'Avtomat po meri',
+    customTitle: 'Imate lastno idejo? Zgradili bomo avtomat zanjo.',
+    customDesc: 'Ponujamo vse vrste prodajnih avtomatov, popolnoma prilagojene vaši ideji in vašemu izdelku. Povejte nam, kaj želite prodajati, in ustvarili bomo avtomat, ki vam ustreza: prava velikost, prava temperatura, plačilo s kartico in mobilnim telefonom ter vaš lasten dizajn z vašim logotipom na avtomatu. Od ideje do končnega avtomata na vaši lokaciji.',
+    customFeatures: [
+      'Kateri koli izdelek: hrana, pijače, prigrizki, sladoled, kava, cvetje, elektronika in več',
+      'Hlajenje, zamrzovanje ali segrevanje glede na vaš izdelek',
+      'Plačilo s kartico in mobilnim telefonom',
+      'Vaš lasten dizajn in logotip na avtomatu',
+      'Platforma v oblaku za spremljanje prodaje in zalog'
+    ],
+    customNote: 'Opomba: Projekt avtomata po meri traja najmanj 3 mesece za oblikovanje in proizvodnjo, saj je vsak avtomat izdelan po naročilu.',
+    examplesTitle: 'Primeri avtomatov, ki jih lahko zgradimo po vaši ideji.',
+    customBtn: 'Povejte nam svojo idejo prek DM na Instagramu' 
+  },
+  hu: {
+    badge: 'ÚJ',
+    intro: 'Az Ultm8 automatikus árusító automatákat is értékesít vállalkozások, bevásárlóközpontok és nyilvános helyszínek számára. Első modellünk egy teljesen automatikus pizzaautomata.',
+    pizzaAlt: 'Pizzaautomata, amely friss pizzát süt',
+    pizzaTitle: 'Pizzaautomata',
+    pizzaDesc: 'Egy teljesen automatikus pizzaautomata, amely a pizzát frissen süti ki az automatában, és forrón, dobozban szolgálja fel, mindössze néhány perc alatt.',
+    pizzaFeatures: [
+      'Frissen süt az automatában 230–250 °C-on – néhány perc alatt kész',
+      'Saját fejlesztésű forrólevegős technológia AI hőmérséklet-szabályozással (±1 °C)',
+      '180–260 másodperc alatt kész',
+      'Éjjel-nappal nyitva, 24/7',
+      'Kapacitás: 96 pizza',
+      'Méretek: 176 × 114,5 × 235 cm',
+      'Tápellátás: 220V',
+      'Embraco kompresszor hűtéshez és fagyasztáshoz',
+      'Fizetés kártyával, Apple Pay-jel, Google Pay-jel és Samsung Pay-jel',
+      'Felhőplatform: kövesd nyomon az értékesítést és a készletet, és tölts fel hirdetéseket a képernyőre',
+      'Alkalmas bevásárlóközpontokba, nyilvános helyszínekre és vállalkozásoknak',
+      'CE, FCC és CQC tanúsítvánnyal · ISO 9001'
+    ],
+    pizzaBtn: 'Kérdezz vagy rendelj Instagram DM-ben',
+    customEyebrow: 'Egyedi automata',
+    customTitle: 'Van saját ötleted? Megépítjük hozzá az automatát.',
+    customDesc: 'Mindenféle árusító automatát kínálunk, teljesen az ötletedhez és a termékedhez szabva. Mondd el, mit szeretnél árusítani, és mi elkészítjük a hozzád illő automatát: megfelelő méret, megfelelő hőmérséklet, kártyás és mobilos fizetés, valamint saját dizájnod a logóddal az automatán. Az ötlettől a kész automatáig a helyszíneden.',
+    customFeatures: [
+      'Bármilyen termék: ételek, italok, snackek, fagylalt, kávé, virágok, elektronika és még sok más',
+      'Hűtés, fagyasztás vagy melegítés a termékedhez igazítva',
+      'Kártyás és mobilos fizetés',
+      'Saját dizájnod és logód az automatán',
+      'Felhőplatform az értékesítés és a készlet nyomon követéséhez'
+    ],
+    customNote: 'Megjegyzés: Egy egyedi automataprojekt legalább 3 hónapot vesz igénybe a tervezéstől a gyártásig, mivel minden automata rendelésre készül.',
+    examplesTitle: 'Példák automatákra, amelyeket az ötleted alapján meg tudunk építeni.',
+    customBtn: 'Meséld el az ötleted Instagram DM-ben' 
+  },
+  bg: {
+    badge: 'НОВО',
+    intro: 'Ultm8 продава и автоматични вендинг машини за фирми, търговски центрове и обществени места. Нашият първи модел е напълно автоматична машина за пица.',
+    pizzaAlt: 'Машина за пица, която пече прясна пица',
+    pizzaTitle: 'Машина за пица',
+    pizzaDesc: 'Напълно автоматична машина за пица, която пече пицата прясна вътре в машината и я поднася гореща в кутия, само за няколко минути.',
+    pizzaFeatures: [
+      'Пече прясна в машината при 230–250 °C – готова за няколко минути',
+      'Собствена технология с горещ въздух с AI контрол на температурата (±1 °C)',
+      'Готова за 180–260 секунди',
+      'Отворена денонощно, 24/7',
+      'Капацитет: 96 пици',
+      'Размери: 176 × 114,5 × 235 cm',
+      'Захранване: 220V',
+      'Компресор Embraco за охлаждане и замразяване',
+      'Плащане с карта, Apple Pay, Google Pay и Samsung Pay',
+      'Облачна платформа: следете продажбите и наличностите и качвайте реклами на екрана',
+      'Подходяща за търговски центрове, обществени места и фирми',
+      'Сертифицирана по CE, FCC и CQC · ISO 9001'
+    ],
+    pizzaBtn: 'Попитайте или поръчайте чрез DM в Instagram',
+    customEyebrow: 'Машина по поръчка',
+    customTitle: 'Имате собствена идея? Ще изградим машината за нея.',
+    customDesc: 'Предлагаме всички видове вендинг машини, напълно съобразени с вашата идея и вашия продукт. Кажете ни какво искате да продавате и ние ще създадем машина, която ви подхожда: правилният размер, правилната температура, плащане с карта и мобилен телефон и ваш собствен дизайн с вашето лого на машината. От идеята до готова машина на вашето място.',
+    customFeatures: [
+      'Всеки продукт: храна, напитки, снаксове, сладолед, кафе, цветя, електроника и още',
+      'Охлаждане, замразяване или загряване според вашия продукт',
+      'Плащане с карта и мобилен телефон',
+      'Ваш собствен дизайн и лого на машината',
+      'Облачна платформа за следене на продажбите и наличностите'
+    ],
+    customNote: 'Забележка: Проектът за машина по поръчка отнема най-малко 3 месеца за проектиране и производство, тъй като всяка машина се изработва по поръчка.',
+    examplesTitle: 'Примери за машини, които можем да изградим според вашата идея.',
+    customBtn: 'Разкажете ни идеята си чрез DM в Instagram' 
+  },
+  el: {
+    badge: 'ΝΕΟ',
+    intro: 'Η Ultm8 πωλεί επίσης αυτόματους πωλητές για επιχειρήσεις, εμπορικά κέντρα και δημόσιους χώρους. Το πρώτο μας μοντέλο είναι ένας πλήρως αυτόματος πωλητής πίτσας.',
+    pizzaAlt: 'Αυτόματος πωλητής πίτσας που ψήνει φρέσκια πίτσα',
+    pizzaTitle: 'Αυτόματος Πωλητής Πίτσας',
+    pizzaDesc: 'Ένας πλήρως αυτόματος πωλητής πίτσας που ψήνει την πίτσα φρέσκια μέσα στο μηχάνημα και τη σερβίρει ζεστή σε κουτί, μέσα σε λίγα μόλις λεπτά.',
+    pizzaFeatures: [
+      'Ψήνει φρέσκια μέσα στο μηχάνημα στους 230–250 °C – έτοιμη σε λίγα λεπτά',
+      'Τεχνολογία θερμού αέρα δικής μας ανάπτυξης με έλεγχο θερμοκρασίας μέσω AI (±1 °C)',
+      'Έτοιμη σε 180–260 δευτερόλεπτα',
+      'Ανοιχτά όλο το εικοσιτετράωρο, 24/7',
+      'Χωρητικότητα: 96 πίτσες',
+      'Διαστάσεις: 176 × 114,5 × 235 cm',
+      'Τροφοδοσία: 220V',
+      'Συμπιεστής Embraco για ψύξη και κατάψυξη',
+      'Πληρωμή με κάρτα, Apple Pay, Google Pay και Samsung Pay',
+      'Πλατφόρμα cloud: παρακολουθήστε πωλήσεις και απόθεμα και ανεβάστε διαφημίσεις στην οθόνη',
+      'Κατάλληλο για εμπορικά κέντρα, δημόσιους χώρους και επιχειρήσεις',
+      'Πιστοποιημένο CE, FCC και CQC · ISO 9001'
+    ],
+    pizzaBtn: 'Ρωτήστε ή παραγγείλτε μέσω DM στο Instagram',
+    customEyebrow: 'Πωλητής κατά παραγγελία',
+    customTitle: 'Έχετε δική σας ιδέα; Θα κατασκευάσουμε το μηχάνημα για αυτήν.',
+    customDesc: 'Προσφέρουμε όλους τους τύπους αυτόματων πωλητών, πλήρως προσαρμοσμένους στην ιδέα και το προϊόν σας. Πείτε μας τι θέλετε να πουλήσετε και θα δημιουργήσουμε ένα μηχάνημα που σας ταιριάζει: το σωστό μέγεθος, τη σωστή θερμοκρασία, πληρωμή με κάρτα και κινητό, και το δικό σας σχέδιο με το λογότυπό σας στο μηχάνημα. Από την ιδέα μέχρι το έτοιμο μηχάνημα στον χώρο σας.',
+    customFeatures: [
+      'Οποιοδήποτε προϊόν: φαγητό, ποτά, σνακ, παγωτό, καφές, λουλούδια, ηλεκτρονικά και άλλα',
+      'Ψύξη, κατάψυξη ή θέρμανση ανάλογα με το προϊόν σας',
+      'Πληρωμή με κάρτα και κινητό',
+      'Το δικό σας σχέδιο και λογότυπο στο μηχάνημα',
+      'Πλατφόρμα cloud για παρακολούθηση πωλήσεων και αποθέματος'
+    ],
+    customNote: 'Σημείωση: Ένα έργο πωλητή κατά παραγγελία διαρκεί τουλάχιστον 3 μήνες για σχεδιασμό και παραγωγή, καθώς κάθε μηχάνημα κατασκευάζεται κατά παραγγελία.',
+    examplesTitle: 'Παραδείγματα μηχανημάτων που μπορούμε να κατασκευάσουμε σύμφωνα με την ιδέα σας.',
+    customBtn: 'Πείτε μας την ιδέα σας μέσω DM στο Instagram' 
+  },
+  pt: {
+    badge: 'NOVO',
+    intro: 'A Ultm8 também vende máquinas de venda automática para empresas, centros comerciais e espaços públicos. O nosso primeiro modelo é uma máquina de pizza totalmente automática.',
+    pizzaAlt: 'Máquina de pizza que assa pizza fresca',
+    pizzaTitle: 'Máquina de Pizza',
+    pizzaDesc: 'Uma máquina de pizza totalmente automática que assa a pizza fresca dentro da máquina e a serve quente numa caixa, em apenas alguns minutos.',
+    pizzaFeatures: [
+      'Assa fresca dentro da máquina a 230–250 °C – pronta em poucos minutos',
+      'Tecnologia de ar quente de desenvolvimento próprio com controlo de temperatura por IA (±1 °C)',
+      'Pronta em 180–260 segundos',
+      'Aberta 24 horas por dia, 7 dias por semana',
+      'Capacidade: 96 pizzas',
+      'Dimensões: 176 × 114,5 × 235 cm',
+      'Alimentação: 220V',
+      'Compressor Embraco para refrigeração e congelação',
+      'Pagamento com cartão, Apple Pay, Google Pay e Samsung Pay',
+      'Plataforma na nuvem: acompanhe vendas e stock e carregue anúncios no ecrã',
+      'Adequada para centros comerciais, espaços públicos e empresas',
+      'Certificada CE, FCC e CQC · ISO 9001'
+    ],
+    pizzaBtn: 'Pergunte ou encomende por DM no Instagram',
+    customEyebrow: 'Máquina personalizada',
+    customTitle: 'Tem uma ideia sua? Construímos a máquina para ela.',
+    customDesc: 'Oferecemos todos os tipos de máquinas de venda automática, totalmente personalizadas para a sua ideia e o seu produto. Diga-nos o que quer vender e criaremos uma máquina à sua medida: o tamanho certo, a temperatura certa, pagamento com cartão e telemóvel, e o seu próprio design com o seu logótipo na máquina. Da ideia à máquina pronta no seu local.',
+    customFeatures: [
+      'Qualquer produto: comida, bebidas, snacks, gelado, café, flores, eletrónica e mais',
+      'Refrigeração, congelação ou aquecimento de acordo com o seu produto',
+      'Pagamento com cartão e telemóvel',
+      'O seu próprio design e logótipo na máquina',
+      'Plataforma na nuvem para acompanhar vendas e stock'
+    ],
+    customNote: 'Nota: Um projeto de máquina personalizada demora pelo menos 3 meses em design e produção, pois cada máquina é construída por encomenda.',
+    examplesTitle: 'Exemplos de máquinas que podemos construir de acordo com a sua ideia.',
+    customBtn: 'Conte-nos a sua ideia por DM no Instagram' 
   }
 }
 
@@ -607,12 +887,12 @@ function HomePage() {
               <p className="mt-6 text-sm font-semibold text-white/90">{v.examplesTitle}</p>
               <div className="mt-3 grid grid-cols-3 gap-2">
                 {[
-                  { src: '/images/example-flowers.svg', sv: 'Blommor', en: 'Flowers', no: 'Blomster', da: 'Blomster', fi: 'Kukat', de: 'Blumen', fr: 'Fleurs', it: 'Fiori', es: 'Flores', nl: 'Bloemen', pl: 'Kwiaty', ar: 'زهور' },
-                  { src: '/images/example-snacks.svg', sv: 'Snacks & dryck', en: 'Snacks & drinks', no: 'Snacks og drikke', da: 'Snacks og drikke', fi: 'Välipalat ja juomat', de: 'Snacks & Getränke', fr: 'Snacks et boissons', it: 'Snack e bevande', es: 'Snacks y bebidas', nl: 'Snacks en drankjes', pl: 'Przekąski i napoje', ar: 'وجبات خفيفة ومشروبات' },
-                  { src: '/images/example-freshfood.svg', sv: 'Färsk mat', en: 'Fresh food', no: 'Fersk mat', da: 'Frisk mad', fi: 'Tuoretta ruokaa', de: 'Frisches Essen', fr: 'Nourriture fraîche', it: 'Cibo fresco', es: 'Comida fresca', nl: 'Vers eten', pl: 'Świeże jedzenie', ar: 'طعام طازج' },
-                  { src: '/images/example-noodles.svg', sv: 'Nudlar', en: 'Noodles', no: 'Nudler', da: 'Nudler', fi: 'Nuudelit', de: 'Nudeln', fr: 'Nouilles', it: 'Noodle', es: 'Fideos', nl: 'Noedels', pl: 'Makarony', ar: 'نودلز' },
-                  { src: '/images/example-perfume.svg', sv: 'Parfym', en: 'Perfume', no: 'Parfyme', da: 'Parfume', fi: 'Hajuvesi', de: 'Parfüm', fr: 'Parfum', it: 'Profumo', es: 'Perfume', nl: 'Parfum', pl: 'Perfumy', ar: 'عطور' },
-                  { src: '/images/example-giftbox.svg', sv: 'Presentbox', en: 'Gift box', no: 'Gaveeske', da: 'Gaveæske', fi: 'Lahjapakkaus', de: 'Geschenkbox', fr: 'Coffret cadeau', it: 'Confezione regalo', es: 'Caja de regalo', nl: 'Cadeauverpakking', pl: 'Pudełko prezentowe', ar: 'علبة هدايا' },
+                  { src: '/images/example-flowers.svg', sv: 'Blommor', en: 'Flowers', no: 'Blomster', da: 'Blomster', fi: 'Kukat', de: 'Blumen', fr: 'Fleurs', it: 'Fiori', es: 'Flores', nl: 'Bloemen', pl: 'Kwiaty', ar: 'زهور', cs: 'Květiny', sk: 'Kvety', hr: 'Cvijeće', sl: 'Cvetje', hu: 'Virágok', bg: 'Цветя', el: 'Λουλούδια', pt: 'Flores' },
+                  { src: '/images/example-snacks.svg', sv: 'Snacks & dryck', en: 'Snacks & drinks', no: 'Snacks og drikke', da: 'Snacks og drikke', fi: 'Välipalat ja juomat', de: 'Snacks & Getränke', fr: 'Snacks et boissons', it: 'Snack e bevande', es: 'Snacks y bebidas', nl: 'Snacks en drankjes', pl: 'Przekąski i napoje', ar: 'وجبات خفيفة ومشروبات', cs: 'Svačiny a nápoje', sk: 'Pochutiny a nápoje', hr: 'Grickalice i pića', sl: 'Prigrizki in pijače', hu: 'Snackek és italok', bg: 'Снаксове и напитки', el: 'Σνακ και ποτά', pt: 'Snacks e bebidas' },
+                  { src: '/images/example-freshfood.svg', sv: 'Färsk mat', en: 'Fresh food', no: 'Fersk mat', da: 'Frisk mad', fi: 'Tuoretta ruokaa', de: 'Frisches Essen', fr: 'Nourriture fraîche', it: 'Cibo fresco', es: 'Comida fresca', nl: 'Vers eten', pl: 'Świeże jedzenie', ar: 'طعام طازج', cs: 'Čerstvé jídlo', sk: 'Čerstvé jedlo', hr: 'Svježa hrana', sl: 'Sveža hrana', hu: 'Friss étel', bg: 'Прясна храна', el: 'Φρέσκο φαγητό', pt: 'Comida fresca' },
+                  { src: '/images/example-noodles.svg', sv: 'Nudlar', en: 'Noodles', no: 'Nudler', da: 'Nudler', fi: 'Nuudelit', de: 'Nudeln', fr: 'Nouilles', it: 'Noodle', es: 'Fideos', nl: 'Noedels', pl: 'Makarony', ar: 'نودلز', cs: 'Nudle', sk: 'Rezance', hr: 'Rezanci', sl: 'Rezanci', hu: 'Tészta', bg: 'Нудли', el: 'Νουντλς', pt: 'Noodles' },
+                  { src: '/images/example-perfume.svg', sv: 'Parfym', en: 'Perfume', no: 'Parfyme', da: 'Parfume', fi: 'Hajuvesi', de: 'Parfüm', fr: 'Parfum', it: 'Profumo', es: 'Perfume', nl: 'Parfum', pl: 'Perfumy', ar: 'عطور', cs: 'Parfém', sk: 'Parfum', hr: 'Parfem', sl: 'Parfum', hu: 'Parfüm', bg: 'Парфюм', el: 'Άρωμα', pt: 'Perfume' },
+                  { src: '/images/example-giftbox.svg', sv: 'Presentbox', en: 'Gift box', no: 'Gaveeske', da: 'Gaveæske', fi: 'Lahjapakkaus', de: 'Geschenkbox', fr: 'Coffret cadeau', it: 'Confezione regalo', es: 'Caja de regalo', nl: 'Cadeauverpakking', pl: 'Pudełko prezentowe', ar: 'علبة هدايا', cs: 'Dárková krabička', sk: 'Darčeková škatuľka', hr: 'Poklon kutija', sl: 'Darilna škatla', hu: 'Ajándékdoboz', bg: 'Подаръчна кутия', el: 'Κουτί δώρου', pt: 'Caixa de presente' },
                 ].map((ex) => (
                   <figure key={ex.src} className="overflow-hidden rounded-xl border border-white/10">
                     <img src={ex.src} alt={ex[lang] || ex.en} loading="lazy" className="w-full h-auto" />

@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom'
 import { translations } from './translations'
 
 // قائمة اللغات
-const LANG_LIST = [['sv','Svenska'],['en','English'],['no','Norsk'],['da','Dansk'],['fi','Suomi'],['de','Deutsch'],['fr','Français'],['it','Italiano'],['es','Español'],['nl','Nederlands'],['pl','Polski'],['ar','العربية']]
+const LANG_LIST = [['sv','Svenska'],['en','English'],['no','Norsk'],['da','Dansk'],['fi','Suomi'],['de','Deutsch'],['fr','Français'],['it','Italiano'],['es','Español'],['nl','Nederlands'],['pl','Polski'],['ar','العربية'],['cs','Čeština'],['sk','Slovenčina'],['hr','Hrvatski'],['sl','Slovenščina'],['hu','Magyar'],['bg','Български'],['el','Ελληνικά'],['pt','Português']]
 const LANG_NAMES = Object.fromEntries(LANG_LIST)
 
 // نصوص واجهة صفحة المنتج حسب اللغة
@@ -115,6 +115,78 @@ const pageText = {
     returns: 'حق الإرجاع خلال 14 يومًا',
     buyNow: 'اشترِ الآن',
     payNote: 'ادفع بالبطاقة أو Klarna أو Apple Pay. توصيل مجاني عند المقابلة في ستوكهولم، وإلا 69 كرونة شحن داخل السويد.'
+  },
+  cs: {
+    back: 'Zpět na všechny produkty',
+    delivery: 'Doprava zdarma při setkání ve Stockholmu · cca 7 dní ve Švédsku',
+    deliveryLong: 'Doprava zdarma při setkání ve Stockholmu. Odesíláme z našeho skladu ve Švédsku prostřednictvím PostNord nebo jiného dopravce, poštovné 69 kr v rámci Švédska, a doručení obvykle trvá 3–7 pracovních dnů.',
+    payment: 'Kartou nebo hotově',
+    returns: '14denní právo na odstoupení',
+    buyNow: 'Koupit nyní',
+    payNote: 'Plaťte kartou, přes Klarna nebo Apple Pay. Doprava zdarma při setkání ve Stockholmu, jinak poštovné 69 kr v rámci Švédska.' 
+  },
+  sk: {
+    back: 'Späť na všetky produkty',
+    delivery: 'Doprava zadarmo pri stretnutí v Štokholme · cca 7 dní vo Švédsku',
+    deliveryLong: 'Doprava zadarmo pri stretnutí v Štokholme. Odosielame z nášho skladu vo Švédsku prostredníctvom PostNord alebo iného dopravcu, poštovné 69 kr v rámci Švédska, a doručenie zvyčajne trvá 3–7 pracovných dní.',
+    payment: 'Kartou alebo hotovosťou',
+    returns: '14-dňové právo na odstúpenie',
+    buyNow: 'Kúpiť teraz',
+    payNote: 'Plaťte kartou, cez Klarna alebo Apple Pay. Doprava zadarmo pri stretnutí v Štokholme, inak poštovné 69 kr v rámci Švédska.' 
+  },
+  hr: {
+    back: 'Natrag na sve proizvode',
+    delivery: 'Besplatna dostava pri susretu u Stockholmu · oko 7 dana u Švedskoj',
+    deliveryLong: 'Besplatna dostava pri susretu u Stockholmu. Šaljemo iz našeg skladišta u Švedskoj putem PostNorda ili drugog prijevoznika, dostava 69 kr unutar Švedske, a isporuka obično traje 3–7 radnih dana.',
+    payment: 'Karticom ili gotovinom',
+    returns: 'Pravo na odustajanje od 14 dana',
+    buyNow: 'Kupite sada',
+    payNote: 'Plaćajte karticom, Klarnom ili Apple Payom. Besplatna dostava pri susretu u Stockholmu, inače dostava 69 kr unutar Švedske.' 
+  },
+  sl: {
+    back: 'Nazaj na vse izdelke',
+    delivery: 'Brezplačna dostava ob srečanju v Stockholmu · približno 7 dni na Švedskem',
+    deliveryLong: 'Brezplačna dostava ob srečanju v Stockholmu. Pošiljamo iz našega skladišča na Švedskem prek PostNorda ali drugega prevoznika, poštnina 69 kr znotraj Švedske, dostava pa običajno traja 3–7 delovnih dni.',
+    payment: 'S kartico ali gotovino',
+    returns: '14-dnevna pravica do odstopa',
+    buyNow: 'Kupite zdaj',
+    payNote: 'Plačajte s kartico, Klarno ali Apple Payem. Brezplačna dostava ob srečanju v Stockholmu, sicer poštnina 69 kr znotraj Švedske.' 
+  },
+  hu: {
+    back: 'Vissza az összes termékhez',
+    delivery: 'Ingyenes szállítás stockholmi találkozóval · kb. 7 nap Svédországban',
+    deliveryLong: 'Ingyenes szállítás stockholmi találkozóval. Svédországi raktárunkból szállítunk PostNorddal vagy más szállítóval, 69 kr szállítás Svédországon belül, és a szállítás általában 3–7 munkanapot vesz igénybe.',
+    payment: 'Kártyával vagy készpénzzel',
+    returns: '14 napos elállási jog',
+    buyNow: 'Vásárlás most',
+    payNote: 'Fizess kártyával, Klarnával vagy Apple Pay-jel. Ingyenes szállítás stockholmi találkozóval, egyébként 69 kr szállítás Svédországon belül.' 
+  },
+  bg: {
+    back: 'Назад към всички продукти',
+    delivery: 'Безплатна доставка при среща в Стокхолм · около 7 дни в Швеция',
+    deliveryLong: 'Безплатна доставка при среща в Стокхолм. Изпращаме от нашия склад в Швеция с PostNord или друг превозвач, доставка 69 kr в рамките на Швеция, а доставката обикновено отнема 3–7 работни дни.',
+    payment: 'С карта или в брой',
+    returns: '14-дневно право на отказ',
+    buyNow: 'Купете сега',
+    payNote: 'Плащайте с карта, Klarna или Apple Pay. Безплатна доставка при среща в Стокхолм, в противен случай доставка 69 kr в рамките на Швеция.' 
+  },
+  el: {
+    back: 'Επιστροφή σε όλα τα προϊόντα',
+    delivery: 'Δωρεάν παράδοση σε συνάντηση στη Στοκχόλμη · περίπου 7 ημέρες στη Σουηδία',
+    deliveryLong: 'Δωρεάν παράδοση σε συνάντηση στη Στοκχόλμη. Αποστέλλουμε από την αποθήκη μας στη Σουηδία με PostNord ή άλλο μεταφορέα, αποστολή 69 kr εντός Σουηδίας, και η παράδοση διαρκεί συνήθως 3–7 εργάσιμες ημέρες.',
+    payment: 'Με κάρτα ή μετρητά',
+    returns: 'Δικαίωμα υπαναχώρησης 14 ημερών',
+    buyNow: 'Αγοράστε τώρα',
+    payNote: 'Πληρώστε με κάρτα, Klarna ή Apple Pay. Δωρεάν παράδοση σε συνάντηση στη Στοκχόλμη, διαφορετικά αποστολή 69 kr εντός Σουηδίας.' 
+  },
+  pt: {
+    back: 'Voltar a todos os produtos',
+    delivery: 'Entrega gratuita num encontro em Estocolmo · cerca de 7 dias na Suécia',
+    deliveryLong: 'Entrega gratuita num encontro em Estocolmo. Enviamos do nosso armazém na Suécia com a PostNord ou outra transportadora, envio de 69 kr dentro da Suécia, e a entrega demora normalmente 3–7 dias úteis.',
+    payment: 'Cartão ou dinheiro',
+    returns: 'Direito de devolução de 14 dias',
+    buyNow: 'Comprar agora',
+    payNote: 'Pague com cartão, Klarna ou Apple Pay. Entrega gratuita num encontro em Estocolmo, caso contrário envio de 69 kr dentro da Suécia.' 
   }
 }
 
