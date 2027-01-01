@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Routes, Route, Link } from 'react-router-dom'
 import { translations } from './translations'
 import ProductPage from './ProductPage'
+import ThankYouPage from './ThankYouPage'
 
 const BRAND = 'ULTM8'
 const CONTACT_EMAIL = 'INFO@ULTM8.SE'
@@ -1025,6 +1026,7 @@ export default function App() {
     <Routes>
       <Route path="/" element={<HomePage />} />
       <Route path="/product/:id" element={<ProductPage />} />
+      <Route path="/tack" element={<ThankYouPage />} />
     </Routes>
   )
 }
