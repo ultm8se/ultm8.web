@@ -58,6 +58,9 @@ export default function ThankYouPage() {
           <p className="text-white/70 mb-8">
             Din beställning är bekräftad och ett kvitto har skickats av Stripe till din e-postadress.
           </p>
+          <p className="text-white/70 mb-8">
+            Vi kontaktar dig inom kort för att bestämma leveransen. Frågor? Mejla info@ultm8.se
+          </p>
 
           <div className="border border-white/15 rounded-2xl p-5 md:p-6 text-left">
             <p className="font-semibold mb-3">Vill du betygsätta din upplevelse hos Google? Ange e-postadressen du använde vid köpet:</p>
