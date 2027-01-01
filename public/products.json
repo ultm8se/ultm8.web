@@ -2,9 +2,9 @@
   {
     "id": 1,
     "category": "Backpacks",
-    "name": "LED Smart Backpack",
+    "name": "LED Backpack with Programmable LED Screen – Custom Text, Pictures & Animations from Your Phone",
     "tagline": "Your back, your billboard.",
-    "description": "Stand out from the crowd with a full-color LED screen on your back. Download the app and show your own text, animations and images. Perfect for festivals, concerts, school or as a unique gift.",
+    "description": "Light-up LED backpack with a programmable full-colour screen that you control from your phone via app and Bluetooth. Show your own text, pictures and animations, change the design whenever you like, and stand out in the dark. Runs on any power bank via USB 5V (power bank not included).\n\nThis smart LED backpack is made for people who want to be seen. The full-colour screen shows your own text, your pictures and moving animations, and everything is controlled easily from the app on your phone via Bluetooth. Choose a greeting, a name, a logo or an animation and change it whenever you like – perfect for school, festivals, cycling or motorcycling. The backpack runs on a standard power bank via USB 5V (power bank not included), so you can shine all day long. A personal and practical gift that is guaranteed to turn heads wherever you go.",
     "features": [
       "📱 Bluetooth app control – upload images, videos & text",
       "🎨 Full-color screen, bright even in daylight",
@@ -26,9 +26,9 @@
     "featured": true,
     "powerbank": true,
     "price": 599,
-    "name_sv": "LED-ryggsäck med egen text",
+    "name_sv": "LED-ryggsäck med programmerbar LED-skärm – egen text, bilder & animationer från mobilen",
     "tagline_sv": "Din rygg, din skylt.",
-    "description_sv": "LED-ryggsäck med egen text i Stockholm – en smart ryggsäck med LED-skärm i full färg. Visa egen text, bild eller animation från mobilen och synas i mörkret. Pris 599 kr. Fri leverans vid möte i Stockholm, skickas annars från Sverige.",
+    "description_sv": "Lysande LED-ryggsäck med programmerbar fullfärgsskärm som du styr från mobilen via app och Bluetooth. Visa egen text, bilder och animationer – byt motiv när du vill och syns tydligt i mörkret. Drivs med valfri powerbank via USB 5V (powerbank ingår ej).\n\nDen här smarta LED-ryggsäcken är gjord för dig som vill synas. Skärmen i full färg visar din egen text, dina bilder och rörliga animationer, och allt styrs enkelt från appen i mobilen via Bluetooth. Välj en hälsning, ett namn, en logga eller en animation och byt när du vill – perfekt för skolan, festivalen, cykeln eller motorcykeln. Ryggsäcken drivs med en vanlig powerbank via USB 5V (powerbank ingår ej), så du kan lysa hela dagen. En personlig och praktisk present som garanterat väcker uppmärksamhet, vart du än går.",
     "category_sv": "Ryggsäckar",
     "features_sv": [
       "📱 Appstyrd via Bluetooth – ladda upp bilder, videor & text",
@@ -46,9 +46,9 @@
   {
     "id": 2,
     "category": "Bags",
-    "name": "LED Waist Bag",
+    "name": "LED Waist Bag with Programmable LED Screen – Custom Text & Pictures from Your Phone (Fanny Pack)",
     "tagline": "Show your team. Show your mood.",
-    "description": "A sleek crossbody / waist bag with an LED display. Show your club logo, a greeting or any text. Works with Android and iPhone over Bluetooth.",
+    "description": "Light-up LED waist bag (fanny pack) with a programmable full-colour screen controlled from your phone via app and Bluetooth. Show your own text, pictures and animations and change the design whenever you like – a small bag that gets seen in a big way. Runs on any power bank via USB 5V (power bank not included).\n\nThis smart waist bag combines a practical fanny pack with a bright full-colour LED screen. From the app on your phone you send your own text, pictures or animations to the screen via Bluetooth and change the design whenever you like. The bag is worn around the waist or as a crossbody over the chest and is perfect for festivals, concerts, travel and everyday use. It runs on a standard power bank via USB 5V (power bank not included). Small in size, but impossible to miss in the dark.",
     "features": [
       "⚽ Show club logos & pictures",
       "💬 Scrolling text messages",
@@ -68,9 +68,9 @@
     "featured": true,
     "powerbank": true,
     "price": 320,
-    "name_sv": "LED-midjeväska med egen text",
+    "name_sv": "LED-midjeväska med programmerbar LED-skärm – egen text & bilder från mobilen (magväska)",
     "tagline_sv": "Visa ditt lag. Visa ditt humör.",
-    "description_sv": "LED-midjeväska med egen text i Stockholm – visa egen text, bild eller animation på LED-skärmen från mobilen via Bluetooth (Android och iPhone). Pris 320 kr. Fri leverans vid möte i Stockholm, skickas annars från Sverige.",
+    "description_sv": "Lysande LED-midjeväska (magväska) med programmerbar fullfärgsskärm som styrs från mobilen via app och Bluetooth. Visa egen text, bilder och animationer och byt motiv när du vill – liten väska som syns stort. Drivs med valfri powerbank via USB 5V (powerbank ingår ej).\n\nDen här smarta midjeväskan kombinerar en praktisk magväska med en lysande LED-skärm i full färg. Från appen i mobilen skickar du egen text, bilder eller animationer till skärmen via Bluetooth och byter motiv när du vill. Väskan bärs runt midjan eller som crossbody över bröstet och passar perfekt för festival, konsert, resa och vardag. Den drivs med en vanlig powerbank via USB 5V (powerbank ingår ej). Liten till storleken, men omöjlig att missa i mörkret.",
     "category_sv": "Väskor",
     "features_sv": [
       "⚽ Visa klubbloggor & bilder",
@@ -87,9 +87,9 @@
   {
     "id": 3,
     "category": "Wearables",
-    "name": "LED Message Cap",
+    "name": "LED Cap with Programmable Screen – Your Own Text in Lights, Controlled from Your Phone",
     "tagline": "Say it without a word.",
-    "description": "A classic snapback with a programmable full-color LED screen. Change colors, scroll text and show animations for parties, events and New Year's Eve.",
+    "description": "Light-up LED cap with a programmable screen where you write and draw your own text and designs directly in the app on your phone. Change colours, scrolling text and animations whenever you like – perfect for parties, events and New Year. Rechargeable battery via USB.\n\nWith this LED cap, you say it without a word. The programmable screen shows your own text in lights – a name, a message or an animation – and you change it in seconds from the app on your phone. The cap has a rechargeable battery that charges via USB and a comfortable, adjustable fit that suits most people. A fun and personal choice for the party, the concert or New Year's Eve, and a gift that truly stands out. Your text, your colours – change them whenever you like.",
     "features": [
       "📱 Programmable from your phone",
       "🌈 Change colors & animations",
@@ -108,9 +108,9 @@
     },
     "featured": true,
     "price": 249,
-    "name_sv": "LED-keps med egen text",
+    "name_sv": "LED-keps med programmerbar skärm – din egen text i ljus, styrs från mobilen",
     "tagline_sv": "Säg det utan ett ord.",
-    "description_sv": "LED-keps med egen text i Stockholm – smart keps med programmerbar LED-skärm i full färg. Byt text, färger och animationer från mobilen, perfekt till fest och nyår. Pris 249 kr. Fri leverans vid möte i Stockholm, skickas annars från Sverige.",
+    "description_sv": "Lysande LED-keps med programmerbar skärm där du skriver och ritar egen text och egna motiv direkt i appen i mobilen. Byt färger, rullande text och animationer när du vill – perfekt till fest, event och nyår. Uppladdningsbart batteri via USB.\n\nMed den här LED-kepsen säger du det utan ett ord. Den programmerbara skärmen visar din egen text i ljus – ett namn, ett budskap eller en animation – och du ändrar det på några sekunder från appen i mobilen. Kepsen har uppladdningsbart batteri som laddas via USB och en bekväm, justerbar passform som passar de flesta. Ett roligt och personligt val till festen, konserten eller nyårsafton, och en present som verkligen sticker ut. Din text, dina färger – byt när du vill.",
     "category_sv": "Bärbart",
     "features_sv": [
       "📱 Programmerbar från mobilen",
@@ -127,9 +127,9 @@
   {
     "id": 4,
     "category": "Pets",
-    "name": "LED Dog Collar",
+    "name": "LED Dog Collar with Programmable Screen – Your Dog's Name in Lights, Visible in the Dark",
     "tagline": "Let your dog do the talking.",
-    "description": "A durable adjustable collar with a bright scrolling LED display. Show your dog's name or your phone number – great for safety and style on night walks.",
+    "description": "Light-up LED dog collar with a programmable screen – show your dog's name, your own text or your phone number straight from the app on your phone. The collar is clearly visible in the dark and gives extra safety on the evening walk. Rechargeable via USB.\n\nMake the evening walk both safer and more fun with a light-up LED dog collar. On the programmable screen you show your dog's name in lights, your own text or your phone number – handy if your dog ever gets lost. You control everything from the app on your phone and change the text whenever you like. The collar charges via USB and shines brightly in the dark, so your dog is clearly visible to both you and traffic. A smart, personal detail for dogs that deserve to be seen.",
     "features": [
       "📱 Bluetooth connection with the app",
       "✏️ Custom name or message",
@@ -148,9 +148,9 @@
     },
     "featured": true,
     "price": 199,
-    "name_sv": "LED-hundhalsband med egen text",
+    "name_sv": "LED-hundhalsband med programmerbar skärm – hundens namn i ljus, syns i mörkret",
     "tagline_sv": "Låt din hund prata.",
-    "description_sv": "LED-hundhalsband med egen text i Stockholm – smart halsband för hund med lysande LED-skärm. Visa hundens namn eller ditt telefonnummer för tryggare kvällspromenader i vintermörkret. Pris 199 kr. Fri leverans vid möte i Stockholm, skickas annars från Sverige.",
+    "description_sv": "Lysande LED-hundhalsband med programmerbar skärm – visa hundens namn, egen text eller ditt telefonnummer direkt från mobilen via app. Halsbandet syns tydligt i mörkret och ger extra trygghet på kvällspromenaden. Uppladdningsbart via USB.\n\nGör kvällspromenaden både tryggare och roligare med ett lysande LED-hundhalsband. På den programmerbara skärmen visar du hundens namn i ljus, en egen text eller ditt telefonnummer – praktiskt om hunden skulle komma bort. Du styr allt från appen i mobilen och byter text när du vill. Halsbandet laddas via USB och lyser starkt i mörkret, så att din hund syns tydligt för både dig och trafiken. En smart och personlig detalj för hundar som förtjänar att synas.",
     "category_sv": "Husdjur",
     "features_sv": [
       "📱 Bluetooth connection with the app",
