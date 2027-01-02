@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { rememberPurchase } from './analytics.js'
 import { useParams, Link } from 'react-router-dom'
 import { translations } from './translations'
 
@@ -239,7 +240,7 @@ export default function ProductPage() {
       let schema = document.querySelector('script[data-product-schema]')
       if (product.price) {
         if (!schema) { schema = document.createElement('script'); schema.type = 'application/ld+json'; schema.dataset.productSchema = 'true'; document.head.appendChild(schema) }
-        schema.textContent = JSON.stringify({'@context':'https://schema.org','@type':'Product',name:product.name_sv || product.name,description:product.description_sv || product.description,image:`https://ultm8.se${product.images[0]}`,brand:{'@type':'Brand',name:'Ultm8'},offers:{'@type':'Offer',url:`https://ultm8.se/product/${product.id}`,priceCurrency:'SEK',price:product.price,availability:'https://schema.org/InStock',shippingDetails:{'@type':'OfferShippingDetails',shippingDestination:{'@type':'DefinedRegion',addressCountry:'SE'},deliveryTime:{'@type':'ShippingDeliveryTime',handlingTime:{'@type':'QuantitativeValue',minValue:0,maxValue:2,unitCode:'DAY'},transitTime:{'@type':'QuantitativeValue',minValue:3,maxValue:7,unitCode:'DAY'}}},hasMerchantReturnPolicy:{'@type':'MerchantReturnPolicy',applicableCountry:'SE',returnPolicyCategory:'https://schema.org/MerchantReturnFiniteReturnWindow',merchantReturnDays:14,returnMethod:'https://schema.org/ReturnByMail'}}})
+        schema.textContent = JSON.stringify({'@context':'https://schema.org','@type':'Product',name:product.name_sv || product.name,description:product.description_sv || product.description,image:`https://ultm8.se${product.images[0]}`,brand:{'@type':'Brand',name:'Ultm8'},offers:{'@type':'Offer',url:`https://ultm8.se/product/${product.id}`,priceCurrency:'SEK',price:product.price,availability:'https://schema.org/InStock',shippingDetails:{'@type':'OfferShippingDetails',shippingRate:{'@type':'MonetaryAmount',value:69,currency:'SEK'},shippingDestination:{'@type':'DefinedRegion',addressCountry:'SE'},deliveryTime:{'@type':'ShippingDeliveryTime',handlingTime:{'@type':'QuantitativeValue',minValue:0,maxValue:2,unitCode:'DAY'},transitTime:{'@type':'QuantitativeValue',minValue:3,maxValue:7,unitCode:'DAY'}}},hasMerchantReturnPolicy:{'@type':'MerchantReturnPolicy',applicableCountry:'SE',returnPolicyCategory:'https://schema.org/MerchantReturnFiniteReturnWindow',merchantReturnDays:14,returnFees:'https://schema.org/FreeReturn',returnMethod:'https://schema.org/ReturnByMail'}}})
       } else if (schema) { schema.remove() }
     }
   }, [product])
@@ -317,7 +318,7 @@ export default function ProductPage() {
             <div className="mt-8 flex flex-col gap-3">
               {{1:'https://buy.stripe.com/5kQ5kFalCckb7393Imf3a00',2:'https://buy.stripe.com/8x2aEZ3Xebg79bh6Uyf3a01',3:'https://buy.stripe.com/00w28t1P6fwn1IP6Uyf3a02',4:'https://buy.stripe.com/bJe28t51i4RJ0ELbaOf3a03'}[product.id] && (
                 <>
-                  <a href={{1:'https://buy.stripe.com/5kQ5kFalCckb7393Imf3a00',2:'https://buy.stripe.com/8x2aEZ3Xebg79bh6Uyf3a01',3:'https://buy.stripe.com/00w28t1P6fwn1IP6Uyf3a02',4:'https://buy.stripe.com/bJe28t51i4RJ0ELbaOf3a03'}[product.id]} target="_blank" rel="noopener noreferrer"
+                  <a onClick={() => rememberPurchase(product)} href={{1:'https://buy.stripe.com/5kQ5kFalCckb7393Imf3a00',2:'https://buy.stripe.com/8x2aEZ3Xebg79bh6Uyf3a01',3:'https://buy.stripe.com/00w28t1P6fwn1IP6Uyf3a02',4:'https://buy.stripe.com/bJe28t51i4RJ0ELbaOf3a03'}[product.id]} target="_blank" rel="noopener noreferrer"
                     className="kop-nu-btn inline-block px-6 py-3 rounded-full font-bold bg-gradient-to-r from-green-500 to-emerald-500 text-white text-center transition">
                     {ui.buyNow}
                   </a>

@@ -1,4 +1,5 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import { trackPurchaseFromStorage } from './analytics.js'
 import { Link } from 'react-router-dom'
 
 const MERCHANT_ID = 5949298702
@@ -28,6 +29,13 @@ function loadSurveyOptin(params) {
 }
 
 export default function ThankYouPage() {
+  const purchaseSent = useRef(false)
+  useEffect(() => {
+    if (purchaseSent.current) return
+    purchaseSent.current = true
+    const params = new URLSearchParams(window.location.search)
+    trackPurchaseFromStorage(params.get('session_id'))
+  }, [])
   const [email, setEmail] = useState('')
   const [done, setDone] = useState(false)
 

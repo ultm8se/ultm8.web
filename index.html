@@ -14,6 +14,27 @@
     <meta property="og:url" content="https://ultm8.se/" />
     <meta property="og:image" content="https://ultm8.se/images/bag-emoji.jpg" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Ultm8","url":"https://ultm8.se/","logo":"https://ultm8.se/images/logo.png","sameAs":["https://www.instagram.com/ultm8.se/","https://www.tiktok.com/@ultm8.se","https://www.threads.com/@ultm8.se","https://www.facebook.com/profile.php?id=61597300407526"]}</script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied',
+        'wait_for_update': 500
+      });
+      // If the visitor already accepted on an earlier visit, restore it
+      // before the tag config runs.
+      try {
+        if (localStorage.getItem('ultm8-cookie-consent') === 'granted') {
+          gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        }
+      } catch (e) {}
+      gtag('js', new Date());
+      gtag('config', 'G-CJTKCE78RH');
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CJTKCE78RH"></script>
   </head>
   <body>
     <div id="root"></div>
